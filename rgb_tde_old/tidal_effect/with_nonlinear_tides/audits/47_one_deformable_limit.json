@@ -1,0 +1,112 @@
+{
+  "one_deformable": {
+    "n_modes": 1,
+    "state_dimension": 16,
+    "termination": "outbound_radius",
+    "energy_error": 9.192950220504592e-16,
+    "energy_error_over_exchange": 1.235986561999495e-10,
+    "angular_momentum_relative_error": 1.3559077698985927e-14,
+    "Eorb_initial": 0.00019446191154579972,
+    "Eorb_final": 0.00019417836907373916,
+    "mode_energy_final": [
+      2.7370242132087473e-07,
+      0.0
+    ],
+    "interaction_energy_final": 9.840050706764923e-09,
+    "quadrupole_max_norm_each_star": [
+      2.3505387817379813e-05,
+      0.0
+    ],
+    "surface_sampled_max": [
+      0.021631085563901215,
+      0.0
+    ],
+    "surface_upper_max": [
+      0.03117102095252342,
+      0.0
+    ],
+    "rms_displacement_max": [
+      0.007161632811348023,
+      0.0
+    ],
+    "COM_residual": 0.0,
+    "momentum_residual": 0.0
+  },
+  "both_deformable": {
+    "n_modes": 2,
+    "state_dimension": 26,
+    "termination": "outbound_radius",
+    "energy_error": 1.0920084281274e-15,
+    "energy_error_over_exchange": 7.332647979107854e-11,
+    "angular_momentum_relative_error": 1.5634446734544998e-14,
+    "Eorb_initial": 0.00019446191154579972,
+    "Eorb_final": 0.00019389407349147247,
+    "mode_energy_final": [
+      2.7408011764869566e-07,
+      2.7408011764869566e-07
+    ],
+    "interaction_energy_final": 1.967781861596862e-08,
+    "quadrupole_max_norm_each_star": [
+      2.3517923392272054e-05,
+      2.3517923392272054e-05
+    ],
+    "surface_sampled_max": [
+      0.021636110084693648,
+      0.021636110084693648
+    ],
+    "surface_upper_max": [
+      0.031187789250480526,
+      0.031187789250480526
+    ],
+    "rms_displacement_max": [
+      0.007165452156306501,
+      0.007165452156306501
+    ],
+    "COM_residual": 0.0,
+    "momentum_residual": 0.0
+  },
+  "swapped_one_deformable": {
+    "n_modes": 1,
+    "state_dimension": 16,
+    "termination": "outbound_radius",
+    "energy_error": 9.192950220504592e-16,
+    "energy_error_over_exchange": 1.235986561999495e-10,
+    "angular_momentum_relative_error": 1.3559077698985927e-14,
+    "Eorb_initial": 0.00019446191154579972,
+    "Eorb_final": 0.00019417836907373916,
+    "mode_energy_final": [
+      0.0,
+      2.7370242132087473e-07
+    ],
+    "interaction_energy_final": 9.840050706764923e-09,
+    "quadrupole_max_norm_each_star": [
+      0.0,
+      2.3505387817379813e-05
+    ],
+    "surface_sampled_max": [
+      0.0,
+      0.021631085563901215
+    ],
+    "surface_upper_max": [
+      0.0,
+      0.03117102095252342
+    ],
+    "rms_displacement_max": [
+      0.0,
+      0.007161632811348023
+    ],
+    "COM_residual": 0.0,
+    "momentum_residual": 0.0
+  },
+  "swap_orbit_max_abs_difference": 0.0,
+  "swap_active_mode_max_abs_difference": 0.0,
+  "both_to_one_final_mode_energy_ratio": 2.002759904906929,
+  "unequal_mass_direct_tidal_force_relative_error": 3.0952186966928875e-14,
+  "identical_quadrupoles_twice_force_relative_error": 8.484221207916965e-15,
+  "prescribed_field_Green_vs_ODE": {
+    "coefficient_relative_difference": 0.0,
+    "Q_ode": 2.413285987985568e-07,
+    "Q_green": 2.4132859879897346e-07,
+    "relative_difference": 1.7266385855785479e-12
+  }
+}

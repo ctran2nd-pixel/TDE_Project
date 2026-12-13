@@ -1,0 +1,52 @@
+{
+  "stars": [
+    "MAMS0p15Msun",
+    "MAMS0p3Msun"
+  ],
+  "modes": "f",
+  "samples": 1201,
+  "initial_free_modes": true,
+  "nonplanar_mode_components": true,
+  "rotation_matrix": [
+    [
+      0.7835472053699002,
+      -0.45349245450137243,
+      -0.4247332935706126
+    ],
+    [
+      0.30934459553746385,
+      0.8775667223543726,
+      -0.3663093897622152
+    ],
+    [
+      0.5388503485837068,
+      0.15563174973804123,
+      0.8279003927434104
+    ]
+  ],
+  "rotation_determinant": 1.0,
+  "duration_code_time": 35.30006175211095,
+  "initial_kepler_periods": 1.1,
+  "min_separation_over_contact": 2.9247296018950775,
+  "relative_max_errors": {
+    "R": 2.4480796548207977e-14,
+    "V": 1.2699034133984353e-14,
+    "u": 4.037209385454786e-11,
+    "p": 2.3357213410996167e-10,
+    "E_total": 7.884956115880443e-15,
+    "E_orb": 7.884963662393178e-15,
+    "E_modes": 5.038663830934151e-11,
+    "E_interaction": 1.8646889782868992e-11,
+    "surface_displacement_upper_bound": 6.357619735028048e-11,
+    "surface_enclosure_gap": 4.124230487345745e-14,
+    "J_total": 3.715881924747676e-15,
+    "J_orb": 3.5389350573258258e-15,
+    "J_modes": 6.926478711427705e-11,
+    "quadrupoles": 2.6460974241797984e-11
+  },
+  "original_H_absolute_error": 6.765421556309548e-17,
+  "rotated_H_absolute_error": 2.7755575615628914e-17,
+  "sampled_surface_note": "Fixed 14-direction sampled maximum intentionally excluded from covariance assertion.",
+  "threshold": 2e-08,
+  "passed": true
+}

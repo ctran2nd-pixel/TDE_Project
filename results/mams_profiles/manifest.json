@@ -1,0 +1,11 @@
+{
+  "runs": [
+    {
+      "gyre_path": "/Users/mchau/mesa_tutorial/results/mams_profiles/RGB1Msun_Z0p0300/RGB1Msun_Z0p0300.mesa",
+      "label": "RGB1Msun_Z0p0300",
+      "profile_path": "/Users/mchau/mesa_tutorial/results/mams_profiles/RGB1Msun_Z0p0300/RGB1Msun_Z0p0300.profile",
+      "run_dir": "/Users/mchau/mesa_tutorial/results/mams_profiles/RGB1Msun_Z0p0300"
+    }
+  ],
+  "template_dir": "/Users/mchau/mesa_tutorial/tutorial"
+}

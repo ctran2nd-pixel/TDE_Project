@@ -1,0 +1,66 @@
+{
+  "created_utc": "2026-11-17T18:37:10.481220+00:00",
+  "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z",
+  "source_sha256": {
+    "full_refinement/1M_10R_l2_peak1_w80/w40_w80_comparison.json": "c67adb3735ee25f9648b2bbd46b26c9a23a086c799df5e02f78f4b5d4dfcaf0d",
+    "full_refinement/1M_10R_l2_peak1_w80/manifest.json": "0e27de8238844b11b43de725defa9d516c8b777ce78506aa0476496dfc3a5c06",
+    "full_discovery_plan.json": "edff5ec4ec1a1cbe02f8b57e5dbc0e4b525024fe147bd70ade3c8f0fb8ae7fca",
+    "full_discovery/8M_40R_l2_1to80/band_00/baseline_report.json": "25c103aa26124f4f803fbe947b1840e6b046545a6eeff9329c2976f3f0dd5814",
+    "full_discovery/8M_40R_l2_1to80/band_00/manifest.json": "fe4d221d2be5db750be1144f9ab70548989b3f53d4973f6c371fa83a92f15c1f",
+    "full_discovery/8M_40R_l2_1to80/band_01/baseline_report.json": "d56c97f7a0880596da2acdc4c71cabfda5ad67054b99d3cde96b0d1de2471964",
+    "full_discovery/8M_40R_l2_1to80/band_01/manifest.json": "241eaa1bd1f28a4fa210a02345d3d8bb7f31b725c8eedf7e7fba48425dd4df15",
+    "full_discovery/8M_40R_l2_1to80/band_02/baseline_report.json": "eaacaf1ec1e87f33bde16f2a48f6e497071d85b0cffd709f0225133774adda0f",
+    "full_discovery/8M_40R_l2_1to80/band_02/manifest.json": "df90f308c2a16d51606d74c515a1a368164701fc8476fc1ec921cb50ef21632b",
+    "full_discovery/8M_40R_l2_1to80/band_03/baseline_report.json": "b8d79c52b250b6da4cff9466f20123c61acf8688beab78cd8a1574d3727fa223",
+    "full_discovery/8M_40R_l2_1to80/band_03/manifest.json": "d1476395a1d2f1b82a053e8a2312432e38eb181fe79df81847164ce685507700",
+    "full_discovery/8M_40R_l2_1to80/band_04/baseline_report.json": "adefe94f3f36fd5409cb456cc8ebb11612267e15da07af0128090573c1933c43",
+    "full_discovery/8M_40R_l2_1to80/band_04/manifest.json": "17e84049ced149f3fb5a2acda7c67ff8dedce3b7072635082564b73b7ff7c4bd",
+    "full_discovery/8M_40R_l2_1to80/band_05/baseline_report.json": "d97f094f02855c203d0f24695094d2802a186fc5e21d84850bba766090d046f4",
+    "full_discovery/8M_40R_l2_1to80/band_05/manifest.json": "39dd32c2797b669ea1afe7521b45506031d55361c5fe93480d36cdde7d848b6d",
+    "full_discovery/8M_40R_l2_1to80/band_06/baseline_report.json": "d4fe99e8ec1c837b0fb7d9f14ca2adafc5a79c27ed202a4f802174329b132893",
+    "full_discovery/8M_40R_l2_1to80/band_06/manifest.json": "4d6d06a6a198bd85eeb1b4b723bd493534f90544c5aff1eb0bcedf4f1931f9ab",
+    "full_discovery/8M_40R_l2_1to80/band_07/baseline_report.json": "e60362bccc253ef423711d11ae6c30fb00c8302fbf9d5b9fa79c841213dd8f59",
+    "full_discovery/8M_40R_l2_1to80/band_07/manifest.json": "4e4c20ee932c9f982c9c3c5823bce57a91794bd2ec9f7820428a99d3fdf7a820",
+    "full_seeds/8M_40R_l2_peak1/baseline_report.json": "802124abde4985b2bd472330ac6274558a00d6927e8b9f213df10f215e8a65c5",
+    "full_seeds/8M_40R_l2_peak1/manifest.json": "2ff14e7e322cf1359e4aae3e5aa0c37d0c423add16085c7017bb5c90d266ada7",
+    "full_seeds/8M_40R_l2_peak1_rayleigh/baseline_report.json": "5db1f46632c3f55062ce79ab1fb302e14ea00ee931dbc61f8dc6e619992e27c5",
+    "full_seeds/8M_40R_l2_peak1_rayleigh/manifest.json": "50d8863f096881005735da064faef3083c01103e76ec5bd30755c579ec57ebf7",
+    "l2_mode_count.json": "9925063f69bbebaa720a41ff7546e464ec234e4690c74c3d3ec1fd7e90120f19"
+  },
+  "cutoff": 1e-06,
+  "frequency": "dimensionless angular sigma / sqrt(G M_star / R_star^3)",
+  "ordinate": "|Q_normalized|^2/C_2; unweighted, not tidal energy",
+  "transformations": "frequency ownership deduplication; sorted discrete points; no smoothing/binning",
+  "log_axis_exclusions": 0,
+  "accepted": false,
+  "limitation": "Finite bands; two different overlap evaluation methods; no complete or perTDE-energy-converged catalogue.",
+  "script_sha256": "65380512ea1ba9ea34de7ff50862d1f6b865f217fa5445d504fc507fb268792d",
+  "numpy_version": "1.24.4",
+  "matplotlib_version": "3.8.4",
+  "spectra": [
+    {
+      "case": "1M_10R",
+      "bounds": [
+        1.8351722551691083,
+        1.8722464421422218
+      ],
+      "xscale": "linear",
+      "method": "High-order overlaps; narrow search window",
+      "modes": 99,
+      "above_cutoff": 82,
+      "unweighted_fraction_sum": 0.9075993825394841
+    },
+    {
+      "case": "8M_40R",
+      "bounds": [
+        1,
+        80
+      ],
+      "xscale": "log",
+      "method": "Native GYRE Q/E proxy; searched band only",
+      "modes": 4939,
+      "above_cutoff": 3470,
+      "unweighted_fraction_sum": 1.0005897151380636
+    }
+  ]
+}

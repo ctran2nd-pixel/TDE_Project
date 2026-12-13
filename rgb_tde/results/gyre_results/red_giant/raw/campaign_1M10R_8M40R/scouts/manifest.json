@@ -1,0 +1,225 @@
+{
+  "created_utc": "2026-11-17T07:59:09.140602+00:00",
+  "purpose": "Approximate alpha_pi=0 pressure-isolated scout; not physical accepted modes",
+  "output": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts",
+  "catalog_source": "/home/zihanz/mesa_project/mesa/red_giant/models/catalog.json",
+  "catalog_sha256": "c48c93174460336ab4e59c15a2059834b46bbc4ffef218cc8082ceaa8348418b",
+  "sources": {
+    "1M_10R": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_10R/1M_10R.mesa",
+      "model_sha256": "be55d0df9cf41c45ba19092ac78f754effc47ae8d2de74061669d2921068df05",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_10R/pulse_extras.dat",
+      "eos_sha256": "51c15b429cb0833914f580af7387bdb66e287c7b6c6172626ca7714c1a1bc141",
+      "paired_points": 1491
+    },
+    "1M_40R": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_40R/1M_40R.mesa",
+      "model_sha256": "10ab922a726e91a719fa7543a26d787d85887b7a11cc7230142431c99ab7faca",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_40R/pulse_extras.dat",
+      "eos_sha256": "00dd866dcea785e618e2e6e9c4fb2fec61e295160b5a765a204bc43c594e6fca",
+      "paired_points": 1641
+    },
+    "1M_logR1p6": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_logR1p6/1M_logR1p6.mesa",
+      "model_sha256": "1fb7909aff7f392b42fb3c829187f07d83504cef92b42a2c7fc04df7aa771bbf",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_logR1p6/pulse_extras.dat",
+      "eos_sha256": "f93e5d32e086572f0297b53a152f00107b6e9f5847987ea0e40c2b9f6f26249d",
+      "paired_points": 1641
+    },
+    "3M_40R": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/3M_40R/3M_40R.mesa",
+      "model_sha256": "1fcce88fdd516e6f041835a91eb3f6bbecfc790c056b357cab15a27eebf6c0c6",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/3M_40R/pulse_extras.dat",
+      "eos_sha256": "cf6dbb0144943e2f59beb4dc3d6800dd62ee375ec1052f709ac6ea911bb425f5",
+      "paired_points": 1756
+    },
+    "3M_logR1p6": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/3M_logR1p6/3M_logR1p6.mesa",
+      "model_sha256": "51c5ed6d682361aa13693790dc5884cefd85039bcf4df8ca751481f57bcdc151",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/3M_logR1p6/pulse_extras.dat",
+      "eos_sha256": "0991689a2c86ae76c6cfc8a232178bdcff91ec57e716b1965aaff366a0830aec",
+      "paired_points": 1751
+    },
+    "5M_40R": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/5M_40R/5M_40R.mesa",
+      "model_sha256": "5e05794178818a30599d1fef06651895fd936234b3d72fd3bd619ce9c9e226a5",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/5M_40R/pulse_extras.dat",
+      "eos_sha256": "9610f4d52b31dae3382bb49bf989cc2b59db262941872b34364fa1be6161452c",
+      "paired_points": 1431
+    },
+    "5M_logR1p6": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/5M_logR1p6/5M_logR1p6.mesa",
+      "model_sha256": "93f2e5697570ce4a8764c199f6eb660f0b5c1d8cf2764b529d071b74e0889635",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/5M_logR1p6/pulse_extras.dat",
+      "eos_sha256": "d18af1f9271f4aaceb764b616b1f3656fd0900f816034677585797f666feab90",
+      "paired_points": 1426
+    },
+    "8M_40R": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/8M_40R/8M_40R.mesa",
+      "model_sha256": "e5f26b7fe06e1df2b6c2eb1a6bd8987ceb1bfa9142c8c72ec9358e3110778ca4",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/8M_40R/pulse_extras.dat",
+      "eos_sha256": "8ba61ea58d2fa6caf79171e7dc4de592af659cb3d3a7f82f69e0ddccbe6e13d1",
+      "paired_points": 1389
+    },
+    "8M_logR1p6": {
+      "model": "/home/zihanz/mesa_project/mesa/red_giant/models/8M_logR1p6/8M_logR1p6.mesa",
+      "model_sha256": "86986018bdcb94a81f84204784905df7f86791e525c23c4061635b26f4713b6a",
+      "eos": "/home/zihanz/mesa_project/mesa/red_giant/models/8M_logR1p6/pulse_extras.dat",
+      "eos_sha256": "938abceea327d958c27e3c9297f6a4fd908c3bfbd07a97ac56d02c5ec9519667",
+      "paired_points": 1388
+    }
+  },
+  "gyre_executable_source": "/home/zihanz/mesa/gyre/gyre/bin/gyre",
+  "gyre_directory": "/home/zihanz/mesa/gyre/gyre",
+  "sdk_root": "/home/zihanz/mesasdk",
+  "python": "/home/zihanz/anaconda3/bin/python3.9",
+  "python_version": "3.9.13 (main, Aug 25 2022, 23:26:10) \n[GCC 11.2.0]",
+  "expected_gyre_version": "7.2.1",
+  "frequency": {
+    "minimum": 0.1,
+    "maximum": 80.0,
+    "units": "NONE",
+    "grids": [
+      "LINEAR",
+      "INVERSE"
+    ],
+    "n_freq_each": 2000
+  },
+  "degrees": [
+    2
+  ],
+  "weights": [
+    10.0,
+    2.0,
+    10.0
+  ],
+  "diff_scheme": "COLLOC_GL4",
+  "matrix_type": "BAND",
+  "m": 0,
+  "scout_p_isolated": true,
+  "summary_only": true,
+  "slurm": {
+    "partition": "typhon",
+    "cpus": 8,
+    "memory": "16G",
+    "walltime": "02:00:00",
+    "concurrency": 12
+  },
+  "frozen_sha256": {
+    "frozen/catalog.json": "c48c93174460336ab4e59c15a2059834b46bbc4ffef218cc8082ceaa8348418b",
+    "frozen/gyre": "e8ef10480d45931036eb7d70a45dcbec58050384a1a5e0c4db01ed89017d3d1c",
+    "frozen/mode_campaign.py": "de6141c2e4da1198b9aef4cc6279e5140cfc9aa61bbf935285d134f079a14375",
+    "frozen/gyre_pipeline.py": "33edc1a5feb296ca97afcb984d201bed206e56d82cae0dfe500fd57f459202dc",
+    "frozen/lib/libgyre.so": "56780a5209309781f0f748d98d3b35e486236d9aeb06cc1a810c885d71ccd584",
+    "frozen/lib/libforum.so": "4ceb44a76203f19183946b5854fe240a94de8dad51c402c26232d0a5bd2f2e18",
+    "frozen/models/1M_10R/input_model.mesa": "be55d0df9cf41c45ba19092ac78f754effc47ae8d2de74061669d2921068df05",
+    "frozen/models/1M_10R/pulse_extras.dat": "51c15b429cb0833914f580af7387bdb66e287c7b6c6172626ca7714c1a1bc141",
+    "frozen/models/1M_40R/input_model.mesa": "10ab922a726e91a719fa7543a26d787d85887b7a11cc7230142431c99ab7faca",
+    "frozen/models/1M_40R/pulse_extras.dat": "00dd866dcea785e618e2e6e9c4fb2fec61e295160b5a765a204bc43c594e6fca",
+    "frozen/models/1M_logR1p6/input_model.mesa": "1fb7909aff7f392b42fb3c829187f07d83504cef92b42a2c7fc04df7aa771bbf",
+    "frozen/models/1M_logR1p6/pulse_extras.dat": "f93e5d32e086572f0297b53a152f00107b6e9f5847987ea0e40c2b9f6f26249d",
+    "frozen/models/3M_40R/input_model.mesa": "1fcce88fdd516e6f041835a91eb3f6bbecfc790c056b357cab15a27eebf6c0c6",
+    "frozen/models/3M_40R/pulse_extras.dat": "cf6dbb0144943e2f59beb4dc3d6800dd62ee375ec1052f709ac6ea911bb425f5",
+    "frozen/models/3M_logR1p6/input_model.mesa": "51c5ed6d682361aa13693790dc5884cefd85039bcf4df8ca751481f57bcdc151",
+    "frozen/models/3M_logR1p6/pulse_extras.dat": "0991689a2c86ae76c6cfc8a232178bdcff91ec57e716b1965aaff366a0830aec",
+    "frozen/models/5M_40R/input_model.mesa": "5e05794178818a30599d1fef06651895fd936234b3d72fd3bd619ce9c9e226a5",
+    "frozen/models/5M_40R/pulse_extras.dat": "9610f4d52b31dae3382bb49bf989cc2b59db262941872b34364fa1be6161452c",
+    "frozen/models/5M_logR1p6/input_model.mesa": "93f2e5697570ce4a8764c199f6eb660f0b5c1d8cf2764b529d071b74e0889635",
+    "frozen/models/5M_logR1p6/pulse_extras.dat": "d18af1f9271f4aaceb764b616b1f3656fd0900f816034677585797f666feab90",
+    "frozen/models/8M_40R/input_model.mesa": "e5f26b7fe06e1df2b6c2eb1a6bd8987ceb1bfa9142c8c72ec9358e3110778ca4",
+    "frozen/models/8M_40R/pulse_extras.dat": "8ba61ea58d2fa6caf79171e7dc4de592af659cb3d3a7f82f69e0ddccbe6e13d1",
+    "frozen/models/8M_logR1p6/input_model.mesa": "86986018bdcb94a81f84204784905df7f86791e525c23c4061635b26f4713b6a",
+    "frozen/models/8M_logR1p6/pulse_extras.dat": "938abceea327d958c27e3c9297f6a4fd908c3bfbd07a97ac56d02c5ec9519667"
+  },
+  "tasks": {
+    "1M_10R_l2": {
+      "case": "1M_10R",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/1M_10R_l2",
+      "inlist_sha256": "eec89a9fbc9ea396ab28c6ad0fd0d5a05fcf4b2c748f61da1d047963fa3b8f4a"
+    },
+    "1M_40R_l2": {
+      "case": "1M_40R",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/1M_40R_l2",
+      "inlist_sha256": "96ee88db1863da6a50e7e0bd89c8a0a4857d9356a039ba6c88a3f09202ae7eea"
+    },
+    "1M_logR1p6_l2": {
+      "case": "1M_logR1p6",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/1M_logR1p6_l2",
+      "inlist_sha256": "164cb86866c0421fa42baa1d4bbedc6a9996554c3217a871c4e1f3168e00a455"
+    },
+    "3M_40R_l2": {
+      "case": "3M_40R",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/3M_40R_l2",
+      "inlist_sha256": "1d90ab073b48b9b10f1850bd29b3c2ce7544daad63c1394a7622a1ba1a35dd97"
+    },
+    "3M_logR1p6_l2": {
+      "case": "3M_logR1p6",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/3M_logR1p6_l2",
+      "inlist_sha256": "e5cbb7aec7cac63227d77882dc27cb4e6f2bffe72625b7bc140546ccea9a7b05"
+    },
+    "5M_40R_l2": {
+      "case": "5M_40R",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/5M_40R_l2",
+      "inlist_sha256": "6fe4f925ae9f21d802178012c87dfeee42acd1e10dd4db84772b8f9693ac9449"
+    },
+    "5M_logR1p6_l2": {
+      "case": "5M_logR1p6",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/5M_logR1p6_l2",
+      "inlist_sha256": "8be98af68fb7d1b6754813c85b13a31c0d2720f583768f4babb3a531b7c159b7"
+    },
+    "8M_40R_l2": {
+      "case": "8M_40R",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/8M_40R_l2",
+      "inlist_sha256": "d4ac7419b16f68a0bd61abbb1141192ac6f7f62435d277071dcd766516a633f8"
+    },
+    "8M_logR1p6_l2": {
+      "case": "8M_logR1p6",
+      "degree": 2,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scouts/tasks/8M_logR1p6_l2",
+      "inlist_sha256": "aa5b91d746bd9c96db7efacf53b948057cc2637984ce5e6f2412bda229f05c8d"
+    }
+  },
+  "task_order": [
+    "1M_10R_l2",
+    "1M_40R_l2",
+    "1M_logR1p6_l2",
+    "3M_40R_l2",
+    "3M_logR1p6_l2",
+    "5M_40R_l2",
+    "5M_logR1p6_l2",
+    "8M_40R_l2",
+    "8M_logR1p6_l2"
+  ],
+  "cleanup": {
+    "utc": "2026-11-17T18:08:07.562620+00:00",
+    "deleted_degrees": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "original_manifest_sha256": "4ba6f71db822b5499cf6b802b40a7154a9443f8fb1b2dcb5b99d4b652153fb6f",
+    "original_array_indices": {
+      "1M_10R_l2": 0,
+      "1M_40R_l2": 7,
+      "1M_logR1p6_l2": 14,
+      "3M_40R_l2": 21,
+      "3M_logR1p6_l2": 28,
+      "5M_40R_l2": 35,
+      "5M_logR1p6_l2": 42,
+      "8M_40R_l2": 49,
+      "8M_logR1p6_l2": 56
+    },
+    "note": "Retained l=2 subset of the completed original array; no new jobs submitted."
+  }
+}

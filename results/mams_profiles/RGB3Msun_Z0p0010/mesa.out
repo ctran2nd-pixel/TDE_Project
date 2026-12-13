@@ -1,0 +1,139 @@
+ reading user weak rate file /Users/mchau/mesa/data/rates_data/rate_tables/S13_r_be7_wk_li7.h5
+ version_number r24.08.1
+ read inlist_project
+
+
+ The terminal output contains the following information
+
+      'step' is the number of steps since the start of the run,
+      'lg_dt' is log10 timestep in years,
+      'age_yr' is the simulated years since the start run,
+      'lg_Tcntr' is log10 center temperature (K),
+      'lg_Dcntr' is log10 center density (g/cm^3),
+      'lg_Tmax' is log10 max temperature (K),
+      'Teff' is the surface temperature (K),
+      'lg_R' is log10 surface radius (Rsun),
+      'lg_L' is log10 surface luminosity (Lsun),
+      'lg_LH' is log10 total PP and CNO hydrogen burning power (Lsun),
+      'lg_L3a' is log10 total triple-alpha helium burning power (Lsun),
+      'lg_gsurf' is log10 surface gravity,
+      'lg_LNuc' is log10 nuclear power (Lsun),
+      'lg_LNeu' is log10 total neutrino power (Lsun),
+      'lg_Lphoto' is log10 total photodisintegration (Lsun),
+      'Mass' is the total stellar baryonic mass (Msun),
+      'lg_Mdot' is log10 magnitude of rate of change of mass (Msun/year),
+      'lg_Dsurf' is log10 surface density (g/cm^3),
+      'H_env' is the amount of mass where H is dominant,
+      'He_core' is the largest mass where He is dominant.
+      'CO_core' is the largest mass where CO is dominant.
+      'H_cntr' is the center H1 mass fraction,
+      'He_cntr' is the center He4 mass fraction,
+      'C_cntr' is the center C12 mass fraction,
+      'N_cntr' is the center N14 mass fraction,
+      'O_cntr' is the center O16 mass fraction,
+      'Ne_cntr' is the center Ne20 mass fraction,
+      'gam_cntr' is the center plasma interaction parameter,
+      'eta_cntr' is the center electron degeneracy parameter,
+      'zones' is the number of zones in the current model,
+      'iters' is the number of solver iterations for the current step,
+      'retry' is the number of step retries required during the run,
+      'dt_limit' is an indication of what limited the timestep.
+
+ All this and more are saved in the LOGS directory during the run.
+load saved model RGB_restart.mod
+
+                    WARNING -- inlist initial_z ignored    2.0000000000000000D-02
+                          using saved initial_z instead    1.0000000000000000D-03
+
+                             set_initial_number_retries           0
+ net name mesa_49.net
+ kap_option gs98
+ kap_CO_option gs98_co
+ kap_lowT_option lowT_fa05_gs98
+                                        OMP_NUM_THREADS          10
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        290   7.551363  1.528E+04   2.446015   2.446016   3.000000   2.707181   0.000084   0.000640   0.270300  -2.107888    939      0
+ 4.6625E+00   7.551363   0.371454 -23.675665   1.289296 -99.000000   0.292819   0.998944   0.000009   0.001000   0.119072      5
+ 1.9545E+08   2.603836   2.433841  -2.964338  -5.055967  -9.040472   0.000000   0.000009   0.000080   0.000040  0.000E+00    lg_XH_cntr
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        300   7.529174  1.515E+04   2.451059   2.451060   3.000000   2.699167   0.000020   0.000641   0.270300  -1.790617    946      0
+ 4.3722E+00   7.529174   0.384751 -24.324223   1.293956 -99.000000   0.300833   0.999009   0.000009   0.001000   0.135125      5
+ 1.9570E+08   2.701850   2.446101  -3.113472  -5.061395  -9.061417   0.000000   0.000009   0.000080   0.000040  0.000E+00    lg_XH_cntr
+
+save photos/x300 for model 300
+        310   7.520246  1.508E+04   2.454655   2.454656   3.000000   2.699167   0.000005   0.000641   0.270300  -1.620054    959      0
+ 4.4863E+00   7.520246   0.392127 -24.529671   1.297346 -99.000000   0.300833   0.999023   0.000009   0.001000   0.144039      5
+ 1.9601E+08   2.758256   2.452160  -3.194256  -5.059972  -9.073302   0.000000   0.000008   0.000080   0.000040  0.000E+00    lg_XH_cntr
+
+        320   7.516674  1.502E+04   2.457852   2.457853   3.000000   2.699167   0.000002   0.000641   0.270300  -1.508966    967      0
+ 4.4772E+00   7.516674   0.397279 -24.578551   1.300439 -99.000000   0.300833   0.999027   0.000009   0.001000   0.149731      5
+ 1.9633E+08   2.798021   2.456098  -3.232287  -5.057711  -9.081713   0.000000   0.000008   0.000080   0.000040  0.000E+00    lg_XH_cntr
+
+        330   7.515045  1.495E+04   2.462191   2.462191   3.000000   2.693424   0.000000   0.000641   0.270300  -1.387200    980      0
+ 4.9389E+00   7.515045   0.403498 -24.547790   1.304683 -99.000000   0.306576   0.999028   0.000009   0.001000   0.155777      5
+ 1.9679E+08   2.844702   2.460788  -3.249945  -5.053251  -9.091896   0.000000   0.000008   0.000080   0.000040  0.000E+00  max increase
+
+        340   7.529458  1.451E+04   2.488082   2.488083   3.000000   2.663834   0.000000   0.000641   0.270300  -0.769864   1038      0
+ 5.7307E+00   7.529458   0.442482 -23.458998   1.329759 -99.000000   0.336166   0.999028   0.000009   0.001000   0.184523      5
+ 1.9950E+08   3.108585   2.486130  -3.160156  -4.995322  -9.157486   0.000000   0.000008   0.000080   0.000040  0.000E+00  max increase
+
+        350   7.670236  1.261E+04   2.532051   2.532053   3.000000   2.623754   0.000000   0.000641   0.270300   0.379504   1122      0
+ 5.1132E+00   7.670236   0.582241 -15.970366   1.369456 -99.000000   0.376246   0.999028   0.000009   0.001000   0.214652      5
+ 2.0269E+08   3.727967   2.521437  -2.677249  -4.754048  -9.424339   0.000000   0.000008   0.000080   0.000040  0.000E+00      lgT_cntr
+
+save photos/x350 for model 350
+        360   7.782742  1.074E+04   2.540058   2.540063   3.000000   2.613649   0.000000   0.000641   0.270300   0.853685   1174      0
+ 4.8644E+00   7.782742   0.719946 -10.843286   1.375427 -99.000000   0.386351   0.999028   0.000009   0.001000   0.211298      5
+ 2.0358E+08   4.044969   2.519367  -2.345206  -4.571750  -9.673580   0.000000   0.000008   0.000080   0.000040  0.000E+00      lgT_cntr
+
+        370   7.875900   8294.141   2.519530   2.519541   3.000000   2.604082   0.000000   0.000641   0.270300   1.235786   1245      0
+ 4.6579E+00   7.875900   0.925395  -6.927260   1.353894 -99.000000   0.395918   0.999028   0.000012   0.001000   0.206569      5
+ 2.0419E+08   4.294951   2.480569  -2.104235  -4.422120  -9.285129   0.000000   0.000009   0.000080   0.000040  0.000E+00        lgTeff
+
+
+stop because log_surface_radius >= log_Rsurf_upper_limit
+    0.1009643604E+01    0.1000000000E+01
+
+        374   7.898725   7413.054   2.503938   2.503950   3.000000   2.601684   0.000000   0.000641   0.270300   1.337802   1273      0
+ 4.5170E+00   7.898725   1.009644  -5.808314   1.338156 -99.000000   0.398316   0.999028   0.000012   0.001000   0.205586      6
+ 2.0434E+08   4.357209   2.453969  -2.046616  -4.402251  -8.752085   0.000000   0.000009   0.000080   0.000040  0.000E+00        lgTeff
+
+save LOGS/profile1.data for model 374
+save MAMS.profile for model 374
+
+                                  max increase dt limit          21
+                                        lgTeff dt limit          11
+                                    lgRho_cntr dt limit           4
+                                      lgT_cntr dt limit          20
+                                    lg_XH_cntr dt limit          38
+
+save photos/x374 for model 374
+ pulsation data saved to MAMS5p1Msun.mesa
+termination code: log_Rsurf_upper_limit
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        374   7.898725   7413.054   2.503938   2.503950   3.000000   2.601684   0.000000   0.000641   0.270300   1.337802   1273      0
+ 4.5170E+00   7.898725   1.009644  -5.808314   1.338156 -99.000000   0.398316   0.999028   0.000012   0.001000   0.205586      6
+ 2.0434E+08   4.357209   2.453969  -2.046616  -4.402251  -8.752085   0.000000   0.000009   0.000080   0.000040  0.000E+00        lgTeff
+

@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-11-17T18:39:06.316245+00:00",
+  "mode_counts": [
+    99,
+    4939
+  ],
+  "above_cutoff_counts": [
+    82,
+    3470
+  ],
+  "cutoff": 1e-06,
+  "log_axis_exclusions": 0,
+  "source_manifest_hashes": "verified by loader",
+  "data_export_counts": "verified",
+  "global_matplotlib_style": "preserved",
+  "unrelated_figures": "preserved",
+  "png_inspection": "passed",
+  "pdf_render_inspection": "passed using pdftoppm",
+  "fresh_notebook_execution": {
+    "code_cells": 8,
+    "errors": 0
+  },
+  "accepted_mode_catalog": false
+}

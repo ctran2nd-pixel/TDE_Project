@@ -1,0 +1,49 @@
+{
+  "integrate": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout_tail": "ating_a_over_Rstar1\": 953.4170592984534,\n  \"outgoing_osculating_e\": 0.996850574717135,\n  \"inferred_Kepler_return_period_days\": 495.91699245751954,\n  \"inferred_apocenter_over_Rstar1\": 1903.8314028052375,\n  \"return_period_note\": \"Point-mass inference from outgoing elements, not a simulated return.\"\n}\n"
+  },
+  "report": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout_tail": "Wrote report.html (0.10 MiB)\n"
+  },
+  "figures_import": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout_tail": "figure module imported\n"
+  },
+  "isolated_path": "/tmp/pertde_portability_4trvbev0",
+  "copied_files": [
+    "binary_tides.py",
+    "run_examples.py",
+    "make_report.py",
+    "make_figures.py",
+    "requirements.txt",
+    "data/MAMS0p15Msun.npz"
+  ],
+  "python_isolated_mode": true,
+  "blocked_optional_imports": [
+    "h5py",
+    "pygyre",
+    "astropy"
+  ],
+  "runtime_versions": "{\"python\": \"3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]\", \"numpy\": \"2.3.5\", \"scipy\": \"1.17.0\", \"matplotlib\": \"3.10.8\", \"pillow\": \"12.3.0\"}",
+  "binary": {
+    "duration_seconds": 2139.0711481062995,
+    "termination": "time_limit",
+    "max_abs_energy_error": 6.938893903907228e-18,
+    "relative_angular_momentum_error": 5.246145585612441e-16
+  },
+  "capture": {
+    "duration_seconds": 9264.791210904315,
+    "termination": "outbound_radius",
+    "first_pass_capture": true,
+    "E_orb_initial": 1.2153869471610151e-05,
+    "E_orb_final": -6.373847285969306e-05,
+    "max_abs_energy_error": 2.7990747198357313e-13,
+    "relative_angular_momentum_error": 1.8641692924469873e-12
+  },
+  "html_size_bytes": 104507
+}

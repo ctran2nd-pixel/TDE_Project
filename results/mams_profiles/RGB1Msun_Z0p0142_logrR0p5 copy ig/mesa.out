@@ -1,0 +1,1298 @@
+ reading user weak rate file /Users/mchau/mesa/data/rates_data/rate_tables/S13_r_be7_wk_li7.h5
+ version_number r24.08.1
+ read inlist_project
+
+
+ The terminal output contains the following information
+
+      'step' is the number of steps since the start of the run,
+      'lg_dt' is log10 timestep in years,
+      'age_yr' is the simulated years since the start run,
+      'lg_Tcntr' is log10 center temperature (K),
+      'lg_Dcntr' is log10 center density (g/cm^3),
+      'lg_Tmax' is log10 max temperature (K),
+      'Teff' is the surface temperature (K),
+      'lg_R' is log10 surface radius (Rsun),
+      'lg_L' is log10 surface luminosity (Lsun),
+      'lg_LH' is log10 total PP and CNO hydrogen burning power (Lsun),
+      'lg_L3a' is log10 total triple-alpha helium burning power (Lsun),
+      'lg_gsurf' is log10 surface gravity,
+      'lg_LNuc' is log10 nuclear power (Lsun),
+      'lg_LNeu' is log10 total neutrino power (Lsun),
+      'lg_Lphoto' is log10 total photodisintegration (Lsun),
+      'Mass' is the total stellar baryonic mass (Msun),
+      'lg_Mdot' is log10 magnitude of rate of change of mass (Msun/year),
+      'lg_Dsurf' is log10 surface density (g/cm^3),
+      'H_env' is the amount of mass where H is dominant,
+      'He_core' is the largest mass where He is dominant.
+      'CO_core' is the largest mass where CO is dominant.
+      'H_cntr' is the center H1 mass fraction,
+      'He_cntr' is the center He4 mass fraction,
+      'C_cntr' is the center C12 mass fraction,
+      'N_cntr' is the center N14 mass fraction,
+      'O_cntr' is the center O16 mass fraction,
+      'Ne_cntr' is the center Ne20 mass fraction,
+      'gam_cntr' is the center plasma interaction parameter,
+      'eta_cntr' is the center electron degeneracy parameter,
+      'zones' is the number of zones in the current model,
+      'iters' is the number of solver iterations for the current step,
+      'retry' is the number of step retries required during the run,
+      'dt_limit' is an indication of what limited the timestep.
+
+ All this and more are saved in the LOGS directory during the run.
+ create pre-main-sequence model
+create rate data for r_al25_ng_al26
+create rate data for r_al26_gn_al25
+create rate data for r_al26_ng_al27
+create rate data for r_al27_gn_al26
+create rate data for r_be9_ng_be10
+create rate data for r_be10_gn_be9
+create rate data for r_c12_ng_c13
+create rate data for r_c13_gn_c12
+create rate data for r_f17_ng_f18
+create rate data for r_f18_gn_f17
+create rate data for r_f18_ng_f19
+create rate data for r_f19_gn_f18
+create rate data for r_he3_ng_he4
+create rate data for r_he4_gn_he3
+create rate data for r_mg23_ng_mg24
+create rate data for r_mg24_gn_mg23
+create rate data for r_mg24_ng_mg25
+create rate data for r_mg25_gn_mg24
+create rate data for r_mg25_ng_mg26
+create rate data for r_mg26_gn_mg25
+create rate data for r_n13_ng_n14
+create rate data for r_n14_gn_n13
+create rate data for r_n14_ng_n15
+create rate data for r_n15_gn_n14
+create rate data for r_na21_ng_na22
+create rate data for r_na22_gn_na21
+create rate data for r_na22_ng_na23
+create rate data for r_na23_gn_na22
+create rate data for r_na23_ng_na24
+create rate data for r_na24_gn_na23
+create rate data for r_ne18_ng_ne19
+create rate data for r_ne19_gn_ne18
+create rate data for r_ne19_ng_ne20
+create rate data for r_ne20_gn_ne19
+create rate data for r_ne20_ng_ne21
+create rate data for r_ne21_gn_ne20
+create rate data for r_ne21_ng_ne22
+create rate data for r_ne22_gn_ne21
+create rate data for r_neut_pg_h2
+create rate data for r_h2_gp_neut
+create rate data for r_o14_ng_o15
+create rate data for r_o15_gn_o14
+create rate data for r_o15_ng_o16
+create rate data for r_o16_gn_o15
+create rate data for r_o16_ng_o17
+create rate data for r_o17_gn_o16
+create rate data for r_o17_ng_o18
+create rate data for r_o18_gn_o17
+create rate data for r_p30_ng_p31
+create rate data for r_p31_gn_p30
+create rate data for r_s31_ng_s32
+create rate data for r_s32_gn_s31
+create rate data for r_s32_ng_s33
+create rate data for r_s33_gn_s32
+create rate data for r_s33_ng_s34
+create rate data for r_s34_gn_s33
+create rate data for r_si27_ng_si28
+create rate data for r_si28_gn_si27
+create rate data for r_si28_ng_si29
+create rate data for r_si29_gn_si28
+create rate data for r_si29_ng_si30
+create rate data for r_si30_gn_si29
+create rate data for r_c13_pn_n13
+create rate data for r_n13_np_c13
+create rate data for r_f18_pn_ne18
+create rate data for r_ne18_np_f18
+create rate data for r_f19_pn_ne19
+create rate data for r_ne19_np_f19
+create rate data for r_li7_pn_be7
+create rate data for r_be7_np_li7
+create rate data for r_mg25_pn_al25
+create rate data for r_al25_np_mg25
+create rate data for r_mg26_pn_al26
+create rate data for r_al26_np_mg26
+create rate data for r_n14_pn_o14
+create rate data for r_o14_np_n14
+create rate data for r_n15_pn_o15
+create rate data for r_o15_np_n15
+create rate data for r_na23_pn_mg23
+create rate data for r_mg23_np_na23
+create rate data for r_na24_pn_mg24
+create rate data for r_mg24_np_na24
+create rate data for r_ne21_pn_na21
+create rate data for r_na21_np_ne21
+create rate data for r_ne22_pn_na22
+create rate data for r_na22_np_ne22
+create rate data for r_o17_pn_f17
+create rate data for r_f17_np_o17
+create rate data for r_o18_pn_f18
+create rate data for r_f18_np_o18
+create rate data for r_p31_pn_s31
+create rate data for r_s31_np_p31
+create rate data for r_al27_pn_si27
+create rate data for r_si27_np_al27
+create rate data for r_si30_pn_p30
+create rate data for r_p30_np_si30
+create rate data for r_c12_pg_n13
+create rate data for r_n13_gp_c12
+create rate data for r_c13_pg_n14
+create rate data for r_n14_gp_c13
+create rate data for r_f17_pg_ne18
+create rate data for r_ne18_gp_f17
+create rate data for r_f18_pg_ne19
+create rate data for r_ne19_gp_f18
+create rate data for r_f19_pg_ne20
+create rate data for r_ne20_gp_f19
+create rate data for r_h2_pg_he3
+create rate data for r_he3_gp_h2
+create rate data for r_mg24_pg_al25
+create rate data for r_al25_gp_mg24
+create rate data for r_mg25_pg_al26
+create rate data for r_al26_gp_mg25
+create rate data for r_mg26_pg_al27
+create rate data for r_al27_gp_mg26
+create rate data for r_be7_pg_b8
+create rate data for r_b8_gp_be7
+create rate data for r_n13_pg_o14
+create rate data for r_o14_gp_n13
+create rate data for r_n14_pg_o15
+create rate data for r_o15_gp_n14
+create rate data for r_n15_pg_o16
+create rate data for r_o16_gp_n15
+create rate data for r_na22_pg_mg23
+create rate data for r_mg23_gp_na22
+create rate data for r_na23_pg_mg24
+create rate data for r_mg24_gp_na23
+create rate data for r_na24_pg_mg25
+create rate data for r_mg25_gp_na24
+create rate data for r_al26_pg_si27
+create rate data for r_si27_gp_al26
+create rate data for r_ne20_pg_na21
+create rate data for r_na21_gp_ne20
+create rate data for r_ne21_pg_na22
+create rate data for r_na22_gp_ne21
+create rate data for r_ne22_pg_na23
+create rate data for r_na23_gp_ne22
+create rate data for r_o16_pg_f17
+create rate data for r_f17_gp_o16
+create rate data for r_o17_pg_f18
+create rate data for r_f18_gp_o17
+create rate data for r_o18_pg_f19
+create rate data for r_f19_gp_o18
+create rate data for r_p30_pg_s31
+create rate data for r_s31_gp_p30
+create rate data for r_p31_pg_s32
+create rate data for r_s32_gp_p31
+create rate data for r_al27_pg_si28
+create rate data for r_si28_gp_al27
+create rate data for r_si29_pg_p30
+create rate data for r_p30_gp_si29
+create rate data for r_si30_pg_p31
+create rate data for r_p31_gp_si30
+create rate data for r_f19_ap_ne22
+create rate data for r_ne22_pa_f19
+create rate data for r_he4_ap_li7
+create rate data for r_li7_pa_he4
+create rate data for r_li7_ap_be10
+create rate data for r_be10_pa_li7
+create rate data for r_mg23_ap_al26
+create rate data for r_al26_pa_mg23
+create rate data for r_mg24_ap_al27
+create rate data for r_al27_pa_mg24
+create rate data for r_al26_ap_si29
+create rate data for r_si29_pa_al26
+create rate data for r_n13_ap_o16
+create rate data for r_o16_pa_n13
+create rate data for r_n14_ap_o17
+create rate data for r_o17_pa_n14
+create rate data for r_n15_ap_o18
+create rate data for r_o18_pa_n15
+create rate data for r_na21_ap_mg24
+create rate data for r_mg24_pa_na21
+create rate data for r_na22_ap_mg25
+create rate data for r_mg25_pa_na22
+create rate data for r_na23_ap_mg26
+create rate data for r_mg26_pa_na23
+create rate data for r_f17_ap_ne20
+create rate data for r_ne20_pa_f17
+create rate data for r_ne18_ap_na21
+create rate data for r_na21_pa_ne18
+create rate data for r_ne19_ap_na22
+create rate data for r_na22_pa_ne19
+create rate data for r_ne20_ap_na23
+create rate data for r_na23_pa_ne20
+create rate data for r_ne21_ap_na24
+create rate data for r_na24_pa_ne21
+create rate data for r_al25_ap_si28
+create rate data for r_si28_pa_al25
+create rate data for r_o14_ap_f17
+create rate data for r_f17_pa_o14
+create rate data for r_al27_ap_si30
+create rate data for r_si30_pa_al27
+create rate data for r_o15_ap_f18
+create rate data for r_f18_pa_o15
+create rate data for r_o16_ap_f19
+create rate data for r_f19_pa_o16
+create rate data for r_c12_ap_n15
+create rate data for r_n15_pa_c12
+create rate data for r_p30_ap_s33
+create rate data for r_s33_pa_p30
+create rate data for r_p31_ap_s34
+create rate data for r_s34_pa_p31
+create rate data for r_f18_ap_ne21
+create rate data for r_ne21_pa_f18
+create rate data for r_si27_ap_p30
+create rate data for r_p30_pa_si27
+create rate data for r_si28_ap_p31
+create rate data for r_p31_pa_si28
+create rate data for r_mg24_an_si27
+create rate data for r_si27_na_mg24
+create rate data for r_mg25_an_si28
+create rate data for r_si28_na_mg25
+create rate data for r_mg26_an_si29
+create rate data for r_si29_na_mg26
+create rate data for r_c13_an_o16
+create rate data for r_o16_na_c13
+create rate data for r_n14_an_f17
+create rate data for r_f17_na_n14
+create rate data for r_n15_an_f18
+create rate data for r_f18_na_n15
+create rate data for r_be9_an_c12
+create rate data for r_c12_na_be9
+create rate data for r_na22_an_al25
+create rate data for r_al25_na_na22
+create rate data for r_f19_an_na22
+create rate data for r_na22_na_f19
+create rate data for r_be10_an_c13
+create rate data for r_c13_na_be10
+create rate data for r_na23_an_al26
+create rate data for r_al26_na_na23
+create rate data for r_na24_an_al27
+create rate data for r_al27_na_na24
+create rate data for r_ne20_an_mg23
+create rate data for r_mg23_na_ne20
+create rate data for r_ne21_an_mg24
+create rate data for r_mg24_na_ne21
+create rate data for r_ne22_an_mg25
+create rate data for r_mg25_na_ne22
+create rate data for r_c12_an_o15
+create rate data for r_o15_na_c12
+create rate data for r_al27_an_p30
+create rate data for r_p30_na_al27
+create rate data for r_o15_an_ne18
+create rate data for r_ne18_na_o15
+create rate data for r_o16_an_ne19
+create rate data for r_ne19_na_o16
+create rate data for r_o17_an_ne20
+create rate data for r_ne20_na_o17
+create rate data for r_o18_an_ne21
+create rate data for r_ne21_na_o18
+create rate data for r_f18_an_na21
+create rate data for r_na21_na_f18
+create rate data for r_si28_an_s31
+create rate data for r_s31_na_si28
+create rate data for r_si29_an_s32
+create rate data for r_s32_na_si29
+create rate data for r_si30_an_s33
+create rate data for r_s33_na_si30
+create rate data for r_mg23_ag_si27
+create rate data for r_si27_ga_mg23
+create rate data for r_al26_ag_p30
+create rate data for r_p30_ga_al26
+create rate data for r_mg25_ag_si29
+create rate data for r_si29_ga_mg25
+create rate data for r_mg26_ag_si30
+create rate data for r_si30_ga_mg26
+create rate data for r_n14_ag_f18
+create rate data for r_f18_ga_n14
+create rate data for r_n15_ag_f19
+create rate data for r_f19_ga_n15
+create rate data for r_na21_ag_al25
+create rate data for r_al25_ga_na21
+create rate data for r_f19_ag_na23
+create rate data for r_na23_ga_f19
+create rate data for r_na22_ag_al26
+create rate data for r_al26_ga_na22
+create rate data for r_na23_ag_al27
+create rate data for r_al27_ga_na23
+create rate data for r_f17_ag_na21
+create rate data for r_na21_ga_f17
+create rate data for r_ne19_ag_mg23
+create rate data for r_mg23_ga_ne19
+create rate data for r_ne21_ag_mg25
+create rate data for r_mg25_ga_ne21
+create rate data for r_al27_ag_p31
+create rate data for r_p31_ga_al27
+create rate data for r_o16_ga_c12
+create rate data for r_ne22_ag_mg26
+create rate data for r_mg26_ga_ne22
+create rate data for r_o14_ag_ne18
+create rate data for r_ne18_ga_o14
+create rate data for r_o15_ag_ne19
+create rate data for r_ne19_ga_o15
+create rate data for r_o17_ag_ne21
+create rate data for r_ne21_ga_o17
+create rate data for r_ne22_ga_o18
+create rate data for r_f18_ag_na22
+create rate data for r_na22_ga_f18
+create rate data for r_si27_ag_s31
+create rate data for r_s31_ga_si27
+create rate data for r_si28_ag_s32
+create rate data for r_s32_ga_si28
+create rate data for r_si29_ag_s33
+create rate data for r_s33_ga_si29
+create rate data for r_si30_ag_s34
+create rate data for r_s34_ga_si30
+create rate data for r_c12_to_he4_he4_he4
+create rate data for r_h2_h2_to_he4
+create rate data for r_he4_to_h2_h2
+create rate data for r_h1_na23_to_c12_c12
+create rate data for r_c12_c12_to_h1_na23
+create rate data for r_he4_si28_to_o16_o16
+create rate data for r_o16_o16_to_he4_si28
+create rate data for r_h1_p31_to_o16_o16
+create rate data for r_o16_o16_to_h1_p31
+create rate data for r_he4_ne20_to_c12_c12
+create rate data for r_c12_c12_to_he4_ne20
+create rate data for r_he3_ag_be7
+create rate data for r_be7_ga_he3
+create rate data for r_neut_be7_to_he4_he4
+create rate data for r_he4_he4_to_neut_be7
+create rate data for r_neut_he3_to_h2_h2
+create rate data for r_h2_h2_to_neut_he3
+create rate data for r_neut_he4_he4_to_be9
+create rate data for r_be9_to_neut_he4_he4
+create rate data for r_neut_mg23_to_c12_c12
+create rate data for r_c12_c12_to_neut_mg23
+create rate data for r_neut_s31_to_o16_o16
+create rate data for r_o16_o16_to_neut_s31
+create rate data for r_h1_h1_he4_to_he3_he3
+create rate data for r_h1_p31_to_c12_ne20
+create rate data for r_c12_ne20_to_h1_p31
+create rate data for r_h2_be7_to_h1_he4_he4
+create rate data for r_h1_he4_he4_to_h2_be7
+create rate data for r_h2_c13_to_neut_n14
+create rate data for r_neut_n14_to_h2_c13
+create rate data for r_h1_he4_to_h2_he3
+create rate data for r_h2_he3_to_h1_he4
+create rate data for r_h2_he4_he4_to_h1_be9
+create rate data for r_h1_be9_to_h2_he4_he4
+create rate data for r_h2_li7_to_neut_he4_he4
+create rate data for r_neut_he4_he4_to_h2_li7
+create rate data for r_he4_si28_to_c12_ne20
+create rate data for r_c12_ne20_to_he4_si28
+create rate data for r_h1_he4_he4_to_neut_b8
+create rate data for r_neut_b8_to_h1_he4_he4
+create rate data for r_c12_o16_to_he4_mg24
+create rate data for r_he4_mg24_to_c12_o16
+create rate data for r_neut_h1_h1_to_h1_h2
+create rate data for r_h1_h2_to_neut_h1_h1
+create rate data for r_he3_be7_to_h1_h1_he4_he4
+create rate data for r_h1_h1_he4_he4_to_he3_be7
+create rate data for r_neut_s31_to_c12_ne20
+create rate data for r_c12_ne20_to_neut_s31
+create rate data for r_h1_al27_to_c12_o16
+create rate data for r_c12_o16_to_h1_al27
+create rate data for r_c12_o16_to_neut_si27
+create rate data for r_neut_si27_to_c12_o16
+create rate data for r_h1_wk_neut
+create rate data for r_f18_wk_o18
+create rate data for r_na21_wk_ne21
+create rate data for r_na22_wk_ne22
+create rate data for r_na23_wk-minus_mg23
+create rate data for r_na24_wk-minus_mg24
+create rate data for r_ne18_wk_f18
+create rate data for r_ne19_wk_f19
+create rate data for r_mg26_wk-minus_al26
+create rate data for r_al26_wk_mg26
+create rate data for r_mg23_wk_na23
+create rate data for r_ne21_wk-minus_na21
+create rate data for r_ne22_wk-minus_na22
+create rate data for r_n13_wk_c13
+create rate data for r_mg25_wk-minus_al25
+create rate data for r_f18_wk-minus_ne18
+create rate data for r_neut_wk-minus_h1
+create rate data for r_f19_wk-minus_ne19
+create rate data for r_o14_wk_n14
+create rate data for r_o15_wk_n15
+create rate data for r_h1_h1_ec_h2
+create rate data for r_he3_li7_to_neut_h1_he4_he4
+create rate data for r_o17_wk-minus_f17
+create rate data for r_al25_wk_mg25
+create rate data for r_f17_wk_o17
+create rate data for r_o18_wk-minus_f18
+create rate data for r_p30_wk_si30
+create rate data for r_h1_h1_wk_h2
+create rate data for r_p31_wk-minus_s31
+create rate data for r_s31_wk_p31
+create rate data for r_al27_wk-minus_si27
+create rate data for r_si27_wk_al27
+create rate data for r_be7_wk_li7
+create rate data for r_b8_wk_he4_he4
+create rate data for r_mg24_wk_na24
+create rate data for r_si30_wk-minus_p30
+                           number not already in cache:         394
+ this will take some time .....
+write /Users/mchau/mesa/data/rates_data/cache/r_al25_ng_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_gn_al25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_ng_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_gn_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be9_ng_be10_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be10_gn_be9_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_ng_c13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c13_gn_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_ng_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_gn_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_ng_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_gn_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he3_ng_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_gn_he3_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_ng_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_gn_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_ng_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_gn_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_ng_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_gn_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n13_ng_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_gn_n13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_ng_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n15_gn_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_ng_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_gn_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_ng_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_gn_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_ng_na24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na24_gn_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne18_ng_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_gn_ne18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_ng_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_gn_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_ng_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_gn_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_ng_ne22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_gn_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_pg_h2_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_gp_neut_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o14_ng_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_gn_o14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_ng_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_gn_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_ng_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_gn_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_ng_o18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o18_gn_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_ng_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_gn_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s31_ng_s32_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s32_gn_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s32_ng_s33_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s33_gn_s32_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s33_ng_s34_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s34_gn_s33_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_ng_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_gn_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_ng_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_gn_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_ng_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_gn_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c13_pn_n13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n13_np_c13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_pn_ne18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne18_np_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_pn_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_np_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_li7_pn_be7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be7_np_li7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_pn_al25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al25_np_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_pn_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_np_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_pn_o14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o14_np_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n15_pn_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_np_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_pn_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_np_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na24_pn_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_np_na24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_pn_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_np_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_pn_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_np_ne22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_pn_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_np_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o18_pn_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_np_o18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_pn_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s31_np_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_pn_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_np_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_pn_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_np_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_pg_n13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n13_gp_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c13_pg_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_gp_c13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_pg_ne18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne18_gp_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_pg_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_gp_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_pg_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_gp_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_pg_he3_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he3_gp_h2_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_pg_al25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al25_gp_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_pg_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_gp_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_pg_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_gp_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be7_pg_b8_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_b8_gp_be7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n13_pg_o14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o14_gp_n13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_pg_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_gp_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n15_pg_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_gp_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_pg_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_gp_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_pg_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_gp_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na24_pg_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_gp_na24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_pg_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_gp_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_pg_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_gp_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_pg_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_gp_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_pg_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_gp_ne22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_pg_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_gp_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_pg_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_gp_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o18_pg_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_gp_o18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_pg_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s31_gp_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_pg_s32_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s32_gp_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_pg_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_gp_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_pg_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_gp_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_pg_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_gp_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_ap_ne22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_pa_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_ap_li7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_li7_pa_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_li7_ap_be10_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be10_pa_li7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_ap_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_pa_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_ap_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_pa_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_ap_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_pa_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n13_ap_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_pa_n13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_ap_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_pa_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n15_ap_o18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o18_pa_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_ap_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_pa_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_ap_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_pa_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_ap_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_pa_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_ap_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_pa_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne18_ap_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_pa_ne18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_ap_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_pa_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_ap_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_pa_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_ap_na24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na24_pa_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al25_ap_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_pa_al25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o14_ap_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_pa_o14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_ap_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_pa_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_ap_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_pa_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_ap_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_pa_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_ap_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n15_pa_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_ap_s33_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s33_pa_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_ap_s34_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s34_pa_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_ap_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_pa_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_ap_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_pa_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_ap_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_pa_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_an_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_na_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_an_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_na_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_an_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_na_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c13_an_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_na_c13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_an_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_na_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n15_an_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_na_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be9_an_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_na_be9_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_an_al25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al25_na_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_an_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_na_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be10_an_c13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c13_na_be10_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_an_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_na_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na24_an_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_na_na24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_an_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_na_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_an_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_na_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_an_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_na_ne22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_an_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_na_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_an_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_na_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_an_ne18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne18_na_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_an_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_na_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_an_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne20_na_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o18_an_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_na_o18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_an_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_na_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_an_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s31_na_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_an_s32_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s32_na_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_an_s33_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s33_na_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_ag_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_ga_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_ag_p30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_ga_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_ag_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_ga_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_ag_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_ga_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n14_ag_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_ga_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n15_ag_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_ga_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_ag_al25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al25_ga_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_ag_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_ga_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_ag_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_ga_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_ag_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_ga_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_ag_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_ga_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_ag_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_ga_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_ag_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_ga_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_ag_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_ga_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_ga_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_ag_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_ga_ne22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o14_ag_ne18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne18_ga_o14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_ag_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_ga_o15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_ag_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_ga_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_ga_o18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_ag_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_ga_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_ag_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s31_ga_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si28_ag_s32_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s32_ga_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si29_ag_s33_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s33_ga_si29_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_ag_s34_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s34_ga_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_to_he4_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_h2_to_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_to_h2_h2_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_na23_to_c12_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_c12_to_h1_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_si28_to_o16_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_o16_to_he4_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_p31_to_o16_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_o16_to_h1_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_ne20_to_c12_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_c12_to_he4_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he3_ag_be7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be7_ga_he3_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_be7_to_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_he4_to_neut_be7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_he3_to_h2_h2_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_h2_to_neut_he3_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_he4_he4_to_be9_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be9_to_neut_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_mg23_to_c12_c12_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_c12_to_neut_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_s31_to_o16_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o16_o16_to_neut_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_h1_he4_to_he3_he3_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_p31_to_c12_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_ne20_to_h1_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_be7_to_h1_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_he4_he4_to_h2_be7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_c13_to_neut_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_n14_to_h2_c13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_he4_to_h2_he3_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_he3_to_h1_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_he4_he4_to_h1_be9_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_be9_to_h2_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h2_li7_to_neut_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_he4_he4_to_h2_li7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_si28_to_c12_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_ne20_to_he4_si28_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_he4_he4_to_neut_b8_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_b8_to_h1_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_o16_to_he4_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he4_mg24_to_c12_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_h1_h1_to_h1_h2_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_h2_to_neut_h1_h1_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he3_be7_to_h1_h1_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_h1_he4_he4_to_he3_be7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_s31_to_c12_ne20_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_ne20_to_neut_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_al27_to_c12_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_o16_to_h1_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_c12_o16_to_neut_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_si27_to_c12_o16_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_wk_neut_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_wk_o18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na21_wk_ne21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na22_wk_ne22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na23_wk-minus_mg23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_na24_wk-minus_mg24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne18_wk_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne19_wk_f19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg26_wk-minus_al26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al26_wk_mg26_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg23_wk_na23_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne21_wk-minus_na21_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_ne22_wk-minus_na22_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_n13_wk_c13_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg25_wk-minus_al25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f18_wk-minus_ne18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_neut_wk-minus_h1_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f19_wk-minus_ne19_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o14_wk_n14_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o15_wk_n15_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_h1_ec_h2_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_he3_li7_to_neut_h1_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o17_wk-minus_f17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al25_wk_mg25_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_f17_wk_o17_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_o18_wk-minus_f18_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p30_wk_si30_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_h1_h1_wk_h2_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_p31_wk-minus_s31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_s31_wk_p31_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_al27_wk-minus_si27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si27_wk_al27_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_be7_wk_li7_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_b8_wk_he4_he4_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_mg24_wk_na24_1.bin
+write /Users/mchau/mesa/data/rates_data/cache/r_si30_wk-minus_p30_1.bin
+                                          species  mass          49    1.0000000000000000D+00
+
+                                        relax_num_steps         300
+
+ hydro_solver_step returned ierr          -1
+ s% model_number           1
+ nz        1707
+ s% num_retries           0
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           8       1
+         10   5.477552   5088.775 -21.601253 -21.601253   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977798    551      1
+-5.0000E+00   5.477135   1.463475 -99.000000 -22.245260 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071531      3
+ 9.5000E-05  -3.273907   2.708096 -99.000000 -99.000000  -8.252225   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         20   5.477555   4891.857 -21.601270 -21.601270   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977656    550      1
+-5.0000E+00   5.477112   1.462489 -99.000000 -22.245277 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071537      3
+ 1.9500E-04  -3.273880   2.637567 -99.000000 -99.000000  -8.183843   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         30   5.477555   4770.778 -21.601279 -21.601279   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977634    551      1
+-5.0000E+00   5.477108   1.461982 -99.000000 -22.245286 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071537      3
+ 2.9500E-04  -3.273875   2.593015 -99.000000 -99.000000  -8.159051   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         40   5.477555   4683.421 -21.601285 -21.601285   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977627    551      1
+-5.0000E+00   5.477108   1.461630 -99.000000 -22.245292 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 3.9500E-04  -3.273873   2.560206 -37.327719 -99.000000  -8.145312   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         50   5.477556   4615.277 -21.601289 -21.601289   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977624    550      1
+-5.0000E+00   5.477107   1.461353 -99.000000 -22.245296 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 4.9500E-04  -3.273873   2.534191 -99.000000 -99.000000  -8.135796   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         60   5.477556   4560.643 -21.601292 -21.601292   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977623    551      1
+-5.0000E+00   5.477107   1.461124 -99.000000 -22.245299 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 5.9500E-04  -3.273872   2.513046 -99.000000 -99.000000  -8.128576   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         70   5.477556   4514.985 -21.601295 -21.601295   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977622    550      1
+-5.0000E+00   5.477107   1.460927 -99.000000 -22.245302 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 6.9500E-04  -3.273872   2.495173 -99.000000 -99.000000  -8.122591   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         80   5.477556   4476.407 -21.601297 -21.601297   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977621    551      1
+-5.0000E+00   5.477107   1.460754 -99.000000 -22.245304 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 7.9500E-04  -3.273871   2.479919 -99.000000 -99.000000  -8.117404   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         90   5.477556   4443.083 -21.601298 -21.601298   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977621    550      1
+-5.0000E+00   5.477107   1.460598 -99.000000 -22.245305 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 8.9500E-04  -3.273871   2.466627 -37.327719 -99.000000  -8.112712   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        100   5.477556   4413.965 -21.601300 -21.601300   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977621    547      1
+-5.0000E+00   5.477107   1.460456 -99.000000 -22.245306 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 9.9500E-04  -3.273871   2.454922 -99.000000 -99.000000  -8.108391   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        110   5.477556   4388.204 -21.601301 -21.601301   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    546      1
+-5.0000E+00   5.477107   1.460327 -99.000000 -22.245308 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 1.0950E-03  -3.273871   2.444495 -99.000000 -99.000000  -8.104368   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        120   5.477556   4365.535 -21.601302 -21.601302   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    548      1
+-5.0000E+00   5.477107   1.460208 -99.000000 -22.245309 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 1.1950E-03  -3.273871   2.435259 -99.000000 -99.000000  -8.100655   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        130   5.477556   4344.774 -21.601303 -21.601303   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    545      1
+-5.0000E+00   5.477107   1.460097 -99.000000 -22.245309 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 1.2950E-03  -3.273871   2.426755 -99.000000 -99.000000  -8.097104   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        140   5.477557   4326.247 -21.601303 -21.601303   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    545      1
+-5.0000E+00   5.477107   1.459993 -99.000000 -22.245310 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 1.3950E-03  -3.273870   2.419125 -99.000000 -99.000000  -8.093805   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        150   5.477557   4309.523 -21.601304 -21.601304   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    546      1
+-5.0000E+00   5.477107   1.459897 -99.000000 -22.245311 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 1.4950E-03  -3.273870   2.412204 -99.000000 -99.000000  -8.090717   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        160   5.477557   4294.199 -21.601304 -21.601304   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.459806 -99.000000 -22.245311 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 1.5950E-03  -3.273870   2.405834 -99.000000 -99.000000  -8.087793   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        170   5.477557   4280.075 -21.601305 -21.601305   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.459720 -99.000000 -22.245312 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 1.6950E-03  -3.273870   2.399939 -99.000000 -99.000000  -8.085018   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        180   5.477557   4266.979 -21.601305 -21.601305   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.459639 -99.000000 -22.245312 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 1.7950E-03  -3.273870   2.394454 -99.000000 -99.000000  -8.082375   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        190   5.477557   4254.916 -21.601306 -21.601306   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.459562 -99.000000 -22.245313 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 1.8950E-03  -3.273870   2.389382 -99.000000 -99.000000  -8.079880   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        200   5.477557   4243.828 -21.601306 -21.601306   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    548      1
+-5.0000E+00   5.477108   1.459490 -99.000000 -22.245313 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 1.9950E-03  -3.273870   2.384704 -99.000000 -99.000000  -8.077534   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        210   5.477557   4233.328 -21.601306 -21.601306   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    548      1
+-5.0000E+00   5.477108   1.459420 -99.000000 -22.245313 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.0950E-03  -3.273870   2.380261 -99.000000 -99.000000  -8.075268   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        220   5.477557   4223.216 -21.601306 -21.601306   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    546      1
+-5.0000E+00   5.477108   1.459353 -99.000000 -22.245313 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.1950E-03  -3.273870   2.375974 -99.000000 -99.000000  -8.073046   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        230   5.477557   4214.074 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    546      1
+-5.0000E+00   5.477108   1.459290 -99.000000 -22.245313 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.2950E-03  -3.273870   2.372083 -99.000000 -99.000000  -8.070999   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        240   5.477557   4205.517 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    546      1
+-5.0000E+00   5.477108   1.459230 -99.000000 -22.245314 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.3950E-03  -3.273870   2.368431 -99.000000 -99.000000  -8.069052   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        250   5.477557   4197.396 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    546      1
+-5.0000E+00   5.477108   1.459172 -99.000000 -22.245314 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.4950E-03  -3.273870   2.364957 -99.000000 -99.000000  -8.067174   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        260   5.477557   4189.748 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.459116 -99.000000 -22.245314 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 2.5950E-03  -3.273870   2.361677 -99.000000 -99.000000  -8.065375   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        270   5.477557   4182.636 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.459063 -99.000000 -22.245314 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.6950E-03  -3.273870   2.358619 -99.000000 -99.000000  -8.063673   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        280   5.477557   4175.809 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.459011 -99.000000 -22.245314 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.7950E-03  -3.273870   2.355678 -99.000000 -99.000000  -8.062014   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        290   5.477557   4169.332 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    547      1
+-5.0000E+00   5.477108   1.458961 -99.000000 -22.245314 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.8950E-03  -3.273870   2.352882 -99.000000 -99.000000  -8.060413   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        300   5.477557   4163.176 -21.601307 -21.601307   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977620    548      1
+-5.0000E+00   5.477108   1.458913 -99.000000 -22.245314 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      2
+ 2.9950E-03  -3.273870   2.350219 -37.327719 -99.000000  -8.058867   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+ finished doing relax num steps
+
+
+                                relax_to_radiative_core
+
+         10   5.477558   3993.661 -21.601295 -21.601295   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977619    545      0
+-2.2907E+00   5.477109   1.457062 -99.000000 -22.245302 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071538      3
+ 1.0230E-02  -3.273868   2.274303 -99.000000 -99.000000  -8.001472   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+           waiting for fully convective core to develop          10    1.9593056538356410D-01
+         20   5.479713   3920.855 -21.567208 -21.567208   1.000000   1.000000   0.715500   0.000715   0.270300  -7.977518    544      0
+ 7.1957E-01   5.479262   1.453413 -99.000000 -22.211214 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071363      3
+ 1.0486E+01  -3.270598   2.235044 -99.000000 -99.000000  -7.960898   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+           waiting for fully convective core to develop          20    3.8449717083357766D-02
+         30   5.604705   4056.364 -19.236514 -19.236514   1.000000   1.000000   0.715500   0.000715   0.270300  -7.562132    557      0
+ 2.4517E+00   5.604705   1.318617 -99.000000 -19.880521 -99.000000   0.000000   0.270300   0.006643   0.014200   0.070930      3
+ 1.4005E+03  -2.902198   2.024475 -99.000000 -99.000000  -7.862287   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          30    7.8130120973601835D-08
+         40   5.789572   4245.275 -16.096964 -16.096964   1.000000   1.000000   0.715500   0.000715   0.270300  -6.929226    591      0
+ 2.9562E+00   5.789572   1.121287 -99.000000 -16.740970 -99.000000   0.000000   0.270300   0.006643   0.014200   0.070784      3
+ 7.0712E+03  -2.350286   1.708890 -99.000000 -99.000000  -7.693151   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          40    7.8130120307468021D-08
+         50   5.973122   4404.227 -13.324823 -13.324823   1.000000   1.000000   0.715500   0.000715   0.270300  -6.295890    613      0
+ 3.4588E+00   5.973122   0.928635 -99.000000 -13.968826 -99.000000   0.000000   0.270300   0.006643   0.014200   0.070752      3
+ 2.5119E+04  -1.800226   1.387443 -99.000000 -99.000000  -7.516579   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          50    7.8130120973601835D-08
+         60   6.154278   4520.499 -10.882570 -10.882570   1.000000   1.000000   0.715500   0.000715   0.270300  -5.668668    635      0
+ 3.9640E+00   6.154278   0.741014 -99.000000 -11.526598 -99.000000   0.000000   0.270300   0.006643   0.014200   0.070764      3
+ 8.2690E+04  -1.256532   1.057467 -99.000000 -99.000000  -7.330677   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          60    7.8130120973601835D-08
+         70   6.332238   4578.109  -8.722084  -8.722084   1.000000   1.000000   0.715500   0.000715   0.270300  -5.052103    659      0
+ 4.4763E+00   6.332238   0.558541 -99.000000  -9.375662 -99.000000   0.000000   0.270300   0.006643   0.014200   0.070778      3
+ 2.6873E+05  -0.722396   0.714520 -99.000000 -99.000000  -7.136882   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          70    7.8130120973601835D-08
+         80   6.505869   4551.099  -6.221714  -6.221714   1.000000   1.000000   0.715500   0.000715   0.270300  -4.449753    683      0
+ 5.0022E+00   6.505869   0.381698 -99.000000  -7.483658 -99.000000   0.000000   0.270300   0.006643   0.014200   0.070796      3
+ 8.8564E+05  -0.201162   0.350555 -21.975190 -99.000000  -6.930860   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          80    7.8130121639735650D-08
+                 finished relax to begin radiative core          85    2.8833917403050051D-03
+
+ finished doing relax_to_radiative_core
+
+                             set_initial_number_retries           0
+ net name mesa_49.net
+ kap_option gs98
+ kap_CO_option gs98_co
+ kap_lowT_option lowT_fa05_gs98
+                                        OMP_NUM_THREADS          10
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+         10   6.589426   4495.932  -4.520836  -4.520836   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147828    697      0
+-4.2874E+00   6.589426   0.295697 -99.000000  -6.626715 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 2.5959E-04   0.054714   0.157367 -99.000000 -99.000000  -6.817142   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+         20   6.589426   4495.932  -4.516514  -4.516514   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147828    697      0
+-3.4956E+00   6.589426   0.295697 -99.000000  -6.626715 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 1.8669E-03   0.054714   0.157367 -19.624942 -99.000000  -6.817142   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+         30   6.589426   4495.932  -4.498175  -4.498175   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147828    697      0
+-2.7037E+00   6.589426   0.295697 -99.000000  -6.626715 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 1.1819E-02   0.054714   0.157367 -20.169010 -99.000000  -6.817142   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+         40   6.589426   4495.932  -4.470860  -4.470860   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147828    697      0
+-1.9119E+00   6.589426   0.295697 -99.000000  -6.626715 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 7.3439E-02   0.054714   0.157367 -20.169010 -99.000000  -6.817142   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+         50   6.589426   4495.932  -4.460815  -4.460815   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147828    697      0
+-1.1201E+00   6.589426   0.295697 -99.000000  -6.626715 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 4.5497E-01   0.054714   0.157367 -99.000000 -99.000000  -6.817142   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+save photos/x050 for model 50
+         60   6.589427   4495.932  -4.457219  -4.457219   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147827    697      0
+-3.2831E-01   6.589427   0.295697 -99.000000  -6.626713 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 2.8173E+00   0.054714   0.157367 -19.867980 -99.000000  -6.817142   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+         70   6.589428   4495.930  -4.456505  -4.456505   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147822    697      0
+ 4.6351E-01   6.589428   0.295696 -99.000000  -6.626700 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 1.7444E+01   0.054718   0.157364 -99.000000 -99.000000  -6.817140   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+         80   6.589435   4495.923  -4.456383  -4.456383   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147790    697      0
+ 1.2553E+00   6.589435   0.295688 -99.000000  -6.626619 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 1.0801E+02   0.054744   0.157345 -99.000000 -99.000000  -6.817128   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+         90   6.589483   4495.880  -4.455626  -4.455626   1.000000   1.000000   0.715500   0.000715   0.270300  -4.147595    697      0
+ 2.0471E+00   6.589483   0.295637 -99.000000  -6.626123 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071080      5
+ 6.6878E+02   0.054898   0.157226 -99.000000 -99.000000  -6.817056   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        100   6.589774   4495.614  -4.450960  -4.450960   1.000000   1.000000   0.715500   0.000715   0.270300  -4.146390    697      0
+ 2.8389E+00   6.589774   0.295321 -99.000000  -6.623054 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071085      3
+ 4.1409E+03   0.055857   0.156492 -99.000000 -99.000000  -6.816611   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+save photos/x100 for model 100
+        110   6.591558   4493.967  -4.422712  -4.422712   1.000000   1.000000   0.715500   0.000715   0.270300  -4.138951    697      0
+ 3.6308E+00   6.591558   0.293387 -99.000000  -6.604243 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071114      4
+ 2.5639E+04   0.061746   0.151986 -99.000000 -99.000000  -6.813872   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+        120   6.601817   4484.005  -4.277755  -4.277755   1.000000   1.000000   0.715500   0.000715   0.270300  -4.093863    698      0
+ 4.4226E+00   6.601817   0.282053 -99.000000  -6.494525 -99.000000   0.000000   0.270300   0.006643   0.014200   0.071338      5
+ 1.5875E+05   0.096612   0.125463 -99.000000 -99.000000  -6.797645   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+        130   6.646224   4433.133  -3.992145  -3.992145   1.000000   1.000000   0.715500   0.000715   0.270300  -3.846549    702      0
+ 5.2144E+00   6.646224   0.229046 -99.000000  -5.991153 -99.000000   0.000000   0.270300   0.006643   0.014200   0.073569      5
+ 9.8295E+05   0.269958  -0.000372 -19.867980 -99.000000  -6.718046   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+        140   6.742446   4370.242  -3.450871  -3.450871   1.000000   1.000000   0.715500   0.000715   0.270300  -3.090166    716      0
+ 5.7282E+00   6.742446   0.116504 -99.000000  -4.878528 -99.000000   0.000000   0.270300   0.006643   0.014200   0.084510      5
+ 4.9292E+06   0.739266  -0.250276 -18.663860 -99.000000  -6.557800   0.000000   0.002418   0.001366   0.000575  0.000E+00    lgRho_cntr
+
+        150   6.861950   4702.288  -2.303435  -2.303435   1.000000   1.000000   0.715495   0.000715   0.270300  -2.237760    730      0
+ 5.9622E+00   6.861950   0.045238 -99.000000  -3.700565 -99.000000   0.000000   0.270305   0.006643   0.014200   0.097200      5
+ 1.2540E+07   1.280038  -0.265593 -99.000000 -99.000000  -6.582241   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+save photos/x150 for model 150
+        160   7.042065   5564.102  -0.848089  -0.848089   1.000000   1.000000   0.715372   0.000715   0.270300  -1.530838    745      0
+ 6.0579E+00   7.042065   0.025821 -51.983404  -2.272459 -99.000000   0.000000   0.270427   0.006643   0.014200   0.098888      5
+ 2.2477E+07   1.842707  -0.012084  -8.273660 -16.242827  -6.730090   0.000000   0.002411   0.001366   0.000575  0.000E+00    varcontrol
+
+        170   7.141026   5792.918  -0.083006  -0.083006   1.000000   1.000000   0.713602   0.002372   0.270300  -1.697271    789      0
+ 6.7645E+00   7.141026  -0.044528 -46.636424  -1.684707 -99.000000   0.000000   0.271944   0.006642   0.014200   0.083946      5
+ 5.2036E+07   1.924153  -0.082773  -6.144828 -13.327719  -6.725046   0.000000   0.000786   0.001366   0.000575  0.000E+00  max increase
+
+        180   7.140972   5810.138  -0.067321  -0.067321   1.000000   1.000000   0.699854   0.003564   0.270300  -1.650333    774      0
+ 7.5563E+00   7.140972  -0.039357 -46.539025  -1.722038 -99.000000   0.000000   0.285546   0.006639   0.014200   0.086116      5
+ 2.3316E+08   1.946742  -0.067274  -6.131592 -13.301453  -6.738069   0.000000   0.000011   0.001366   0.000575  0.000E+00  max increase
+
+        190   7.153646   5841.344  -0.034399  -0.034398   1.000000   1.000000   0.616416   0.003563   0.270300  -1.617394    770      0
+ 8.0937E+00   7.153646  -0.027534 -45.522923  -1.693687 -99.000000   0.000000   0.368981   0.006604   0.014200   0.091626      5
+ 1.2038E+09   2.000922  -0.034322  -5.807417 -12.883594  -6.765032   0.000000   0.000012   0.001366   0.000575  0.000E+00      XHe_cntr
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        200   7.170873   5875.789   0.004855   0.004857   1.000000   1.000000   0.514630   0.003560   0.270300  -1.575322    774      0
+ 8.0447E+00   7.170873  -0.013014 -44.265119  -1.642687 -99.000000   0.000000   0.470760   0.006513   0.014200   0.099700      5
+ 2.3420E+09   2.071968   0.004930  -5.423968 -12.275173  -6.797191   0.000000   0.000012   0.001366   0.000575  0.000E+00      XHe_cntr
+
+save photos/x200 for model 200
+        210   7.189877   5905.429   0.045049   0.045052   1.000000   1.000000   0.413271   0.003563   0.270300  -1.527506    776      0
+ 8.0220E+00   7.189877   0.002708 -42.974560  -1.582411 -99.000000   0.000000   0.572105   0.006308   0.014200   0.109942      5
+ 3.4202E+09   2.149777   0.045116  -5.116036 -11.602544  -6.829332   0.000000   0.000014   0.001366   0.000575  0.000E+00       XH_cntr
+
+        220   7.210811   5928.795   0.086204   0.086209   1.000000   1.000000   0.311775   0.003608   0.270300  -1.471026    777      0
+ 7.9960E+00   7.210811   0.019850 -41.625847  -1.511516 -99.000000   0.000000   0.673582   0.005846   0.014200   0.123537      5
+ 4.4380E+09   2.236183   0.086259  -4.933208 -10.947801  -6.860890   0.000000   0.000015   0.001366   0.000575  0.000E+00       XH_cntr
+
+        230   7.233757   5944.601   0.128717   0.128721   1.000000   1.000000   0.210777   0.003893   0.270300  -1.398000    776      0
+ 7.9772E+00   7.233757   0.038785 -40.194319  -1.428580 -99.000000   0.000000   0.774581   0.004861   0.014200   0.142515      5
+ 5.4035E+09   2.334267   0.128755  -4.839515 -10.342511  -6.891568   0.000000   0.000018   0.001366   0.000575  0.000E+00      XHe_cntr
+
+        240   7.260447   5950.112   0.172376   0.172381   1.000000   1.000000   0.108008   0.005082   0.270300  -1.312550    779      0
+ 7.9379E+00   7.260447   0.059790 -38.622095  -1.332661 -99.000000   0.000000   0.877505   0.003208   0.014200   0.170648      5
+ 6.3212E+09   2.446195   0.172373  -4.786699  -9.758070  -6.920276   0.000000   0.000026   0.001366   0.000575  0.000E+00      XHe_cntr
+
+        250   7.283193   5941.473   0.203692   0.203697   1.000000   0.993565   0.026990   0.006605   0.270300  -1.230118    794      0
+ 7.6197E+00   7.283193   0.076693 -37.263239  -1.251875 -99.000000   0.006435   0.958783   0.002052   0.014200   0.204874      5
+ 6.9774E+09   2.546275   0.203656  -4.782426  -9.358501  -6.937337   0.000000   0.000037   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+save photos/x250 for model 250
+        260   7.285649   5936.642   0.221371   0.221376   1.000000   0.988163   0.007686   0.006928   0.270300  -1.111045    798      0
+ 7.4359E+00   7.285649   0.086252 -36.789413  -1.214043 -99.000000   0.011837   0.978145   0.001846   0.014200   0.222804      5
+ 7.2924E+09   2.605298   0.221362  -4.757912  -9.238343  -6.947013   0.000000   0.000040   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+        270   7.285581   5932.223   0.237095   0.237100   1.000000   0.983159   0.002335   0.007009   0.270300  -0.991125    810      0
+ 7.3732E+00   7.285581   0.094762 -36.492946  -1.183917 -99.000000   0.016841   0.983509   0.001793   0.014200   0.234389      5
+ 7.5432E+09   2.654452   0.237088  -4.727902  -9.159015  -6.955573   0.000000   0.000040   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+        280   7.285666   5926.784   0.251837   0.251842   1.000000   0.977324   0.000713   0.007033   0.270300  -0.876884    812      0
+ 7.3209E+00   7.285666   0.102925 -36.247680  -1.156528 -99.000000   0.022676   0.985136   0.001778   0.014200   0.243548      5
+ 7.7644E+09   2.699527   0.251820  -4.700892  -9.090485  -6.963220   0.000000   0.000040   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+        290   7.286070   5920.408   0.265564   0.265569   1.000000   0.972070   0.000217   0.007040   0.270300  -0.768375    820      0
+ 7.2667E+00   7.286070   0.110719 -36.033085  -1.131434 -99.000000   0.027930   0.985633   0.001773   0.014200   0.251671      5
+ 7.9601E+09   2.741913   0.265538  -4.677933  -9.029627  -6.969966   0.000000   0.000040   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        300   7.286732   5913.231   0.278179   0.278184   1.000000   0.968307   0.000066   0.007042   0.270300  -0.665418    828      0
+ 7.2096E+00   7.286732   0.118073 -35.841025  -1.108570 -99.000000   0.031693   0.985785   0.001772   0.014200   0.259229      5
+ 8.1322E+09   2.781970   0.278139  -4.659015  -8.975389  -6.975788   0.000000   0.000041   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+save photos/x300 for model 300
+        310   7.287570   5905.480   0.289689   0.289694   1.000000   0.962666   0.000020   0.007042   0.270300  -0.567707    834      0
+ 7.1523E+00   7.287570   0.124962 -35.666698  -1.087845 -99.000000   0.037334   0.985831   0.001771   0.014200   0.266390      5
+ 8.2830E+09   2.819840   0.289639  -4.643398  -8.927243  -6.980761   0.000000   0.000041   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+        320   7.288480   5897.294   0.300153   0.300158   1.000000   0.959128   0.000006   0.007042   0.270300  -0.474569    835      0
+ 7.0955E+00   7.288480   0.131391 -35.508395  -1.069065 -99.000000   0.040872   0.985845   0.001771   0.014200   0.273259      5
+ 8.4152E+09   2.855694   0.300086  -4.630639  -8.884316  -6.984958   0.000000   0.000041   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+        330   7.289423   5888.854   0.309649   0.309654   1.000000   0.954025   0.000002   0.007042   0.270300  -0.385700    838      0
+ 7.0403E+00   7.289423   0.137375 -35.363417  -1.052038 -99.000000   0.045975   0.985849   0.001771   0.014200   0.279865      5
+ 8.5315E+09   2.889635   0.309567  -4.620286  -8.845889  -6.988487   0.000000   0.000041   0.001365   0.000575  0.000E+00    lg_XH_cntr
+
+        340   7.290673   5877.817   0.320477   0.320482   1.000000   0.951157   0.000000   0.007042   0.270300  -0.278446    843      0
+ 7.3249E+00   7.290673   0.144407 -35.193643  -1.032534 -99.000000   0.048843   0.985850   0.001771   0.014200   0.287898      5
+ 8.6601E+09   2.930250   0.320372  -4.609950  -8.802265  -6.992122   0.000000   0.000041   0.001365   0.000575  0.000E+00  max increase
+
+        350   7.302256   5786.200   0.376183   0.376188   1.000000   0.922292   0.000000   0.007042   0.270300   0.419000    888      0
+ 7.9497E+00   7.302256   0.185813 -34.086378  -0.927882 -99.000000   0.077708   0.985851   0.001771   0.014200   0.340706      7
+ 9.2765E+09   3.184422   0.375893  -4.585259  -8.569740  -7.001979   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+save photos/x350 for model 350
+        360   7.332130   5541.075   0.414677   0.414679   1.000000   0.890092   0.000000   0.007042   0.270300   2.157200    963      0
+ 7.5236E+00   7.332130   0.241986 -31.869389  -0.826169 -99.000000   0.109908   0.985851   0.001771   0.014200   0.470096      5
+ 9.7836E+09   3.693466   0.413042  -4.824975  -8.303952  -6.975730   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+        370   7.390852   5233.061   0.408356   0.408357   1.000000   0.872798   0.000000   0.007042   0.270356   4.275261   1054      0
+ 7.1422E+00   7.390852   0.287797 -28.521299  -0.791398 -99.000000   0.127202   0.985851   0.001771   0.014200   0.583603      5
+ 9.9927E+09   4.151421   0.405310  -5.357414  -8.136581  -6.948727   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+        380   7.414511   5068.915   0.438423   0.438423   1.000000   0.863280   0.000000   0.007042   0.270956   5.973119   1093      0
+ 6.9257E+00   7.414511   0.331304 -26.820546  -0.746647 -99.000000   0.136720   0.985851   0.001771   0.014200   0.664974      5
+ 1.0097E+10   4.392460   0.436962  -5.386685  -8.008702  -6.964335   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+        390   7.420066   4999.979   0.490832   0.490833   1.000000   0.856538   0.000000   0.007042   0.272381   7.291326   1136      0
+ 6.7896E+00   7.420066   0.370011 -26.113374  -0.687574 -99.000000   0.143462   0.985851   0.001771   0.014200   0.728194      5
+ 1.0167E+10   4.527453   0.490589  -5.160436  -7.888161  -6.994561   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        400   7.422028   4966.491   0.544805   0.544806   1.000000   0.850937   0.000000   0.007042   0.274060   8.307868   1159      0
+ 6.6805E+00   7.422028   0.403140 -25.709101  -0.629648 -99.000000   0.149063   0.985851   0.001771   0.014200   0.774974      5
+ 1.0221E+10   4.614458   0.545173  -4.879268  -7.783008  -7.025097   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+save photos/x400 for model 400
+        410   7.423788   4947.316   0.595247   0.595250   1.000000   0.846205   0.000000   0.007042   0.276038   9.110992   1168      0
+ 6.5915E+00   7.423788   0.431887 -25.400477  -0.576525 -99.000000   0.153795   0.985851   0.001771   0.014201   0.809804      5
+ 1.0264E+10   4.677016   0.595946  -4.642109  -7.691802  -7.053273   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+        420   7.425910   4934.006   0.641595   0.641598   1.000000   0.842062   0.000000   0.007042   0.278000   9.763757   1178      0
+ 6.5142E+00   7.425910   0.457499 -25.129079  -0.528237 -99.000000   0.157938   0.985851   0.001771   0.014204   0.836338      5
+ 1.0299E+10   4.725388   0.642490  -4.467787  -7.611069  -7.079000   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+        430   7.428390   4923.555   0.684250   0.684254   1.000000   0.838203   0.000000   0.007042   0.279731  10.308047   1195      0
+ 6.4439E+00   7.428390   0.480739 -24.875952  -0.484115 -99.000000   0.161797   0.985851   0.001771   0.014209   0.857045      5
+ 1.0329E+10   4.764696   0.685286  -4.339540  -7.538118  -7.102615   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+
+stop because log_surface_radius >= log_Rsurf_upper_limit
+    0.5002164665E+00    0.5000000000E+00
+
+        439   7.430848   4914.943   0.720061   0.720066   1.000000   0.835198   0.000000   0.007042   0.281076  10.729646   1198      0
+ 6.3876E+00   7.430848   0.500216 -24.657567  -0.447268 -99.000000   0.164802   0.985851   0.001771   0.014215   0.872114      5
+ 1.0352E+10   4.794776   0.721201  -4.250825  -7.477461  -7.122447   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+
+save LOGS/profile1.data for model 439
+save RGB1Msun_Z0p0142.profile for model 439
+                                         solver retries           1
+
+                                    varcontrol dt limit          67
+                                  max increase dt limit         494
+                                          dX/X dt limit          92
+                                    lgRho_cntr dt limit          20
+                                    lg_XH_cntr dt limit          93
+                                       XH_cntr dt limit          25
+                                      XHe_cntr dt limit          31
+
+save photos/x439 for model 439
+ pulsation data saved to RGB1Msun_Z0p0142.mesa
+termination code: log_Rsurf_upper_limit
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        439   7.430848   4914.943   0.720061   0.720066   1.000000   0.835198   0.000000   0.007042   0.281076  10.729646   1198      0
+ 6.3876E+00   7.430848   0.500216 -24.657567  -0.447268 -99.000000   0.164802   0.985851   0.001771   0.014215   0.872114      5
+ 1.0352E+10   4.794776   0.721201  -4.250825  -7.477461  -7.122447   0.000000   0.000041   0.001365   0.000575  0.000E+00       dX/X h1
+

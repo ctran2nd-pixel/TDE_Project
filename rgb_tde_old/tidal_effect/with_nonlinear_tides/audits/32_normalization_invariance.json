@@ -1,0 +1,185 @@
+{
+  "signed_normalization": {
+    "n_modes": 42,
+    "coupling": {
+      "absolute": 1.3877787807814457e-17,
+      "relative_to_max": 1.3535280836764384e-16
+    },
+    "lambda_static": {
+      "absolute": 1.0842021724855044e-19,
+      "relative_to_max": 4.446040164021495e-16
+    },
+    "rhs_covariance": {
+      "absolute": 8.673617379884035e-19,
+      "relative_to_max": 5.8249099720190816e-18
+    },
+    "physical_displacement": {
+      "absolute": 2.0816681711721685e-17,
+      "relative_to_max": 2.996824314951109e-16
+    },
+    "diagnostics": {
+      "separation": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "radial_velocity": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "E_orb": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "E_modes": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "E_interaction": {
+        "absolute": 2.6469779601696886e-23,
+        "relative_to_max": 2.92695601724697e-16
+      },
+      "E_total": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "J_orb": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "J_modes": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "J_total": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "eccentricity": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "quadrupoles": {
+        "absolute": 4.235164736271502e-22,
+        "relative_to_max": 2.0113374041912914e-16
+      },
+      "rms_displacement_fraction": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "surface_displacement_sampled": {
+        "absolute": 5.551115123125783e-17,
+        "relative_to_max": 1.5781727208945092e-16
+      },
+      "surface_displacement_upper_bound": {
+        "absolute": 2.220446049250313e-16,
+        "relative_to_max": 5.507547168252165e-16
+      },
+      "surface_enclosure_gap": {
+        "absolute": 2.220446049250313e-16,
+        "relative_to_max": 1.958788458263479e-16
+      },
+      "mode_binding_fraction": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      }
+    },
+    "adiabatic_initial_state": {
+      "absolute": 1.3552527156068805e-20,
+      "relative_to_max": 8.629326376377874e-21
+    },
+    "maximum_relative_error": 5.507547168252165e-16,
+    "passed": true
+  },
+  "synthetic_zero_overlap_with_state_transform": {
+    "n_modes": 42,
+    "coupling": {
+      "absolute": 1.3877787807814457e-17,
+      "relative_to_max": 1.3535280836764384e-16
+    },
+    "lambda_static": {
+      "absolute": 1.0842021724855044e-19,
+      "relative_to_max": 4.446116309447584e-16
+    },
+    "rhs_covariance": {
+      "absolute": 4.336808689942018e-19,
+      "relative_to_max": 2.9124507235735093e-18
+    },
+    "physical_displacement": {
+      "absolute": 2.0816681711721685e-17,
+      "relative_to_max": 3.0251671639004883e-16
+    },
+    "diagnostics": {
+      "separation": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "radial_velocity": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "E_orb": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "E_modes": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "E_interaction": {
+        "absolute": 9.926167350636332e-24,
+        "relative_to_max": 1.67041581703495e-16
+      },
+      "E_total": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "J_orb": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "J_modes": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "J_total": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "eccentricity": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "quadrupoles": {
+        "absolute": 4.235164736271502e-22,
+        "relative_to_max": 2.0114271022335e-16
+      },
+      "rms_displacement_fraction": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      },
+      "surface_displacement_sampled": {
+        "absolute": 1.1102230246251565e-16,
+        "relative_to_max": 3.060684099409156e-16
+      },
+      "surface_displacement_upper_bound": {
+        "absolute": 3.3306690738754696e-16,
+        "relative_to_max": 8.335069825354836e-16
+      },
+      "surface_enclosure_gap": {
+        "absolute": 2.220446049250313e-16,
+        "relative_to_max": 1.9581980889809037e-16
+      },
+      "mode_binding_fraction": {
+        "absolute": 0.0,
+        "relative_to_max": 0.0
+      }
+    },
+    "adiabatic_initial_state": {
+      "absolute": 1.3552527156068805e-20,
+      "relative_to_max": 8.629326376377874e-21
+    },
+    "maximum_relative_error": 8.335069825354836e-16,
+    "passed": true
+  },
+  "zero_overlap_note": "At zero overlap a negative eigenfunction rescaling requires u,p -> -u,-p. Holding a freely excited zero-overlap canonical amplitude fixed is not the same physical state."
+}

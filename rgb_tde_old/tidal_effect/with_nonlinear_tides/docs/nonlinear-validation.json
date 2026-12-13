@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-12",
+  "scope": "Leading conservative weak nonlinear l=2 tides at monopole-quadrupole orbital order",
+  "independent_reviewers": 5,
+  "tests_passed": 58,
+  "baseline_tests_retained": 24,
+  "test_log": "docs/nonlinear-test-log.txt",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "eos_status": "Explicit fixed-Gamma1-per-material-element closure for bundled demonstration coefficients; exact adiabatic derivative must be supplied for calibrated EOS matching",
+  "audits": [
+    "response",
+    "pressure",
+    "gravity",
+    "source",
+    "numerics"
+  ],
+  "demonstrations": {
+    "binary_f": {
+      "max_quadrupole_difference_over_peak_linear": 0.036057647077683996,
+      "energy_error_over_reference_scale": 4.1962660791149144e-15,
+      "relative_angular_momentum_error": 3.3998911497138386e-15,
+      "max_material_strain_sampled": 0.060568946503881615,
+      "minimum_material_jacobian_sampled": 0.9709095985376288,
+      "max_cubic_to_harmonic_energy_ratio": [
+        0.006898831152057789,
+        0.006898831152057789
+      ]
+    },
+    "encounter_f": {
+      "max_quadrupole_difference_over_peak_linear": 0.03300877304504044,
+      "energy_error_over_reference_scale": 2.6636386776359566e-12,
+      "relative_angular_momentum_error": 2.7759870073543586e-15,
+      "max_material_strain_sampled": 0.06616797779482869,
+      "minimum_material_jacobian_sampled": 0.9665721435293382,
+      "max_cubic_to_harmonic_energy_ratio": [
+        0.007708877428334025,
+        0.007708877428334025
+      ]
+    },
+    "binary_all": {
+      "max_quadrupole_difference_over_peak_linear": 0.03570975137743869,
+      "energy_error_over_reference_scale": 6.194488021550588e-15,
+      "relative_angular_momentum_error": 2.5903932569248294e-15,
+      "max_material_strain_sampled": 0.05024032111413639,
+      "minimum_material_jacobian_sampled": 0.9773256887174585,
+      "max_cubic_to_harmonic_energy_ratio": [
+        0.006736255760242612,
+        0.006736255760242612
+      ]
+    }
+  },
+  "capture_cli_check": {
+    "termination": "outbound_radius",
+    "energy_error_over_reference_scale": 2.379373436872078e-12,
+    "relative_angular_momentum_error": 2.2207892545238515e-15,
+    "endpoint_phase_bound_note": "Bound only at fixed outgoing harmonic energies and separation, including bounds on cubic internal energy and the quadratic quadrupole. Harmonic energies are not conserved by nonlinear evolution."
+  }
+}

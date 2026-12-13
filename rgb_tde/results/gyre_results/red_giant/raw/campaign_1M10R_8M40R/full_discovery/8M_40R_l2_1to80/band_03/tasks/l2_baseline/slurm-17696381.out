@@ -1,0 +1,15 @@
+{
+  "state": "finished_unvalidated",
+  "started_utc": "2026-11-17T08:41:03.834241+00:00",
+  "job_id": "17696381",
+  "hostname": "typhon-node21.sns.ias.edu",
+  "task": "l2_baseline",
+  "exit_code": 0,
+  "gyre_version": "7.2.1",
+  "mode_count": 587,
+  "detail_count": 0,
+  "summary_sha256": "35efb973dd69a6f76c7a53ad09c2be5b8594bd3e9984e54dd6515796f66201df",
+  "log_sha256": "b81a92103750d8dd3deccf7d9ae09e5f0f7c297b4018d707b9ef514b577d075e",
+  "detail_sha256": {},
+  "finished_utc": "2026-11-17T08:59:52.938974+00:00"
+}

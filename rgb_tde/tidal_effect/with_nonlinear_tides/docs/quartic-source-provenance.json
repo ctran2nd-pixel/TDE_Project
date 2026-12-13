@@ -1,0 +1,27 @@
+{
+  "source_archive_sha256": "cd5705e0b75aee8946572471d9b7e3418bd92eab4ba28da8ab3e93244b37ca07",
+  "source_archive_name": "PerTDE-binary-complete.zip",
+  "source_package_prefix": "PerTDE-binary-readable/",
+  "changed_or_new_source_and_theory_files": [
+    "README.md",
+    "binary_tides/diagnostics.py",
+    "binary_tides/initial_conditions.py",
+    "binary_tides/integrate.py",
+    "binary_tides/nonlinear.py",
+    "binary_tides/quartic_matching.py",
+    "binary_tides/system.py",
+    "build_quartic_couplings.py",
+    "check_quartic_matching.py",
+    "docs/nonlinear-quickstart.md",
+    "docs/quartic-quickstart.md",
+    "docs/quartic-theory.md",
+    "examples/quartic_comparison.py",
+    "examples/tidal_capture.py",
+    "plot_quartic_comparison.py",
+    "run_examples.py",
+    "tests/test_quartic.py",
+    "tests/test_quartic_matching.py"
+  ],
+  "test_log": "audits/quartic-test-log.txt",
+  "physical_comparisons": "results/quartic/comparison-f.json"
+}

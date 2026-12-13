@@ -1,0 +1,3269 @@
+{
+  "band": [
+    1.0,
+    80.0
+  ],
+  "groups": {
+    "3M_40R": {
+      "submission": {
+        "state": "submitted",
+        "time_utc": "2026-11-18T02:39:40.382259+00:00",
+        "sbatch_output": "17707660",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=full_l2_3M_40R",
+          "--partition=typhon",
+          "--ntasks=1",
+          "--cpus-per-task=8",
+          "--mem=16G",
+          "--time=24:00:00",
+          "--array=0-277%6",
+          "--output=/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/logs/3M_40R-%A_%a.out",
+          "--error=/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/logs/3M_40R-%A_%a.err",
+          "--wrap=/home/zihanz/anaconda3/bin/python3.9 /home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/runner/full_l2_batch.py run-item /home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full 3M_40R"
+        ]
+      },
+      "states": {
+        "running": 6,
+        "submitted_no_local_status": 272
+      },
+      "planned_windows": 278,
+      "owned_roots_reported": 0,
+      "windows": [
+        {
+          "window_id": "w0144",
+          "ownership": [
+            1.8955083951248617,
+            1.9083576454436242
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0145",
+          "ownership": [
+            1.8828310193024043,
+            1.8955083951248617
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0143",
+          "ownership": [
+            1.9083576454436242,
+            1.9213822894168469
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0146",
+          "ownership": [
+            1.8703220923387438,
+            1.8828310193024043
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0142",
+          "ownership": [
+            1.9213822894168469,
+            1.9345859429366739
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0147",
+          "ownership": [
+            1.857978279030911,
+            1.8703220923387438
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0141",
+          "ownership": [
+            1.9345859429366739,
+            1.9479723219760008
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0148",
+          "ownership": [
+            1.8457963316457797,
+            1.857978279030911
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0140",
+          "ownership": [
+            1.9479723219760008,
+            1.9615452460751457
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0149",
+          "ownership": [
+            1.8337730870712403,
+            1.8457963316457797
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0139",
+          "ownership": [
+            1.9615452460751457,
+            1.9753086419753083
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0150",
+          "ownership": [
+            1.821905464077988,
+            1.8337730870712403
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0138",
+          "ownership": [
+            1.9753086419753083,
+            1.9892665474060824
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0151",
+          "ownership": [
+            1.810190460686961,
+            1.821905464077988
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0137",
+          "ownership": [
+            1.9892665474060824,
+            2.0034231150346815
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0152",
+          "ownership": [
+            1.798625151637687,
+            1.810190460686961
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0136",
+          "ownership": [
+            2.0034231150346815,
+            2.0177826165850115
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0153",
+          "ownership": [
+            1.7872066859530698,
+            1.798625151637687
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0135",
+          "ownership": [
+            2.0177826165850115,
+            2.032349447135155
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0154",
+          "ownership": [
+            1.7759322845963428,
+            1.7872066859530698
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0155",
+          "ownership": [
+            1.7647992382161561,
+            1.7759322845963428
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0134",
+          "ownership": [
+            2.032349447135155,
+            2.0471281296023562
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0156",
+          "ownership": [
+            1.7538049049759485,
+            1.7647992382161561
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0133",
+          "ownership": [
+            2.0471281296023562,
+            2.0621233194251274
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0157",
+          "ownership": [
+            1.7429467084639498,
+            1.7538049049759485
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0132",
+          "ownership": [
+            2.0621233194251274,
+            2.0773398094526434
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0158",
+          "ownership": [
+            1.732222135680349,
+            1.7429467084639498
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0131",
+          "ownership": [
+            2.0773398094526434,
+            2.0927825350522253
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0159",
+          "ownership": [
+            1.7216287350983126,
+            1.732222135680349
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0130",
+          "ownership": [
+            2.0927825350522253,
+            2.1084565794463406
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0160",
+          "ownership": [
+            1.7111641147957222,
+            1.7216287350983126
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0161",
+          "ownership": [
+            1.7008259406546344,
+            1.7111641147957222
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0129",
+          "ownership": [
+            2.1084565794463406,
+            2.124367179291241
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0162",
+          "ownership": [
+            1.6906119346256177,
+            1.7008259406546344
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0128",
+          "ownership": [
+            2.124367179291241,
+            2.1405197305101056
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0163",
+          "ownership": [
+            1.680519873054254,
+            1.6906119346256177
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0127",
+          "ownership": [
+            2.1405197305101056,
+            2.156919794394336
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0164",
+          "ownership": [
+            1.6705475850672276,
+            1.680519873054254
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0126",
+          "ownership": [
+            2.156919794394336,
+            2.17357310398749
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0165",
+          "ownership": [
+            1.6606929510155317,
+            1.6705475850672276
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0166",
+          "ownership": [
+            1.6509539009724594,
+            1.6606929510155317
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0125",
+          "ownership": [
+            2.17357310398749,
+            2.190485570767261
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0167",
+          "ownership": [
+            1.641328413284133,
+            1.6509539009724594
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0124",
+          "ownership": [
+            2.190485570767261,
+            2.2076632916418504
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0168",
+          "ownership": [
+            1.6318145131704453,
+            1.641328413284133
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0123",
+          "ownership": [
+            2.2076632916418504,
+            2.225112556278139
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0169",
+          "ownership": [
+            1.6224102713743802,
+            1.6318145131704453
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0170",
+          "ownership": [
+            1.6131138028577645,
+            1.6224102713743802
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0122",
+          "ownership": [
+            2.225112556278139,
+            2.2428398547801534
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0171",
+          "ownership": [
+            1.603923265541613,
+            1.6131138028577645
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0121",
+          "ownership": [
+            2.2428398547801534,
+            2.2608518857375213
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0172",
+          "ownership": [
+            1.5948368590892792,
+            1.603923265541613
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0173",
+          "ownership": [
+            1.5858528237307472,
+            1.5948368590892792
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0120",
+          "ownership": [
+            2.2608518857375213,
+            2.27915556466489
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0174",
+          "ownership": [
+            1.576969439126427,
+            1.5858528237307472
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0119",
+          "ownership": [
+            2.27915556466489,
+            2.2977580328546336
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0175",
+          "ownership": [
+            1.5681850232689325,
+            1.576969439126427
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0118",
+          "ownership": [
+            2.2977580328546336,
+            2.3166666666666664
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0176",
+          "ownership": [
+            1.5594979314213593,
+            1.5681850232689325
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0177",
+          "ownership": [
+            1.5509065550906556,
+            1.5594979314213593
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0117",
+          "ownership": [
+            2.3166666666666664,
+            2.3358890872807474
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0178",
+          "ownership": [
+            1.5424093210347458,
+            1.5509065550906556
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0116",
+          "ownership": [
+            2.3358890872807474,
+            2.3554331709383605
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0179",
+          "ownership": [
+            1.5340046903021107,
+            1.5424093210347458
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0180",
+          "ownership": [
+            1.5256911573026,
+            1.5340046903021107
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0115",
+          "ownership": [
+            2.3554331709383605,
+            2.3753070597030868
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0181",
+          "ownership": [
+            1.517467248908297,
+            1.5256911573026
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0182",
+          "ownership": [
+            1.5093315235833051,
+            1.517467248908297
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0114",
+          "ownership": [
+            2.3753070597030868,
+            2.3955191727703578
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0183",
+          "ownership": [
+            1.5012825705413797,
+            1.5093315235833051
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0113",
+          "ownership": [
+            2.3955191727703578,
+            2.416078218359587
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0184",
+          "ownership": [
+            1.49331900893037,
+            1.5012825705413797
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0185",
+          "ownership": [
+            1.4854394870424794,
+            1.49331900893037
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0112",
+          "ownership": [
+            2.416078218359587,
+            2.436993206223975
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0186",
+          "ownership": [
+            1.4776426815493988,
+            1.4854394870424794
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0111",
+          "ownership": [
+            2.436993206223975,
+            2.4582734608157395
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0187",
+          "ownership": [
+            1.4699272967614014,
+            1.4776426815493988
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0188",
+          "ownership": [
+            1.4622920639095272,
+            1.4699272967614014
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0110",
+          "ownership": [
+            2.4582734608157395,
+            2.4799286351471896
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0189",
+          "ownership": [
+            1.4547357404500263,
+            1.4622920639095272
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0190",
+          "ownership": [
+            1.4472571093902518,
+            1.4547357404500263
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0109",
+          "ownership": [
+            2.4799286351471896,
+            2.5019687253909324
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0191",
+          "ownership": [
+            1.4398549786352453,
+            1.4472571093902518
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0108",
+          "ownership": [
+            2.5019687253909324,
+            2.524404086265607
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0192",
+          "ownership": [
+            1.4325281803542673,
+            1.4398549786352453
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0193",
+          "ownership": [
+            1.4252755703665727,
+            1.4325281803542673
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0107",
+          "ownership": [
+            2.524404086265607,
+            2.5472454472569006
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0194",
+          "ownership": [
+            1.4180960275457501,
+            1.4252755703665727
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0195",
+          "ownership": [
+            1.4109884532419743,
+            1.4180960275457501
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0106",
+          "ownership": [
+            2.5472454472569006,
+            2.5705039297272303
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0196",
+          "ownership": [
+            1.4039517707215454,
+            1.4109884532419743
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0197",
+          "ownership": [
+            1.3969849246231156,
+            1.4039517707215454
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0105",
+          "ownership": [
+            2.5705039297272303,
+            2.594191064971422
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0198",
+          "ownership": [
+            1.3900868804300268,
+            1.3969849246231156
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0199",
+          "ownership": [
+            1.3832566239582038,
+            1.3900868804300268
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0104",
+          "ownership": [
+            2.594191064971422,
+            2.6183188132799624
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0200",
+          "ownership": [
+            1.3764931608590705,
+            1.3832566239582038
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0201",
+          "ownership": [
+            1.3697955161369795,
+            1.3764931608590705
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0103",
+          "ownership": [
+            2.6183188132799624,
+            2.6428995840760545
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0202",
+          "ownership": [
+            1.363162733680662,
+            1.3697955161369795
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0203",
+          "ownership": [
+            1.3565938758082223,
+            1.363162733680662
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0102",
+          "ownership": [
+            2.6428995840760545,
+            2.667946257197696
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0204",
+          "ownership": [
+            1.3500880228252292,
+            1.3565938758082223
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0205",
+          "ownership": [
+            1.343644272595457,
+            1.3500880228252292
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0101",
+          "ownership": [
+            2.667946257197696,
+            2.693472205401477
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0206",
+          "ownership": [
+            1.337261740123865,
+            1.343644272595457
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0207",
+          "ownership": [
+            1.3309395571514064,
+            1.337261740123865
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0100",
+          "ownership": [
+            2.693472205401477,
+            2.719491318170702
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0208",
+          "ownership": [
+            1.3246768717612722,
+            1.3309395571514064
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0209",
+          "ownership": [
+            1.318472847996206,
+            1.3246768717612722
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0099",
+          "ownership": [
+            2.719491318170702,
+            2.746018026916903
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0210",
+          "ownership": [
+            1.3123266654865167,
+            1.318472847996206
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0211",
+          "ownership": [
+            1.306237519088453,
+            1.3123266654865167
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0098",
+          "ownership": [
+            2.746018026916903,
+            2.7730673316708225
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0212",
+          "ownership": [
+            1.3002046185325928,
+            1.306237519088453
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0213",
+          "ownership": [
+            1.2942271880819367,
+            1.3002046185325928
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0097",
+          "ownership": [
+            2.7730673316708225,
+            2.8006548293665783
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0214",
+          "ownership": [
+            1.2883044661993859,
+            1.2942271880819367
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0215",
+          "ownership": [
+            1.282435705224311,
+            1.2883044661993859
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0096",
+          "ownership": [
+            2.8006548293665783,
+            2.8287967438310857
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0216",
+          "ownership": [
+            1.2766201710579186,
+            1.282435705224311
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0217",
+          "ownership": [
+            1.270857142857143,
+            1.2766201710579186
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0095",
+          "ownership": [
+            2.8287967438310857,
+            2.8575099575998975
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0218",
+          "ownership": [
+            1.2651459127367883,
+            1.270857142857143
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0219",
+          "ownership": [
+            1.2594857854796693,
+            1.2651459127367883
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0094",
+          "ownership": [
+            2.8575099575998975,
+            2.8868120456905504
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0220",
+          "ownership": [
+            1.2538760782544962,
+            1.2594857854796693
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0221",
+          "ownership": [
+            1.248316120341266,
+            1.2538760782544962
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0222",
+          "ownership": [
+            1.2428052528639286,
+            1.248316120341266
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0093",
+          "ownership": [
+            2.8868120456905504,
+            2.91672131147541
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0223",
+          "ownership": [
+            1.237342828530099,
+            1.2428052528639286
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0224",
+          "ownership": [
+            1.2319282113776104,
+            1.237342828530099
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0092",
+          "ownership": [
+            2.91672131147541,
+            2.9472568248078446
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0225",
+          "ownership": [
+            1.226560776527686,
+            1.2319282113776104
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0226",
+          "ownership": [
+            1.221239909944539,
+            1.226560776527686
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0227",
+          "ownership": [
+            1.215965008201203,
+            1.221239909944539
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0091",
+          "ownership": [
+            2.9472568248078446,
+            2.978438462568635
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0228",
+          "ownership": [
+            1.2107354782514017,
+            1.215965008201203
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0229",
+          "ownership": [
+            1.2055507372072853,
+            1.2107354782514017
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0090",
+          "ownership": [
+            2.978438462568635,
+            3.0102869518137516
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0230",
+          "ownership": [
+            1.2004102121228477,
+            1.2055507372072853
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0231",
+          "ownership": [
+            1.1953133397828657,
+            1.2004102121228477
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0089",
+          "ownership": [
+            3.0102869518137516,
+            3.0428239157203447
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0232",
+          "ownership": [
+            1.1902595664971902,
+            1.1953133397828657
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0233",
+          "ownership": [
+            1.1852483479002345,
+            1.1902595664971902
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0234",
+          "ownership": [
+            1.1802791487555062,
+            1.1852483479002345
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0088",
+          "ownership": [
+            3.0428239157203447,
+            3.0760719225449513
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0235",
+          "ownership": [
+            1.1753514427650353,
+            1.1802791487555062
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0236",
+          "ownership": [
+            1.1704647123835588,
+            1.1753514427650353
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0237",
+          "ownership": [
+            1.1656184486373167,
+            1.1704647123835588
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0087",
+          "ownership": [
+            3.0760719225449513,
+            3.110054537826877
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0238",
+          "ownership": [
+            1.1608121509473355,
+            1.1656184486373167
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0239",
+          "ownership": [
+            1.156045326957064,
+            1.1608121509473355
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0086",
+          "ownership": [
+            3.110054537826877,
+            3.1447963800904977
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0240",
+          "ownership": [
+            1.1513174923642389,
+            1.156045326957064
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0241",
+          "ownership": [
+            1.146628170756857,
+            1.1513174923642389
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0242",
+          "ownership": [
+            1.1419768934531451,
+            1.146628170756857
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0085",
+          "ownership": [
+            3.1447963800904977,
+            3.1803231803231804
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0243",
+          "ownership": [
+            1.1373631993454025,
+            1.1419768934531451
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0244",
+          "ownership": [
+            1.1327866347476188,
+            1.1373631993454025
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0245",
+          "ownership": [
+            1.1282467532467533,
+            1.1327866347476188
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0084",
+          "ownership": [
+            3.1803231803231804,
+            3.216661845530807
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0246",
+          "ownership": [
+            1.1237431155575766,
+            1.1282467532467533
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0247",
+          "ownership": [
+            1.1192752893809763,
+            1.1237431155575766
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0248",
+          "ownership": [
+            1.1148428492656273,
+            1.1192752893809763
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0083",
+          "ownership": [
+            3.216661845530807,
+            3.2538405267008046
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0249",
+          "ownership": [
+            1.110445376472938,
+            1.1148428492656273
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0250",
+          "ownership": [
+            1.1060824588451783,
+            1.110445376472938
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0251",
+          "ownership": [
+            1.1017536906767067,
+            1.1060824588451783
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0082",
+          "ownership": [
+            3.2538405267008046,
+            3.291888691533451
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0252",
+          "ownership": [
+            1.0974586725882063,
+            1.1017536906767067
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0253",
+          "ownership": [
+            1.0931970114038536,
+            1.0974586725882063
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0254",
+          "ownership": [
+            1.0889683200313374,
+            1.0931970114038536
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0081",
+          "ownership": [
+            3.291888691533451,
+            3.3308372023363786
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0255",
+          "ownership": [
+            1.0847722173446492,
+            1.0889683200313374
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0256",
+          "ownership": [
+            1.0806083280695786,
+            1.0847722173446492
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0257",
+          "ownership": [
+            1.0764762826718297,
+            1.0806083280695786
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0080",
+          "ownership": [
+            3.3308372023363786,
+            3.3707183995150043
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0258",
+          "ownership": [
+            1.0723757172476975,
+            1.0764762826718297
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0259",
+          "ownership": [
+            1.068306273417235,
+            1.0723757172476975
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0260",
+          "ownership": [
+            1.0642675982198402,
+            1.068306273417235
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0079",
+          "ownership": [
+            3.3707183995150043,
+            3.411566191133609
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0261",
+          "ownership": [
+            1.0602593440122043,
+            1.0642675982198402
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0262",
+          "ownership": [
+            1.0562811683685585,
+            1.0602593440122043
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0263",
+          "ownership": [
+            1.0523327339831552,
+            1.0562811683685585
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0078",
+          "ownership": [
+            3.411566191133609,
+            3.4534161490683224
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0264",
+          "ownership": [
+            1.0484137085749305,
+            1.0523327339831552
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0265",
+          "ownership": [
+            1.0445237647942889,
+            1.0484137085749305
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0266",
+          "ownership": [
+            1.0406625801319545,
+            1.0445237647942889
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0077",
+          "ownership": [
+            3.4534161490683224,
+            3.4963056123251057
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0267",
+          "ownership": [
+            1.0368298368298368,
+            1.0406625801319545
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0268",
+          "ownership": [
+            1.0330252217938596,
+            1.0368298368298368
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0269",
+          "ownership": [
+            1.0292484265087005,
+            1.0330252217938596
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0270",
+          "ownership": [
+            1.0254991469543966,
+            1.0292484265087005
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0076",
+          "ownership": [
+            3.4963056123251057,
+            3.5402737981534544
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0271",
+          "ownership": [
+            1.0217770835247633,
+            1.0254991469543966
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0272",
+          "ownership": [
+            1.0180819409475852,
+            1.0217770835247633
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0273",
+          "ownership": [
+            1.0144134282065318,
+            1.0180819409475852
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0075",
+          "ownership": [
+            3.5402737981534544,
+            3.585361921650814
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0274",
+          "ownership": [
+            1.0107712584647548,
+            1.0144134282065318
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0275",
+          "ownership": [
+            1.0071551489901276,
+            1.0107712584647548
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0276",
+          "ownership": [
+            1.0035648210820811,
+            1.0071551489901276
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0277",
+          "ownership": [
+            1.0,
+            1.0035648210820811
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0074",
+          "ownership": [
+            3.585361921650814,
+            3.6316133246244284
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0073",
+          "ownership": [
+            3.6316133246244284,
+            3.6790736145574847
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0072",
+          "ownership": [
+            3.6790736145574847,
+            3.7277908146161574
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0071",
+          "ownership": [
+            3.7277908146161574,
+            3.7778155257346695
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0070",
+          "ownership": [
+            3.7778155257346695,
+            3.8292011019283745
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0069",
+          "ownership": [
+            3.8292011019283745,
+            3.882003840111712
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0068",
+          "ownership": [
+            3.882003840111712,
+            3.9362831858407077
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0067",
+          "ownership": [
+            3.9362831858407077,
+            3.9921019565607607
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0066",
+          "ownership": [
+            3.9921019565607607,
+            4.0495265841223596
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0065",
+          "ownership": [
+            4.0495265841223596,
+            4.108627378533161
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0064",
+          "ownership": [
+            4.108627378533161,
+            4.169478815148106
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0063",
+          "ownership": [
+            4.169478815148106,
+            4.232159847764033
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0062",
+          "ownership": [
+            4.232159847764033,
+            4.296754250386399
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0061",
+          "ownership": [
+            4.296754250386399,
+            4.36335099077889
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0060",
+          "ownership": [
+            4.36335099077889,
+            4.432044639298525
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0059",
+          "ownership": [
+            4.432044639298525,
+            4.502935816966997
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0058",
+          "ownership": [
+            4.502935816966997,
+            4.576131687242798
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0057",
+          "ownership": [
+            4.576131687242798,
+            4.651746496548839
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0056",
+          "ownership": [
+            4.651746496548839,
+            4.729902169289663
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0055",
+          "ownership": [
+            4.729902169289663,
+            4.8107289638762705
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0054",
+          "ownership": [
+            4.8107289638762705,
+            4.894366197183098
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0053",
+          "ownership": [
+            4.894366197183098,
+            4.980963045912653
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0052",
+          "ownership": [
+            4.980963045912653,
+            5.070679434564523
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0051",
+          "ownership": [
+            5.070679434564523,
+            5.1636870211283945
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0050",
+          "ownership": [
+            5.1636870211283945,
+            5.260170293282876
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0049",
+          "ownership": [
+            5.260170293282876,
+            5.360327789828874
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0048",
+          "ownership": [
+            5.360327789828874,
+            5.464373464373463
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0047",
+          "ownership": [
+            5.464373464373463,
+            5.572538210974693
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0046",
+          "ownership": [
+            5.572538210974693,
+            5.685071574642126
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0045",
+          "ownership": [
+            5.685071574642126,
+            5.8022436733629
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0044",
+          "ownership": [
+            5.8022436733629,
+            5.924347362812998
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0043",
+          "ownership": [
+            5.924347362812998,
+            6.051700680272109
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0042",
+          "ownership": [
+            6.051700680272109,
+            6.184649610678531
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0041",
+          "ownership": [
+            6.184649610678531,
+            6.323571225476257
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0040",
+          "ownership": [
+            6.323571225476257,
+            6.468877254217568
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0039",
+          "ownership": [
+            6.468877254217568,
+            6.621018160166716
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0038",
+          "ownership": [
+            6.621018160166716,
+            6.780487804878049
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0037",
+          "ownership": [
+            6.780487804878049,
+            6.947828803498906
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0036",
+          "ownership": [
+            6.947828803498906,
+            7.123638693145418
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0035",
+          "ownership": [
+            7.123638693145418,
+            7.30857706210976
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0034",
+          "ownership": [
+            7.30857706210976,
+            7.503373819163292
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0033",
+          "ownership": [
+            7.503373819163292,
+            7.708838821490468
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0032",
+          "ownership": [
+            7.708838821490468,
+            7.925873129009266
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0031",
+          "ownership": [
+            7.925873129009266,
+            8.155482214888156
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0030",
+          "ownership": [
+            8.155482214888156,
+            8.3987915407855
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0029",
+          "ownership": [
+            8.3987915407855,
+            8.657065005838847
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0028",
+          "ownership": [
+            8.657065005838847,
+            8.931726907630521
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0027",
+          "ownership": [
+            8.931726907630521,
+            9.22438822065533
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0026",
+          "ownership": [
+            9.22438822065533,
+            9.5368782161235
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0025",
+          "ownership": [
+            9.5368782161235,
+            9.871282734132269
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0024",
+          "ownership": [
+            9.871282734132269,
+            10.229990800367984
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0023",
+          "ownership": [
+            10.229990800367984,
+            10.615751789976132
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0022",
+          "ownership": [
+            10.615751789976132,
+            11.031746031746032
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0021",
+          "ownership": [
+            11.031746031746032,
+            11.481672689726382
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0020",
+          "ownership": [
+            11.481672689726382,
+            11.969860064585577
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0019",
+          "ownership": [
+            11.969860064585577,
+            12.501405283867342
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0018",
+          "ownership": [
+            12.501405283867342,
+            13.082352941176469
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0017",
+          "ownership": [
+            13.082352941176469,
+            13.719925971622455
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0016",
+          "ownership": [
+            13.719925971622455,
+            14.422827496757456
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0015",
+          "ownership": [
+            14.422827496757456,
+            15.20164046479836
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0014",
+          "ownership": [
+            15.20164046479836,
+            16.06936416184971
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0013",
+          "ownership": [
+            16.06936416184971,
+            17.042145593869733
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0012",
+          "ownership": [
+            17.042145593869733,
+            18.140293637846657
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0011",
+          "ownership": [
+            18.140293637846657,
+            19.389712292938096
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0010",
+          "ownership": [
+            19.389712292938096,
+            20.823970037453183
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0009",
+          "ownership": [
+            20.823970037453183,
+            22.48736097067745
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0008",
+          "ownership": [
+            22.48736097067745,
+            24.439560439560438
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0007",
+          "ownership": [
+            24.439560439560438,
+            26.762936221419974
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0006",
+          "ownership": [
+            26.762936221419974,
+            29.57446808510638
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0005",
+          "ownership": [
+            29.57446808510638,
+            33.04606240713224
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0004",
+          "ownership": [
+            33.04606240713224,
+            37.44107744107744
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0003",
+          "ownership": [
+            37.44107744107744,
+            43.18446601941747
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0002",
+          "ownership": [
+            43.18446601941747,
+            51.00917431192661
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0001",
+          "ownership": [
+            51.00917431192661,
+            62.296918767506995
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0000",
+          "ownership": [
+            62.296918767506995,
+            80.0
+          ],
+          "upper_inclusive": true,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        }
+      ]
+    },
+    "5M_40R": {
+      "submission": {
+        "state": "submitted",
+        "time_utc": "2026-11-18T02:39:40.416373+00:00",
+        "sbatch_output": "17707661",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=full_l2_5M_40R",
+          "--partition=typhon",
+          "--ntasks=1",
+          "--cpus-per-task=8",
+          "--mem=4G",
+          "--time=24:00:00",
+          "--array=0-12%3",
+          "--output=/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/logs/5M_40R-%A_%a.out",
+          "--error=/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/logs/5M_40R-%A_%a.err",
+          "--wrap=/home/zihanz/anaconda3/bin/python3.9 /home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/runner/full_l2_batch.py run-item /home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full 5M_40R"
+        ]
+      },
+      "states": {
+        "running": 3,
+        "submitted_no_local_status": 10
+      },
+      "planned_windows": 13,
+      "owned_roots_reported": 0,
+      "windows": [
+        {
+          "window_id": "w0006",
+          "ownership": [
+            1.8374558303886928,
+            2.1355236139630387
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0007",
+          "ownership": [
+            1.6124031007751938,
+            1.8374558303886928
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0005",
+          "ownership": [
+            2.1355236139630387,
+            2.549019607843137
+          ],
+          "upper_inclusive": false,
+          "state": "running",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0008",
+          "ownership": [
+            1.43646408839779,
+            1.6124031007751938
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0009",
+          "ownership": [
+            1.2951432129514322,
+            1.43646408839779
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0004",
+          "ownership": [
+            2.549019607843137,
+            3.1610942249240117
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0010",
+          "ownership": [
+            1.179138321995465,
+            1.2951432129514322
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0011",
+          "ownership": [
+            1.0822060353798126,
+            1.179138321995465
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0012",
+          "ownership": [
+            1.0,
+            1.0822060353798126
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0003",
+          "ownership": [
+            3.1610942249240117,
+            4.159999999999999
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0002",
+          "ownership": [
+            4.159999999999999,
+            6.0818713450292385
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0001",
+          "ownership": [
+            6.0818713450292385,
+            11.304347826086955
+          ],
+          "upper_inclusive": false,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        },
+        {
+          "window_id": "w0000",
+          "ownership": [
+            11.304347826086955,
+            80.0
+          ],
+          "upper_inclusive": true,
+          "state": "submitted_no_local_status",
+          "owned_root_count": null,
+          "report_error": null
+        }
+      ]
+    }
+  },
+  "accepted": false,
+  "warning": "Completed windows remain unvalidated; local states can lag scheduler failures. Missing or overlapping roots and convergence require further analysis."
+}

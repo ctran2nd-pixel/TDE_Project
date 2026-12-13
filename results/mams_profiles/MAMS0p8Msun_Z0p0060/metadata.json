@@ -1,0 +1,17 @@
+{
+  "config": {
+    "central_h1_limit": 0.35,
+    "cpus_per_task": 1,
+    "initial_y": 0.2703,
+    "initial_z": 0.006,
+    "mass_msun": 0.8,
+    "partition": "typhon",
+    "rgb_radius_limit": 1.0,
+    "stage": "MAMS",
+    "walltime": "7-00:00:00"
+  },
+  "gyre_filename": "MAMS0p8Msun_Z0p0060.mesa",
+  "label": "MAMS0p8Msun_Z0p0060",
+  "profile_filename": "MAMS0p8Msun_Z0p0060.profile",
+  "template_dir": "/Users/mchau/mesa_tutorial/tutorial"
+}

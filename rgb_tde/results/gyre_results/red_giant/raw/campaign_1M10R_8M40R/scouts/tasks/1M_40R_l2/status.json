@@ -1,0 +1,13 @@
+{
+  "state": "finished_unvalidated",
+  "started_utc": "2026-11-17T08:00:53.497416+00:00",
+  "job_id": "17695762",
+  "hostname": "typhon-node41.sns.ias.edu",
+  "task": "1M_40R_l2",
+  "exit_code": 0,
+  "gyre_version": "7.2.1",
+  "mode_count": 52,
+  "detail_count": 0,
+  "summary_sha256": "0a024c65880a443d3f968b32c1e19c59dbfdea39917f6a8fee4eb7d62e437819",
+  "finished_utc": "2026-11-17T08:01:07.698951+00:00"
+}

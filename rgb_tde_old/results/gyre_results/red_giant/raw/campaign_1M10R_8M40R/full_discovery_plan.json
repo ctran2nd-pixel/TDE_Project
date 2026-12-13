@@ -1,0 +1,164 @@
+{
+  "created_utc": "2026-11-17T08:36:54.714566+00:00",
+  "purpose": "Full-physics summary-only discovery to map distributed mixed-mode tidal coupling; not an accepted mode catalog",
+  "case": "8M_40R",
+  "degree": 2,
+  "frequency_units": "NONE",
+  "coverage": [
+    1,
+    80
+  ],
+  "included_existing_windows": [
+    "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1",
+    "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh"
+  ],
+  "unresolved": "Below omega=1, above80, missed roots, spatial/search convergence, overlap quadrature and orthogonality all remain to be assessed. No completeness or TDE energy claim.",
+  "tasks": [
+    {
+      "band_index": 0,
+      "window": [
+        1.0,
+        1.50091249129686
+      ],
+      "wkb_g_count_estimate": 1645.8500790629307,
+      "acoustic_count_margin_estimate": 2.375,
+      "n_freq_each": 16500,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_00",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "06:00:00",
+      "nominal_window": [
+        1,
+        1.5
+      ]
+    },
+    {
+      "band_index": 1,
+      "window": [
+        1.49908750870314,
+        1.9487026427933196
+      ],
+      "wkb_g_count_estimate": 759.0181210713031,
+      "acoustic_count_margin_estimate": 2.335373759902622,
+      "n_freq_each": 7700,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_01",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "06:00:00",
+      "nominal_window": [
+        1.5,
+        1.9471650132034957
+      ]
+    },
+    {
+      "band_index": 2,
+      "window": [
+        2.0249754241700972,
+        2.82963786539385
+      ],
+      "wkb_g_count_estimate": 692.5432457562314,
+      "acoustic_count_margin_estimate": 2.599817726676352,
+      "n_freq_each": 7000,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_02",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "04:00:00",
+      "nominal_window": [
+        2.0266411361913934,
+        2.8263981050931957
+      ]
+    },
+    {
+      "band_index": 3,
+      "window": [
+        2.9382516651753,
+        4.508212421671741
+      ],
+      "wkb_g_count_estimate": 584.492869391163,
+      "acoustic_count_margin_estimate": 3.1686790302078625,
+      "n_freq_each": 5900,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_03",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "04:00:00",
+      "nominal_window": [
+        2.9417612930561834,
+        4.5
+      ]
+    },
+    {
+      "band_index": 4,
+      "window": [
+        4.491787578328259,
+        8.025955307999578
+      ],
+      "wkb_g_count_estimate": 483.4538164978547,
+      "acoustic_count_margin_estimate": 4.625,
+      "n_freq_each": 4900,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_04",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "04:00:00",
+      "nominal_window": [
+        4.5,
+        8
+      ]
+    },
+    {
+      "band_index": 5,
+      "window": [
+        7.974044692000422,
+        15.091249129686014
+      ],
+      "wkb_g_count_estimate": 291.66839358350506,
+      "acoustic_count_margin_estimate": 7.25,
+      "n_freq_each": 3000,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_05",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "04:00:00",
+      "nominal_window": [
+        8,
+        15
+      ]
+    },
+    {
+      "band_index": 6,
+      "window": [
+        14.908750870313986,
+        30.36499651874406
+      ],
+      "wkb_g_count_estimate": 168.37332990397613,
+      "acoustic_count_margin_estimate": 13.25,
+      "n_freq_each": 1900,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_06",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "04:00:00",
+      "nominal_window": [
+        15,
+        30
+      ]
+    },
+    {
+      "band_index": 7,
+      "window": [
+        29.63500348125594,
+        80.0
+      ],
+      "wkb_g_count_estimate": 104.76533873357144,
+      "acoustic_count_margin_estimate": 39.5,
+      "n_freq_each": 1500,
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_07",
+      "cpus": 8,
+      "memory": "4G",
+      "walltime": "04:00:00",
+      "nominal_window": [
+        30,
+        80
+      ]
+    }
+  ],
+  "revised_utc": "2026-11-17T08:39:38.263761+00:00",
+  "overlap_policy": "Two local WKB g-mode spacings per new internal edge; validate duplicate identity/frequency, use nominal windows for ownership, never sum duplicates."
+}

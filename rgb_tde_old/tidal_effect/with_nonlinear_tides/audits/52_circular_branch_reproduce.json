@@ -1,0 +1,53 @@
+{
+  "wide_endpoint": {
+    "accepted": true,
+    "omega": 1.7320508075688772e-08,
+    "finite": true
+  },
+  "zero_overlap_low_mode": {
+    "accepted": false,
+    "error": "Requested circular branch crosses a mode resonance",
+    "exact_pointmass_omega": 0.8595451912595359
+  },
+  "missed_two_roots": {
+    "accepted": false,
+    "error": "No weak-tide circular root on the selected branch",
+    "epsilon": 0.002,
+    "x_resonance": 1.1111111111111112,
+    "residual_x1": -0.03357894736842106,
+    "residual_x1p04": 0.031175413223140575,
+    "residual_x1p1": -0.093507537688445,
+    "x_peak": 1.0716816693957867,
+    "residual_peak": 0.06043530806979343,
+    "root_ratios": [
+      1.0198472258221059,
+      1.0938370706910123
+    ]
+  },
+  "genuine_no_root": {
+    "accepted": false,
+    "error": "No weak-tide circular root on the selected branch",
+    "epsilon": 0.02,
+    "x_resonance": 1.1111111111111112,
+    "residual_x1": -0.33578947368421064,
+    "residual_x1p04": -0.42264586776859536,
+    "residual_x1p1": -2.8250753768844517,
+    "x_peak": 1.0000000291526407,
+    "residual_peak": -0.33578949387303986
+  },
+  "near_resonance_margin": {
+    "accepted": false,
+    "error": "No weak-tide circular root on the selected branch",
+    "x_resonance": 1.0005,
+    "x_algorithm_upper": 0.9984990000000001,
+    "low_root_ratio": 1.0000015061583531
+  },
+  "circular_events": {
+    "pericenter_count": 1,
+    "pericenter_times_over_period": [
+      0.00803010307676312
+    ],
+    "relative_radius_range": 1.1995726590123356e-12,
+    "max_abs_radial_velocity": 1.293502451646206e-13
+  }
+}

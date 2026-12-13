@@ -1,0 +1,1 @@
+../../../../full_refinement/1M_10R_l2_peak1_w80/frozen/mode_campaign.py

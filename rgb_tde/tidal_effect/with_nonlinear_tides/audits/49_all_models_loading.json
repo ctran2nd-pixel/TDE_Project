@@ -1,0 +1,918 @@
+{
+  "status": "PASS",
+  "n_models": 25,
+  "n_modes": 794,
+  "n_model_selector_combinations": 125,
+  "rhs_calls": 250,
+  "n_signed_negative_D": 171,
+  "n_zero_D": 0,
+  "empty_g_models": [
+    "MAMS0p15Msun"
+  ],
+  "max_abs_4piN_minus_1": 4.107825191113079e-15,
+  "max_relative_N_reconstruction_error": 6.661338147750939e-16,
+  "max_absolute_D_reconstruction_error": 2.7755575615628914e-17,
+  "max_relative_lambda_reconstruction_error": 6.661338147750939e-16,
+  "models": [
+    {
+      "name": "MAMS0p15Msun",
+      "n_radial": 383,
+      "selections": {
+        "all": {
+          "n_modes": 11,
+          "lambda_static": 2.1204073619209625e-05,
+          "k2": 0.14627523725951727,
+          "state_dimension": 126
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 2.1143128698219458e-05,
+          "k2": 0.14585481178195608,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        },
+        "p": {
+          "n_modes": 10,
+          "lambda_static": 6.094492099016711e-08,
+          "k2": 0.00042042547756120845,
+          "state_dimension": 116
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS0p3Msun",
+      "n_radial": 480,
+      "selections": {
+        "all": {
+          "n_modes": 31,
+          "lambda_static": 0.0002438579348111041,
+          "k2": 0.10915769107508201,
+          "state_dimension": 326
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.00023151023248700074,
+          "k2": 0.10363051117492578,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 1.0703296565755949e-05,
+          "k2": 0.004791097492541273,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 10,
+          "lambda_static": 1.6444057583473246e-06,
+          "k2": 0.0007360824076149344,
+          "state_dimension": 116
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS0p4Msun",
+      "n_radial": 539,
+      "selections": {
+        "all": {
+          "n_modes": 31,
+          "lambda_static": 0.000669898477212552,
+          "k2": 0.10532269027686143,
+          "state_dimension": 326
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.0006085675148752877,
+          "k2": 0.0956801217827402,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 5.639257075405449e-05,
+          "k2": 0.00886614534214079,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 10,
+          "lambda_static": 4.9383915832099215e-06,
+          "k2": 0.000776423151980457,
+          "state_dimension": 116
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS0p5Msun",
+      "n_radial": 656,
+      "selections": {
+        "all": {
+          "n_modes": 31,
+          "lambda_static": 0.0015446358730445949,
+          "k2": 0.07177377655737492,
+          "state_dimension": 326
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.0004083465205399955,
+          "k2": 0.018974421373141953,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.0011085218618221947,
+          "k2": 0.05150909790963685,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 10,
+          "lambda_static": 2.77674906824048e-05,
+          "k2": 0.0012902572745961166,
+          "state_dimension": 116
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS0p7Msun",
+      "n_radial": 837,
+      "selections": {
+        "all": {
+          "n_modes": 31,
+          "lambda_static": 0.004251200139064878,
+          "k2": 0.036960474083256055,
+          "state_dimension": 326
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 7.288117186716949e-05,
+          "k2": 0.0006336381670674242,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.003912460163578338,
+          "k2": 0.03401542570270932,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 10,
+          "lambda_static": 0.0002658588036193718,
+          "k2": 0.002311410213479317,
+          "state_dimension": 116
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS0p85Msun",
+      "n_radial": 1250,
+      "selections": {
+        "all": {
+          "n_modes": 31,
+          "lambda_static": 0.006852819694250818,
+          "k2": 0.024320472415324496,
+          "state_dimension": 326
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 3.786247233719703e-07,
+          "k2": 1.3437289395273619e-06,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.00605194903134913,
+          "k2": 0.021478204015692757,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 10,
+          "lambda_static": 0.0008004920381783157,
+          "k2": 0.002840924670692212,
+          "state_dimension": 116
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS1Msun",
+      "n_radial": 1133,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.01040173438657556,
+          "k2": 0.013087052991313538,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.0010539461308371495,
+          "k2": 0.0013260335586012372,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.008122491325758631,
+          "k2": 0.010219399039729129,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.0012252969299797816,
+          "k2": 0.0015416203929831725,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS1p1Msun",
+      "n_radial": 1536,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.012282778203051173,
+          "k2": 0.008205963939724288,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.0019663558009077823,
+          "k2": 0.0013136966676568838,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.008883565307769157,
+          "k2": 0.005934994132974794,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.0014328570943742357,
+          "k2": 0.0009572731390926113,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS1p2Msun",
+      "n_radial": 1391,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.014658196007377229,
+          "k2": 0.005150623712846003,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.0011138092814705109,
+          "k2": 0.000391372341715361,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.011255384970898365,
+          "k2": 0.003954937749443598,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.0022890017550083537,
+          "k2": 0.0008043136216870437,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS1p4Msun",
+      "n_radial": 1324,
+      "selections": {
+        "all": {
+          "n_modes": 34,
+          "lambda_static": 0.027745680409202784,
+          "k2": 0.0031070084359568757,
+          "state_dimension": 356
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.0004145822740478891,
+          "k2": 4.642562748029533e-05,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.020817465579509992,
+          "k2": 0.0023311751673361783,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 13,
+          "lambda_static": 0.006513632555644906,
+          "k2": 0.0007294076411404019,
+          "state_dimension": 146
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS1p6Msun",
+      "n_radial": 1321,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.044171551525959314,
+          "k2": 0.003081598370374234,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.002697167025872726,
+          "k2": 0.00018816603049752172,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.031130959390935214,
+          "k2": 0.0021718302937788632,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.010343425109151375,
+          "k2": 0.0007216020460978492,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS1p8Msun",
+      "n_radial": 1377,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.07046359934757417,
+          "k2": 0.0031890283093479947,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.0065630119955158986,
+          "k2": 0.00029702756092619633,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.0479436852499735,
+          "k2": 0.002169826278139154,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.015956902102084777,
+          "k2": 0.0007221744702826447,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS2Msun",
+      "n_radial": 1293,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.09983267517754112,
+          "k2": 0.0033374983804645435,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.013394568125208017,
+          "k2": 0.00044779276269419927,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.06501538997157912,
+          "k2": 0.0021735244332532016,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.021422717080753977,
+          "k2": 0.0007161811845171423,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS2p5Msun",
+      "n_radial": 1272,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.225635783016437,
+          "k2": 0.0036366859164967385,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.04208856401968292,
+          "k2": 0.0006783626513920533,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.14071783628638132,
+          "k2": 0.002268020464578959,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.04282938271037282,
+          "k2": 0.0006903028005257271,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS3Msun",
+      "n_radial": 926,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.4355657800611538,
+          "k2": 0.003927955922301897,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.09456858335431147,
+          "k2": 0.0008528246341990292,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.2678314648282017,
+          "k2": 0.0024153187339533908,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.0731657318786406,
+          "k2": 0.0006598125541494765,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS3p5Msun",
+      "n_radial": 1163,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 0.7273328076986185,
+          "k2": 0.004261220691023664,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.17265746867200046,
+          "k2": 0.0010115473551823612,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.4475906709635899,
+          "k2": 0.0026222969843119268,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.10708466806302815,
+          "k2": 0.0006273763515293759,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS4Msun",
+      "n_radial": 1142,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 1.1680189148820248,
+          "k2": 0.004527760768773531,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.28438505549665305,
+          "k2": 0.0011024029500697643,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 0.7283045018580749,
+          "k2": 0.0028232321490848566,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.15532935752729687,
+          "k2": 0.0006021256696189105,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS4p5Msun",
+      "n_radial": 1125,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 1.7128650391352458,
+          "k2": 0.004822921799432665,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.4184035504392491,
+          "k2": 0.0011781007599946383,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 1.0888076885177997,
+          "k2": 0.003065760708732497,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.20565380017819676,
+          "k2": 0.000579060330705529,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS5Msun",
+      "n_radial": 1090,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 2.4284758429708844,
+          "k2": 0.005084550197186011,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.5827370104234221,
+          "k2": 0.0012200885546513223,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 1.575645337738832,
+          "k2": 0.0032989612953672064,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.27009349480863015,
+          "k2": 0.0005655003471674823,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS5p5Msun",
+      "n_radial": 1063,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 3.345324269408784,
+          "k2": 0.005320260095197458,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 0.7811608855457429,
+          "k2": 0.0012423247352438594,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 2.212772617609273,
+          "k2": 0.0035190985713599555,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.351390766253768,
+          "k2": 0.0005588367885936429,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS6Msun",
+      "n_radial": 1033,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 4.49516386646666,
+          "k2": 0.005525196714333947,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 1.0160850459758122,
+          "k2": 0.0012489132597344554,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 3.0250478177451767,
+          "k2": 0.0037182146768870612,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.45403100274567104,
+          "k2": 0.0005580687777124297,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS6p5Msun",
+      "n_radial": 1030,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 5.899013651774748,
+          "k2": 0.005709661151351361,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 1.285016082674074,
+          "k2": 0.0012437683381014881,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 4.031775923790951,
+          "k2": 0.00390235990657476,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.5822216453097225,
+          "k2": 0.0005635329066751125,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS7Msun",
+      "n_radial": 1014,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 7.471497374549807,
+          "k2": 0.005911033063591346,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 1.5439676430620792,
+          "k2": 0.0012215013041887155,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 5.1898526724049665,
+          "k2": 0.004105922709181454,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.7376770590827607,
+          "k2": 0.0005836090502211764,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS7p5Msun",
+      "n_radial": 1061,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 9.421445342362741,
+          "k2": 0.006065390895965964,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 1.8544955427995633,
+          "k2": 0.0011938975362229356,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 6.626113975444819,
+          "k2": 0.004265796798882332,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 0.9408358241183586,
+          "k2": 0.0006056965608606952,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    },
+    {
+      "name": "MAMS8Msun",
+      "n_radial": 689,
+      "selections": {
+        "all": {
+          "n_modes": 33,
+          "lambda_static": 11.427225362310375,
+          "k2": 0.006243653118953995,
+          "state_dimension": 346
+        },
+        "f": {
+          "n_modes": 1,
+          "lambda_static": 2.0318061392869393,
+          "k2": 0.001110146368558528,
+          "state_dimension": 26
+        },
+        "g": {
+          "n_modes": 20,
+          "lambda_static": 8.15212576316569,
+          "k2": 0.004454191094819173,
+          "state_dimension": 216
+        },
+        "p": {
+          "n_modes": 12,
+          "lambda_static": 1.2432934598577445,
+          "k2": 0.0006793156555762926,
+          "state_dimension": 136
+        },
+        "none": {
+          "n_modes": 0,
+          "lambda_static": 0.0,
+          "k2": 0.0,
+          "state_dimension": 16
+        }
+      }
+    }
+  ]
+}

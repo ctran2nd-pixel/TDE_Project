@@ -1,5 +1,5 @@
 {
-  "completed_at": "2026-09-03T05:22:14.311419+00:00",
+  "completed_at": "2026-11-23T01:54:53.412003+00:00",
   "config": {
     "freq_max": 40,
     "freq_min": 0.01,
@@ -12,10 +12,13 @@
     "n_pg_max": 20,
     "n_pg_min": -20,
     "output_freq_units": "CYC_PER_DAY",
-    "threads": 1
+    "threads": 1,
+    "w_ctr": 10.0,
+    "w_exp": 2.0,
+    "w_osc": 10.0
   },
   "copied_model": "/Users/mchau/mesa_tutorial/mesa-gyre-oscillations/results/run_gyre/CO_WD_3Msun_Z0p0142/input_model.mesa",
-  "created_at": "2026-09-03T05:21:54.201080+00:00",
+  "created_at": "2026-11-23T01:54:41.567524+00:00",
   "detail_file_count": 41,
   "detail_files": [
     "detail.l2.n+0.h5",
@@ -69,16 +72,16 @@
   "return_code": 0,
   "source_model": {
     "header_numeric_fields": [
-      1.1980693362012232e+33,
-      1055015503.5230361,
-      3.1284713924060784e+33,
+      1.2013695598210795e+33,
+      1056107100.3038235,
+      2.267833388700947e+33,
       101.0
     ],
-    "mesh_points_header": 555,
-    "nonempty_lines": 556,
-    "path": "/Users/mchau/mesa_tutorial/WHITE_DWARF/WD/runs/CO_WD_3Msun_Z0p0142/gyre_export/profile.data.GYRE",
-    "sha256": "a421a4c6df4dcf65ef3989809804481a815ee1d2cd8d366eed29f084c5907dd7",
-    "size_bytes": 273710
+    "mesh_points_header": 743,
+    "nonempty_lines": 744,
+    "path": "/Users/mchau/mesa_tutorial/WHITE_DWARF/WD/CO_WD_3Msun_Z0p0142/gyre_export/profile.data.GYRE",
+    "sha256": "56bb02c62b171edb0c8f7cc618e859ee7482d58a33e730e1bf75112a3800c4b3",
+    "size_bytes": 366394
   },
   "status": "complete",
   "summary_file": "/Users/mchau/mesa_tutorial/mesa-gyre-oscillations/results/run_gyre/CO_WD_3Msun_Z0p0142/summary.h5"

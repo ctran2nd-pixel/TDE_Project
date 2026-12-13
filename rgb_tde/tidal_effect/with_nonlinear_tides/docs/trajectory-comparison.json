@@ -1,0 +1,102 @@
+{
+  "binary": {
+    "max_state_abs_difference": 0.0,
+    "max_time_abs_difference": 0.0,
+    "all_arrays_bitwise_equal": true,
+    "diagnostic_max_abs_differences": {
+      "t": 0.0,
+      "y": 0.0,
+      "diag_separation": 0.0,
+      "diag_radial_velocity": 0.0,
+      "diag_E_orb": 0.0,
+      "diag_E_modes": 0.0,
+      "diag_E_interaction": 0.0,
+      "diag_E_total": 0.0,
+      "diag_J_orb": 0.0,
+      "diag_J_modes": 0.0,
+      "diag_J_total": 0.0,
+      "diag_eccentricity": 0.0,
+      "diag_quadrupoles": 0.0,
+      "diag_rms_displacement_fraction": 0.0,
+      "diag_surface_displacement_sampled": 0.0,
+      "diag_surface_displacement_upper_bound": 0.0,
+      "diag_surface_enclosure_gap": 0.0,
+      "diag_mode_binding_fraction": 0.0
+    }
+  },
+  "binary_point_mass": {
+    "max_state_abs_difference": 0.0,
+    "max_time_abs_difference": 0.0,
+    "all_arrays_bitwise_equal": true,
+    "diagnostic_max_abs_differences": {
+      "t": 0.0,
+      "y": 0.0,
+      "diag_separation": 0.0,
+      "diag_radial_velocity": 0.0,
+      "diag_E_orb": 0.0,
+      "diag_E_modes": 0.0,
+      "diag_E_interaction": 0.0,
+      "diag_E_total": 0.0,
+      "diag_J_orb": 0.0,
+      "diag_J_modes": 0.0,
+      "diag_J_total": 0.0,
+      "diag_eccentricity": 0.0,
+      "diag_quadrupoles": 0.0,
+      "diag_rms_displacement_fraction": 0.0,
+      "diag_surface_displacement_sampled": 0.0,
+      "diag_surface_displacement_upper_bound": 0.0,
+      "diag_surface_enclosure_gap": 0.0,
+      "diag_mode_binding_fraction": 0.0
+    }
+  },
+  "capture": {
+    "max_state_abs_difference": 0.0,
+    "max_time_abs_difference": 0.0,
+    "all_arrays_bitwise_equal": true,
+    "diagnostic_max_abs_differences": {
+      "t": 0.0,
+      "y": 0.0,
+      "diag_separation": 0.0,
+      "diag_radial_velocity": 0.0,
+      "diag_E_orb": 0.0,
+      "diag_E_modes": 0.0,
+      "diag_E_interaction": 0.0,
+      "diag_E_total": 0.0,
+      "diag_J_orb": 0.0,
+      "diag_J_modes": 0.0,
+      "diag_J_total": 0.0,
+      "diag_eccentricity": 0.0,
+      "diag_quadrupoles": 0.0,
+      "diag_rms_displacement_fraction": 0.0,
+      "diag_surface_displacement_sampled": 0.0,
+      "diag_surface_displacement_upper_bound": 0.0,
+      "diag_surface_enclosure_gap": 0.0,
+      "diag_mode_binding_fraction": 0.0
+    }
+  },
+  "capture_point_mass": {
+    "max_state_abs_difference": 0.0,
+    "max_time_abs_difference": 0.0,
+    "all_arrays_bitwise_equal": true,
+    "diagnostic_max_abs_differences": {
+      "t": 0.0,
+      "y": 0.0,
+      "diag_separation": 0.0,
+      "diag_radial_velocity": 0.0,
+      "diag_E_orb": 0.0,
+      "diag_E_modes": 0.0,
+      "diag_E_interaction": 0.0,
+      "diag_E_total": 0.0,
+      "diag_J_orb": 0.0,
+      "diag_J_modes": 0.0,
+      "diag_J_total": 0.0,
+      "diag_eccentricity": 0.0,
+      "diag_quadrupoles": 0.0,
+      "diag_rms_displacement_fraction": 0.0,
+      "diag_surface_displacement_sampled": 0.0,
+      "diag_surface_displacement_upper_bound": 0.0,
+      "diag_surface_enclosure_gap": 0.0,
+      "diag_mode_binding_fraction": 0.0
+    }
+  }
+}

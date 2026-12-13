@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "baseline": {
+      "rtol": 1e-10,
+      "atol": 2e-13,
+      "max_step": 0.02467956734713579
+    },
+    "tight": {
+      "rtol": 1e-12,
+      "atol": 2e-15,
+      "max_step": 0.012339783673567894
+    }
+  },
+  "period_code_units": 13.429135069143134,
+  "periods": 2,
+  "mode_count": 22,
+  "baseline": {
+    "pericenter_times": [
+      6.718088557372275,
+      20.153990319681004
+    ],
+    "pericenter_radii_rstar": [
+      3.595258563083421,
+      3.595324090493582
+    ],
+    "apsidal_advance_degrees": [
+      0.7068559291077693
+    ],
+    "max_abs_energy_error": 6.765421556309548e-17,
+    "max_energy_error_over_exchange": 2.4455147140588708e-12,
+    "relative_angular_momentum_error": 3.4974303902712913e-15,
+    "nfev": 16337,
+    "accepted_steps": 1089,
+    "E_orb_final": -0.010128795451185392,
+    "E_modes_final": [
+      3.036031271676894e-07,
+      3.036031271676894e-07
+    ],
+    "runtime_seconds": 0.6893510180016165
+  },
+  "tight": {
+    "pericenter_times": [
+      6.718088557372266,
+      20.15399031968103
+    ],
+    "pericenter_radii_rstar": [
+      3.5952585630834286,
+      3.5953240904935853
+    ],
+    "apsidal_advance_degrees": [
+      0.7068559291075148
+    ],
+    "max_abs_energy_error": 5.204170427930421e-17,
+    "max_energy_error_over_exchange": 1.8811651646598172e-12,
+    "relative_angular_momentum_error": 2.6230727927034683e-15,
+    "nfev": 32657,
+    "accepted_steps": 2177,
+    "E_orb_final": -0.010128795451185366,
+    "E_modes_final": [
+      3.036031271667723e-07,
+      3.036031271667723e-07
+    ],
+    "runtime_seconds": 1.3108098890006659
+  },
+  "differences": {
+    "max_pericenter_time_over_period": 1.8518687632196337e-15,
+    "max_pericenter_radius_over_rstar": 7.796247752611104e-15,
+    "apsidal_advance_degrees": [
+      2.544631172440859e-13
+    ],
+    "max_position_error_over_rstar": 1.7555049364544228e-13,
+    "endpoint_position_error_over_rstar": 1.7555049364544228e-13,
+    "max_velocity_error_over_stellar_dynamical_speed": 2.9262129432724874e-14,
+    "endpoint_velocity_error_over_stellar_dynamical_speed": 1.116398553287532e-14,
+    "max_mode_u_error_over_peak": 6.044298409761014e-13,
+    "max_mode_p_error_over_peak": 1.6892913942857153e-11,
+    "max_energy_weighted_mode_state_error_over_peak": 1.0061044820786896e-11,
+    "endpoint_energy_weighted_mode_state_error_over_peak": 1.7102317552762502e-12,
+    "endpoint_orbital_energy_relative_difference": 2.5689976922780983e-15,
+    "endpoint_mode_energy_relative_difference": 3.0206275957646285e-12
+  }
+}

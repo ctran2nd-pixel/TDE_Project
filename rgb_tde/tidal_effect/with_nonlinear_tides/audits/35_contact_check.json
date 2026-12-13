@@ -1,0 +1,49 @@
+{
+  "max_numerical_mode_cross_correlation": 0.005134035584745502,
+  "cases": {
+    "binary": {
+      "saved_sample_count": 4801,
+      "saved_time_spacing_seconds": 35.65118580179319,
+      "peak_mode_energy_over_binding_per_star": 0.00023590561316398306,
+      "peak_canonical_RMS_fraction": 0.01230775361006887,
+      "peak_grid_integrated_RMS_fraction": 0.012308619124788653,
+      "relative_peak_RMS_difference": 7.032272071771776e-05,
+      "largest_absolute_RMS_difference": 8.819617843339178e-07,
+      "surface_upper_bound_reconstruction_residual": 0.0,
+      "peak_surface_bound_per_star": 0.05136836447233813,
+      "minimum_saved_spherical_gap_Rsun": 0.29532587057111964,
+      "minimum_saved_enclosure_gap_Rsun": 0.2768396772859789,
+      "minimum_saved_enclosure_gap_over_Rstar": 1.495410356576505,
+      "local_dense_minimum_enclosure_gap_Rsun": 0.27683923605903366,
+      "local_dense_minimum_time_seconds": 160504.20536495376,
+      "local_dense_window_seconds": [
+        160359.03373636893,
+        160644.24322278312
+      ],
+      "local_dense_spacing_seconds": 0.14260474320709882,
+      "local_dense_minimum_is_interior": true
+    },
+    "capture": {
+      "saved_sample_count": 3601,
+      "saved_time_spacing_seconds": 30.360112097238805,
+      "peak_mode_energy_over_binding_per_star": 0.0008267608041953463,
+      "peak_canonical_RMS_fraction": 0.02175858077387313,
+      "peak_grid_integrated_RMS_fraction": 0.02175982301295169,
+      "relative_peak_RMS_difference": 5.7091916585509016e-05,
+      "largest_absolute_RMS_difference": 1.5322155643392177e-06,
+      "surface_upper_bound_reconstruction_residual": 0.0,
+      "peak_surface_bound_per_star": 0.0914835216096872,
+      "minimum_saved_spherical_gap_Rsun": 0.18438672530430583,
+      "minimum_saved_enclosure_gap_Rsun": 0.1552438338973431,
+      "minimum_saved_enclosure_gap_over_Rstar": 0.8385836859826717,
+      "local_dense_minimum_enclosure_gap_Rsun": 0.15522069972469893,
+      "local_dense_minimum_time_seconds": 54364.395447135365,
+      "local_dense_window_seconds": [
+        54253.52031775627,
+        54496.40121453414
+      ],
+      "local_dense_spacing_seconds": 0.12144044838896159,
+      "local_dense_minimum_is_interior": true
+    }
+  }
+}

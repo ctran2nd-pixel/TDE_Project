@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-17T18:10:41.582517+00:00",
+  "action": "deleted, no archive or backup created",
+  "active_degrees": [
+    2
+  ],
+  "deleted_degrees": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "cancelled_jobs": [
+    "17704346",
+    "17704347",
+    "17704358"
+  ],
+  "retained_primary_l2_campaigns": [
+    "full_seeds/1M_10R_l2_peak1",
+    "full_seeds/8M_40R_l2_peak1",
+    "full_seeds/8M_40R_l2_peak1_rayleigh",
+    "full_discovery/8M_40R_l2_1to80/band_00",
+    "full_discovery/8M_40R_l2_1to80/band_01",
+    "full_discovery/8M_40R_l2_1to80/band_02",
+    "full_discovery/8M_40R_l2_1to80/band_03",
+    "full_discovery/8M_40R_l2_1to80/band_04",
+    "full_discovery/8M_40R_l2_1to80/band_05",
+    "full_discovery/8M_40R_l2_1to80/band_06",
+    "full_discovery/8M_40R_l2_1to80/band_07",
+    "full_refinement/1M_10R_l2_peak1_w80"
+  ],
+  "retained_l2_scouts": 9,
+  "remaining_high_degree_hdf5": 0,
+  "summaries_inspected": 27,
+  "retained_l2_file_identity_check": "passed during cleanup before final higher-degree scan",
+  "canonical_model_and_eos_hash_check": "passed during cleanup",
+  "mixed_pilot_summary_note": "Deleted higher-degree rows; every retained dataset value was checked byte-for-byte before replacement. Setup and summary metadata record the derived subset.",
+  "accepted_mode_catalog": false,
+  "final_verification": {
+    "run_gyre_tests_passed": 32,
+    "fresh_notebook_code_cells": 7,
+    "notebook_errors": 0,
+    "active_cancelled_scope_jobs": 0,
+    "slurm_records": {
+      "COMPLETED": 15,
+      "CANCELLED": 61
+    },
+    "note": "Completed results in the deleted scope were also removed; no archive was created."
+  }
+}

@@ -1,0 +1,1792 @@
+{
+  "created_utc": "2026-11-18T02:39:23.104231+00:00",
+  "output": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full",
+  "python": "/home/zihanz/anaconda3/bin/python3.9",
+  "partition": "typhon",
+  "cpus": 8,
+  "walltime": "24:00:00",
+  "plan_sha256": "457b8bfa57d96715be0aca9dd916412360d489b52f532a198637b09a99003705",
+  "runner_sha256": {
+    "runner/full_l2_batch.py": "f0bd41aa7e0b5c5ed39535756b28ea99401bf49b425c46fbe1b6e9d542f46d29",
+    "runner/mode_campaign.py": "686261ba73a721cf876551f99d04af0f0e7768ef8fc1bbb95ecf5b3f07cfc00a",
+    "runner/gyre_pipeline.py": "33edc1a5feb296ca97afcb984d201bed206e56d82cae0dfe500fd57f459202dc"
+  },
+  "groups": {
+    "3M_40R": {
+      "memory": "16G",
+      "concurrency": 6,
+      "items": [
+        {
+          "window_id": "w0144",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0144",
+          "task": "l2_baseline",
+          "manifest_sha256": "0edd25c9d26ac2328e07a3076212e96e6e2e367e013a8333b965bb5c259fd028"
+        },
+        {
+          "window_id": "w0145",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0145",
+          "task": "l2_baseline",
+          "manifest_sha256": "400e54649ce887220e5e9659ec3c08a1b0d919df409b0f2b2a54689655a6f2f7"
+        },
+        {
+          "window_id": "w0143",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0143",
+          "task": "l2_baseline",
+          "manifest_sha256": "0bf01a2d197997470c9df2a57769e299fb3069fd5fc599d782d7dacab483fb58"
+        },
+        {
+          "window_id": "w0146",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0146",
+          "task": "l2_baseline",
+          "manifest_sha256": "5683bcce7e317a13761d27c58b7b748e26d18ff3cb16d5f1238bced84375223a"
+        },
+        {
+          "window_id": "w0142",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0142",
+          "task": "l2_baseline",
+          "manifest_sha256": "39e3c5acde6cc1c77dda4749804493e2db728f6ee689994ff580646f7170f59e"
+        },
+        {
+          "window_id": "w0147",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0147",
+          "task": "l2_baseline",
+          "manifest_sha256": "cd01c66ada65ed47ddd5f563a1c3e93adba78c637487578fe3c786d50849c2df"
+        },
+        {
+          "window_id": "w0141",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0141",
+          "task": "l2_baseline",
+          "manifest_sha256": "8c53fff6af7273b7f445194a49e6d12398f86a067b251747f0799c831ca1beb4"
+        },
+        {
+          "window_id": "w0148",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0148",
+          "task": "l2_baseline",
+          "manifest_sha256": "acb80c381fff282bb9b6b7795d52432a57c1a6c4d4290230af825e234344c829"
+        },
+        {
+          "window_id": "w0140",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0140",
+          "task": "l2_baseline",
+          "manifest_sha256": "b5de329cb05e178951e199bfddf327d9aa957ba9ffed91bc6dc1aaa141e7086a"
+        },
+        {
+          "window_id": "w0149",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0149",
+          "task": "l2_baseline",
+          "manifest_sha256": "821877467b80a88083a685032734d5705dc66b41587587bed2a7a23d0213746b"
+        },
+        {
+          "window_id": "w0139",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0139",
+          "task": "l2_baseline",
+          "manifest_sha256": "94a9a9103036490313c9fbf740d90897dd57742987e9d2529ddf8b6b17ac7ef2"
+        },
+        {
+          "window_id": "w0150",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0150",
+          "task": "l2_baseline",
+          "manifest_sha256": "ca74b28b1a6c033ae5951bd5f26723b912acfd997c5124291dcb05ce1cf13c68"
+        },
+        {
+          "window_id": "w0138",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0138",
+          "task": "l2_baseline",
+          "manifest_sha256": "c07f7f80b260dc841cb8e934bacec4c33976822766fe21ec13e931f20bb3189b"
+        },
+        {
+          "window_id": "w0151",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0151",
+          "task": "l2_baseline",
+          "manifest_sha256": "38dd99e11cfd9ffa87f9ffe8ae2941ce5a2c3c3ee8da6fe8d8181c06f1806f16"
+        },
+        {
+          "window_id": "w0137",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0137",
+          "task": "l2_baseline",
+          "manifest_sha256": "e0ad1a7c546e49d823364d44f2729393587bc198a623d1fcf690d114d94254d3"
+        },
+        {
+          "window_id": "w0152",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0152",
+          "task": "l2_baseline",
+          "manifest_sha256": "f147990bb36943def1925d0b822c245430aaf5610866b09dfde61e118cc2a985"
+        },
+        {
+          "window_id": "w0136",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0136",
+          "task": "l2_baseline",
+          "manifest_sha256": "059dac55f89383c088ca37bf983bd2d9b6c2b8a5944ea9320efb8e9e13aa1e12"
+        },
+        {
+          "window_id": "w0153",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0153",
+          "task": "l2_baseline",
+          "manifest_sha256": "d73b98cc31c2d5fc64726491f43ff496307b93e489b66b69d2c3e406288cb7d1"
+        },
+        {
+          "window_id": "w0135",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0135",
+          "task": "l2_baseline",
+          "manifest_sha256": "08f5f50b3dea8c5fd5720cd53a9fbb536c7a2cb58d62f3cb3f65056da44f15a4"
+        },
+        {
+          "window_id": "w0154",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0154",
+          "task": "l2_baseline",
+          "manifest_sha256": "d63cf18af125b3e93557b53e812f4a5c10f77647173fed391788a018e3b349f6"
+        },
+        {
+          "window_id": "w0155",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0155",
+          "task": "l2_baseline",
+          "manifest_sha256": "22f184dbba59c8ddb8d9e8d9c626f83d6ca1de61568d5b400a551fe8c0449ebb"
+        },
+        {
+          "window_id": "w0134",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0134",
+          "task": "l2_baseline",
+          "manifest_sha256": "3c210b81f61755d5544a9c4227656677daab9402f56167c1f6900d8d89ca18d4"
+        },
+        {
+          "window_id": "w0156",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0156",
+          "task": "l2_baseline",
+          "manifest_sha256": "b594b15cbfa7b6b04b62ba7bed189d158619af768e634cc0760648a0aaf81390"
+        },
+        {
+          "window_id": "w0133",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0133",
+          "task": "l2_baseline",
+          "manifest_sha256": "7988e1fffb0afeacda42e25a6cfe9b8358a8f8c0a8ae11107e088e120db53edb"
+        },
+        {
+          "window_id": "w0157",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0157",
+          "task": "l2_baseline",
+          "manifest_sha256": "8db687fd3fcd329e6c6f5284e7fbd6747416c69fb87190dc5429506cbb67c571"
+        },
+        {
+          "window_id": "w0132",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0132",
+          "task": "l2_baseline",
+          "manifest_sha256": "680b50ed0579bbe2c963ebc2c758a0b3bf0f52910a916bf48666f658ac34f675"
+        },
+        {
+          "window_id": "w0158",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0158",
+          "task": "l2_baseline",
+          "manifest_sha256": "8c1b13caa2657faba87e7d72d0c8215a51530946bf93beac9721f049bcf881ce"
+        },
+        {
+          "window_id": "w0131",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0131",
+          "task": "l2_baseline",
+          "manifest_sha256": "48bc675a08233253ef84f9063e7b6be75635e773d2732bcda18214aab541a586"
+        },
+        {
+          "window_id": "w0159",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0159",
+          "task": "l2_baseline",
+          "manifest_sha256": "28e124133a1fa9c91d31cc59ff6f73e534916c79e723ef142fd39ef0b161dfba"
+        },
+        {
+          "window_id": "w0130",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0130",
+          "task": "l2_baseline",
+          "manifest_sha256": "25236dd1f7d66fea99e1f1daf8886a8d978d69b91e5401a062a2412a613bcf77"
+        },
+        {
+          "window_id": "w0160",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0160",
+          "task": "l2_baseline",
+          "manifest_sha256": "943b1504b6eeed898129e99b68c5d230a75c5824b7b7fc97c555f0d48e15266c"
+        },
+        {
+          "window_id": "w0161",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0161",
+          "task": "l2_baseline",
+          "manifest_sha256": "baab0ecdab8462490c7d5743f5ad6ffa3bced3eba330e2332251e4e679dc01c9"
+        },
+        {
+          "window_id": "w0129",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0129",
+          "task": "l2_baseline",
+          "manifest_sha256": "f6f6c4b5806b71beed8893d112f1e25fcdd2b4c1a767fd38ee72fb310ff87f18"
+        },
+        {
+          "window_id": "w0162",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0162",
+          "task": "l2_baseline",
+          "manifest_sha256": "28d39d9aedbce4dd0b21257932a21551ce817e0819c414f10a764effb041af8b"
+        },
+        {
+          "window_id": "w0128",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0128",
+          "task": "l2_baseline",
+          "manifest_sha256": "291aac76abce3ad72be2fa812df59b2bdb70e5c18426d364ab134efeee2ba56f"
+        },
+        {
+          "window_id": "w0163",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0163",
+          "task": "l2_baseline",
+          "manifest_sha256": "1f762957d254962063a433c7f3163b788543701976ff15f504ca5f4759d98fdd"
+        },
+        {
+          "window_id": "w0127",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0127",
+          "task": "l2_baseline",
+          "manifest_sha256": "7643dbe43f07c6f33ae36370070ba55b4507fba8d5aed91c1169efd3b230422f"
+        },
+        {
+          "window_id": "w0164",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0164",
+          "task": "l2_baseline",
+          "manifest_sha256": "d91e3dbb09ca4271c6e4acfaf1ad5f2c58b4f2ea9e141678b7ffc04f4324e320"
+        },
+        {
+          "window_id": "w0126",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0126",
+          "task": "l2_baseline",
+          "manifest_sha256": "bfd3febb19dfe0969c51002e05596daf18efe8833118ed886e1b166125c138a5"
+        },
+        {
+          "window_id": "w0165",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0165",
+          "task": "l2_baseline",
+          "manifest_sha256": "2fff768d53977557b70e1809110c98433c79403e0c507c5e32f4f8d86fa13469"
+        },
+        {
+          "window_id": "w0166",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0166",
+          "task": "l2_baseline",
+          "manifest_sha256": "baeddb3121f5ad0c578c1d7ec42fcd06579b6bb7d83c8f5315bf176333bb66b9"
+        },
+        {
+          "window_id": "w0125",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0125",
+          "task": "l2_baseline",
+          "manifest_sha256": "9e173c3af15174039530e42d6ba51cc30b63cd95d5335f6d4cb8528bc48749d8"
+        },
+        {
+          "window_id": "w0167",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0167",
+          "task": "l2_baseline",
+          "manifest_sha256": "475f5e4b7d3dcb20734523c9817d0b68c2e79124034e747df6fd2618646b1e38"
+        },
+        {
+          "window_id": "w0124",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0124",
+          "task": "l2_baseline",
+          "manifest_sha256": "9b4ba59a234f537da0fa6c92df92114c78fecb5208d880b31c8b82ae7e5a0fe7"
+        },
+        {
+          "window_id": "w0168",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0168",
+          "task": "l2_baseline",
+          "manifest_sha256": "157c49cee49e103f04aaf6d736c01ab2e4e84148f351450936eb30ae79e5b473"
+        },
+        {
+          "window_id": "w0123",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0123",
+          "task": "l2_baseline",
+          "manifest_sha256": "7dead7b6d785898b72a5343c9b6e4f7995be3cc5dbaa58cd04b24797881c4997"
+        },
+        {
+          "window_id": "w0169",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0169",
+          "task": "l2_baseline",
+          "manifest_sha256": "10f8d53f7f67c39093565f88ec1781c160c4ecdeff0b675dd1d771e8dbc3d741"
+        },
+        {
+          "window_id": "w0170",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0170",
+          "task": "l2_baseline",
+          "manifest_sha256": "1090f8d19eb2815b9b45992031a06acd316953d637801338b3a92e912053efc8"
+        },
+        {
+          "window_id": "w0122",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0122",
+          "task": "l2_baseline",
+          "manifest_sha256": "0d2d68337294b6b81a7e356bf5c69c76239adae83cd323a5692789ff8c8c5ef2"
+        },
+        {
+          "window_id": "w0171",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0171",
+          "task": "l2_baseline",
+          "manifest_sha256": "ed381d42e4d87931b5e745d6c5d856db0f2087ab3f41ace0ed982071eeedbbe6"
+        },
+        {
+          "window_id": "w0121",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0121",
+          "task": "l2_baseline",
+          "manifest_sha256": "21170880873fb595a0963dc10ceaed96eaaf93a89e220b159249749642e54bf9"
+        },
+        {
+          "window_id": "w0172",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0172",
+          "task": "l2_baseline",
+          "manifest_sha256": "537c759de8e9347a023ca629b6edb73683bb534b0c787a45999f5822cf737e0b"
+        },
+        {
+          "window_id": "w0173",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0173",
+          "task": "l2_baseline",
+          "manifest_sha256": "0a9e0b718213dbd6c05fb44833b7aa8b340be89f40aebbdac8dac798f766b6a6"
+        },
+        {
+          "window_id": "w0120",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0120",
+          "task": "l2_baseline",
+          "manifest_sha256": "671412f624da58070d73e0fb308653fdd37e1d1ece2b14e644beb04daab4125a"
+        },
+        {
+          "window_id": "w0174",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0174",
+          "task": "l2_baseline",
+          "manifest_sha256": "9b8c5ad105783cec7e145531f1daed231d1561aa770a8079f2e0075b5dfa5352"
+        },
+        {
+          "window_id": "w0119",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0119",
+          "task": "l2_baseline",
+          "manifest_sha256": "1cb6c1443b253a1e17f53e9584b43df480a559bbd20ef55109fa5f79da7f6e43"
+        },
+        {
+          "window_id": "w0175",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0175",
+          "task": "l2_baseline",
+          "manifest_sha256": "19d3280278500817905b38403e0cfde04bf4ea02f9c10d4261c2bf1f7cf168a1"
+        },
+        {
+          "window_id": "w0118",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0118",
+          "task": "l2_baseline",
+          "manifest_sha256": "5082c1c9d95fada53c93ba9ee007b5344dc38060d1d7de4c7b1b6de872e8fc6d"
+        },
+        {
+          "window_id": "w0176",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0176",
+          "task": "l2_baseline",
+          "manifest_sha256": "3917d7a3f1ea0d6eee94693e7dac1c9705f9b9d13fdb0c3f31e61642d5accc84"
+        },
+        {
+          "window_id": "w0177",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0177",
+          "task": "l2_baseline",
+          "manifest_sha256": "f937f92b2221cdc880c3837fae4c9755c1ed6e0e8b2b558ab6abc189a6fc6c78"
+        },
+        {
+          "window_id": "w0117",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0117",
+          "task": "l2_baseline",
+          "manifest_sha256": "de474d8464e71287218adfb152c01298cff3f3c62f00446fec67b1c8c16bc69b"
+        },
+        {
+          "window_id": "w0178",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0178",
+          "task": "l2_baseline",
+          "manifest_sha256": "ddba77f72a6b232315ad99355a89feb68089fd989278b9420be94451bf96e8d8"
+        },
+        {
+          "window_id": "w0116",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0116",
+          "task": "l2_baseline",
+          "manifest_sha256": "51e04f8587641c5e85cc23c2809783068dc63b201f66d725790cce99321dfb9b"
+        },
+        {
+          "window_id": "w0179",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0179",
+          "task": "l2_baseline",
+          "manifest_sha256": "2f7d3957070a4a5fc2503ec48f0e6cd1a759ca92f97eb7270ca4da66f7c47178"
+        },
+        {
+          "window_id": "w0180",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0180",
+          "task": "l2_baseline",
+          "manifest_sha256": "8971d1b8271e35cf2552b9b898505f06001e59dacab35777c175d14901ae26a6"
+        },
+        {
+          "window_id": "w0115",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0115",
+          "task": "l2_baseline",
+          "manifest_sha256": "f0ee87cce440f3fe91caf6c10de000e2555a98f42a1af8855a73ba4ecca84973"
+        },
+        {
+          "window_id": "w0181",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0181",
+          "task": "l2_baseline",
+          "manifest_sha256": "198e66e90412a762f9c6abbff114d76a2280b1a20cbeb7c1abc5d82ce80effd9"
+        },
+        {
+          "window_id": "w0182",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0182",
+          "task": "l2_baseline",
+          "manifest_sha256": "0b67ddc44f07cc14f47df991bc3c5619cf54deaf9785035ecefec86242dc714d"
+        },
+        {
+          "window_id": "w0114",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0114",
+          "task": "l2_baseline",
+          "manifest_sha256": "a2b7601f9665080c1733cc680e5c5a6db1271289b7c7d1c06da686db421a8ece"
+        },
+        {
+          "window_id": "w0183",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0183",
+          "task": "l2_baseline",
+          "manifest_sha256": "f038cffd94cd1ca4cb79ac22aa4bc7b813cdb52014149a561155824762051b86"
+        },
+        {
+          "window_id": "w0113",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0113",
+          "task": "l2_baseline",
+          "manifest_sha256": "a5ff4ffb80db52264d91973b3d2d08eb0c2de629af7f82710e837e39180d6d17"
+        },
+        {
+          "window_id": "w0184",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0184",
+          "task": "l2_baseline",
+          "manifest_sha256": "3177f277a128c71da253612f89956c0c78bfb74ef421a8936051618663e814e1"
+        },
+        {
+          "window_id": "w0185",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0185",
+          "task": "l2_baseline",
+          "manifest_sha256": "cad775c917c6b00e5789add97f68eab6dde5de37543a9b49273689493b649e30"
+        },
+        {
+          "window_id": "w0112",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0112",
+          "task": "l2_baseline",
+          "manifest_sha256": "4a95e4c7bcc986792ba7fd2dce6be92c11cc391c8eefa604c32fed9c8fca7232"
+        },
+        {
+          "window_id": "w0186",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0186",
+          "task": "l2_baseline",
+          "manifest_sha256": "48f28e3e530fad6579b9921b6fe0640bca5e6d228ea1a04c8706beb11bcee7ed"
+        },
+        {
+          "window_id": "w0111",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0111",
+          "task": "l2_baseline",
+          "manifest_sha256": "831c9fd11509370cd7470ede9e571a52ad7626af5952d386a46c1750b6c4928a"
+        },
+        {
+          "window_id": "w0187",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0187",
+          "task": "l2_baseline",
+          "manifest_sha256": "744cc10e03ab6b26d5c6011f2b7607e6d5715696ee221ff66bc04c7a8126514d"
+        },
+        {
+          "window_id": "w0188",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0188",
+          "task": "l2_baseline",
+          "manifest_sha256": "bde43fe8e75d8d89be9ccd3ec5491793a4a0acfcdc689752798a9fcc1ea657e5"
+        },
+        {
+          "window_id": "w0110",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0110",
+          "task": "l2_baseline",
+          "manifest_sha256": "6b0e0dd359f81ec33cbdec7e25e20a593512889f84bf0e524e0f4d82cd8bc037"
+        },
+        {
+          "window_id": "w0189",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0189",
+          "task": "l2_baseline",
+          "manifest_sha256": "92f12d76305e17a40c1393cf6125db2e9962848c301833f18c6928f68a9112b9"
+        },
+        {
+          "window_id": "w0190",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0190",
+          "task": "l2_baseline",
+          "manifest_sha256": "31713076305222517721d6437c9e575364f5ee8c4d2b860714b60ad303c31063"
+        },
+        {
+          "window_id": "w0109",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0109",
+          "task": "l2_baseline",
+          "manifest_sha256": "d9f36140e75f97d294869be07847fe5bcc994154ad3092f2055e3960abe099fd"
+        },
+        {
+          "window_id": "w0191",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0191",
+          "task": "l2_baseline",
+          "manifest_sha256": "2063e2595241c72b7d59faaf0dfe9da1e14ffec71e0548704fde87404e5814e7"
+        },
+        {
+          "window_id": "w0108",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0108",
+          "task": "l2_baseline",
+          "manifest_sha256": "e55582a855b1e2176638e40e4cb6700123689a581934c116a0155b2518eff4ad"
+        },
+        {
+          "window_id": "w0192",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0192",
+          "task": "l2_baseline",
+          "manifest_sha256": "d6798a840151c392dc571e742cffaf02b4a56c027e7522d01d986dadaaa2ab71"
+        },
+        {
+          "window_id": "w0193",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0193",
+          "task": "l2_baseline",
+          "manifest_sha256": "9f0de2d71787c738cc56bdd87010f31a3d01316064fb74018ec70424dc81e832"
+        },
+        {
+          "window_id": "w0107",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0107",
+          "task": "l2_baseline",
+          "manifest_sha256": "a15c26335d585fef86cce7b86b29418cef5c1333f8908b8750d2df3b2d1bc51f"
+        },
+        {
+          "window_id": "w0194",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0194",
+          "task": "l2_baseline",
+          "manifest_sha256": "8e0b7e1c7331a667462679b9a7cde3bdaee8d00d04bfaa0a86407037b77a77f7"
+        },
+        {
+          "window_id": "w0195",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0195",
+          "task": "l2_baseline",
+          "manifest_sha256": "dcc7986dc4eebaa5bf7d3ec66f8c1367724d895f86b129207e29167e6acdbab7"
+        },
+        {
+          "window_id": "w0106",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0106",
+          "task": "l2_baseline",
+          "manifest_sha256": "aa232cbbf25d4c6e298f399d650eac76e10f1f273489465a10b6e0361b9a0202"
+        },
+        {
+          "window_id": "w0196",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0196",
+          "task": "l2_baseline",
+          "manifest_sha256": "1cb6e1cf8d32798fb55310d68cc37cb9fadfcb518304958ecc43dd1f3e5bb52c"
+        },
+        {
+          "window_id": "w0197",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0197",
+          "task": "l2_baseline",
+          "manifest_sha256": "e6b9edc06b6b7756ce9664c132a99f71fe337ca93cb8f38a366b21d75dbff5a8"
+        },
+        {
+          "window_id": "w0105",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0105",
+          "task": "l2_baseline",
+          "manifest_sha256": "3ed80a034b877e722826fbb970523990675d4ed8e75edbb25005646c3abe3332"
+        },
+        {
+          "window_id": "w0198",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0198",
+          "task": "l2_baseline",
+          "manifest_sha256": "433bcde1a4c5f40ee47fcfd357989f065eda08392fb617cd671e3732d45232ef"
+        },
+        {
+          "window_id": "w0199",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0199",
+          "task": "l2_baseline",
+          "manifest_sha256": "525ef9ef488f96c849ede43209dfaae0d34577231b0e192aab808310bfff9f82"
+        },
+        {
+          "window_id": "w0104",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0104",
+          "task": "l2_baseline",
+          "manifest_sha256": "2341aa34d59de591b9acb25ea78e54ebd1daa026fd3a302b46b80f1e69da9444"
+        },
+        {
+          "window_id": "w0200",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0200",
+          "task": "l2_baseline",
+          "manifest_sha256": "e0c8923e8d4390006e4cc114657076b65efa9876042bdf8a91de6b882b76e2a7"
+        },
+        {
+          "window_id": "w0201",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0201",
+          "task": "l2_baseline",
+          "manifest_sha256": "deab170bc7999b95108c46c81878177be7dea91e2449a24382bdd2ccefb4ff5a"
+        },
+        {
+          "window_id": "w0103",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0103",
+          "task": "l2_baseline",
+          "manifest_sha256": "672c716a2f857a7eac76aad856bf048707d1c79f904b9d735b6d46380ba3375f"
+        },
+        {
+          "window_id": "w0202",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0202",
+          "task": "l2_baseline",
+          "manifest_sha256": "f42d749ed9740e4c9921a37953b1c894cc71176a28511cea2d0d947374f066b8"
+        },
+        {
+          "window_id": "w0203",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0203",
+          "task": "l2_baseline",
+          "manifest_sha256": "00c6ec8d0ed625a267925f4bf74cf97ea580501a55f2956f15d3d1e2bc5e9985"
+        },
+        {
+          "window_id": "w0102",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0102",
+          "task": "l2_baseline",
+          "manifest_sha256": "e33b09c972f3284de84651dc3571f22fc5eb79246c3d5990f0208699c9f2ad8b"
+        },
+        {
+          "window_id": "w0204",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0204",
+          "task": "l2_baseline",
+          "manifest_sha256": "bb8ddf727ac44f0887b23ad6c745c343a7e1627161c715a59800df688bff7bb1"
+        },
+        {
+          "window_id": "w0205",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0205",
+          "task": "l2_baseline",
+          "manifest_sha256": "4f103bf62516c22fee27ee68dbafaf911fb50b89c49e9671371d58869b881c7c"
+        },
+        {
+          "window_id": "w0101",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0101",
+          "task": "l2_baseline",
+          "manifest_sha256": "2bd2264c77badf5ade19d6a8c3fa4ddc59e3d22c8837e740d7fe9554da877430"
+        },
+        {
+          "window_id": "w0206",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0206",
+          "task": "l2_baseline",
+          "manifest_sha256": "a0aeb21ef5a7ad9c9b0a55df1d7cf91bb948b6432d1be49b16c03b3646911e87"
+        },
+        {
+          "window_id": "w0207",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0207",
+          "task": "l2_baseline",
+          "manifest_sha256": "3cf003269b449dc5c4a81a0cd5a2320d4c1686803c2bfeb0be2f96d69e2a1245"
+        },
+        {
+          "window_id": "w0100",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0100",
+          "task": "l2_baseline",
+          "manifest_sha256": "e8d66a6c128ead19e65971afa49590e62ea3ce3c5bdfa15e470e989558d5a8fe"
+        },
+        {
+          "window_id": "w0208",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0208",
+          "task": "l2_baseline",
+          "manifest_sha256": "7d04e45524d510b5fd7885c6ac1a6ba310d8c90f1c819d4f46e97bf3b9e85770"
+        },
+        {
+          "window_id": "w0209",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0209",
+          "task": "l2_baseline",
+          "manifest_sha256": "7c45173e411e097f41d701dc13784d1c4791abd2cafc26eb436b33cb4d57a676"
+        },
+        {
+          "window_id": "w0099",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0099",
+          "task": "l2_baseline",
+          "manifest_sha256": "a242994fa32454fa00bb464d19fe3bf22a0f2e51dfba188bda82275952ab1c70"
+        },
+        {
+          "window_id": "w0210",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0210",
+          "task": "l2_baseline",
+          "manifest_sha256": "4a5128ac236fa6b0a083fdef680c865cd3f26907de3a6e658782399e3d5cb59f"
+        },
+        {
+          "window_id": "w0211",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0211",
+          "task": "l2_baseline",
+          "manifest_sha256": "a963c5ae403b46557a20088ca6f99d506b3565cb149ce53703ec168238fc5f3d"
+        },
+        {
+          "window_id": "w0098",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0098",
+          "task": "l2_baseline",
+          "manifest_sha256": "d70645b2e521204ca7ce6b3142e4d4201079e1e14c26e54a4e2d7fde3d7618cc"
+        },
+        {
+          "window_id": "w0212",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0212",
+          "task": "l2_baseline",
+          "manifest_sha256": "0e50afa6ccba925058c390ae75e7181fbe13d6d7699b6e05349575d4b1eee7b7"
+        },
+        {
+          "window_id": "w0213",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0213",
+          "task": "l2_baseline",
+          "manifest_sha256": "988c90412b8ab4a603f14282fb90695f8d5eb9ac7cb509e8665473af150f8cd0"
+        },
+        {
+          "window_id": "w0097",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0097",
+          "task": "l2_baseline",
+          "manifest_sha256": "8a9618a4e0ffecd6ef90824efca934114f8c33ea20461d8db6f89d37b2b1a12b"
+        },
+        {
+          "window_id": "w0214",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0214",
+          "task": "l2_baseline",
+          "manifest_sha256": "60ec19aa15fb71b7325a49338f19b9d91d2e4d6b0a6a15efc8f144ae3a221858"
+        },
+        {
+          "window_id": "w0215",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0215",
+          "task": "l2_baseline",
+          "manifest_sha256": "f3610008a23b98e869f4df53e210c12033afab3774fa5b4211d961831f5eea10"
+        },
+        {
+          "window_id": "w0096",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0096",
+          "task": "l2_baseline",
+          "manifest_sha256": "dfc2774f763b212f67405844963eabf02f13ff06acfeefa1d7a32c550f7bd837"
+        },
+        {
+          "window_id": "w0216",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0216",
+          "task": "l2_baseline",
+          "manifest_sha256": "2837a0f2a4cb856c1a7b3997ec677f603d3df3bafb7851e4858f6eba3b8747f6"
+        },
+        {
+          "window_id": "w0217",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0217",
+          "task": "l2_baseline",
+          "manifest_sha256": "c8865161634ba98e03894a5468bc93237e2cf7eadda39119dc1bcdc91eb19c21"
+        },
+        {
+          "window_id": "w0095",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0095",
+          "task": "l2_baseline",
+          "manifest_sha256": "367fe3393e7aa758d5139c415f8dd670674d5806172643aae84b8972b6229d64"
+        },
+        {
+          "window_id": "w0218",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0218",
+          "task": "l2_baseline",
+          "manifest_sha256": "83dd0dfaad04e2e4665aec15e0c36c49241b2c1ec6ebfa95a2fe1771a149da6f"
+        },
+        {
+          "window_id": "w0219",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0219",
+          "task": "l2_baseline",
+          "manifest_sha256": "06300d238a6f7e40da4246e74070b05c3dfd2b2c25664992b994abb52f30c591"
+        },
+        {
+          "window_id": "w0094",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0094",
+          "task": "l2_baseline",
+          "manifest_sha256": "50a77b8123b33c17ca78de0c44d032f1812b0c40a30e7227aaa62442bf5156fc"
+        },
+        {
+          "window_id": "w0220",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0220",
+          "task": "l2_baseline",
+          "manifest_sha256": "d827965cdc1bbd1a968853b0078d212f4b95b98d1363281f169637c2be9b6df5"
+        },
+        {
+          "window_id": "w0221",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0221",
+          "task": "l2_baseline",
+          "manifest_sha256": "552f29ec08c1bf6fe353a527f40893d841bf3f89830c87506be8657891c2f9a0"
+        },
+        {
+          "window_id": "w0222",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0222",
+          "task": "l2_baseline",
+          "manifest_sha256": "a2228876b5c1be03e794b34a6a071f7abfebe0c5cd8d48ac1218f77f7aef859b"
+        },
+        {
+          "window_id": "w0093",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0093",
+          "task": "l2_baseline",
+          "manifest_sha256": "a7607e66ba92ea9ee7099dc61809dc129075778edf485fcfe8ec15044f6d9c3c"
+        },
+        {
+          "window_id": "w0223",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0223",
+          "task": "l2_baseline",
+          "manifest_sha256": "93b6cc3b27acce8fdbbabd6d4cbae27a6d47be88ef5a6e7b08972d48be8f56d4"
+        },
+        {
+          "window_id": "w0224",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0224",
+          "task": "l2_baseline",
+          "manifest_sha256": "c0f94e19cb850f7fede79f1dbc74fb3d4ac05d2ebdaf7ca586fb666fff7ec7a9"
+        },
+        {
+          "window_id": "w0092",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0092",
+          "task": "l2_baseline",
+          "manifest_sha256": "5cd96bc0625631dd5d7fcec64ae8a5b9aa001d8a15a7e9c1d7bb0310ce1ce74d"
+        },
+        {
+          "window_id": "w0225",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0225",
+          "task": "l2_baseline",
+          "manifest_sha256": "c9abd8c12b06a82792cfcdbf0546ed92629ce80b90188cc61342f5001bf59cc9"
+        },
+        {
+          "window_id": "w0226",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0226",
+          "task": "l2_baseline",
+          "manifest_sha256": "81ff8971d0bdaad7657fe221455b27e0f94bf046ee55f08bbe5d6c0e773e2f74"
+        },
+        {
+          "window_id": "w0227",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0227",
+          "task": "l2_baseline",
+          "manifest_sha256": "8aadb4b9d44abe6830b6972d950517038da88f9334181a40fb2b9315978bc624"
+        },
+        {
+          "window_id": "w0091",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0091",
+          "task": "l2_baseline",
+          "manifest_sha256": "a1ec382979b95e70172c618534200f21a6288f007d616fe2b06e748f3fea71fd"
+        },
+        {
+          "window_id": "w0228",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0228",
+          "task": "l2_baseline",
+          "manifest_sha256": "28a7e214d4a3428bec0c6627b9f9ff1dc61a484e85ca7e3f38e3e59cccd2db67"
+        },
+        {
+          "window_id": "w0229",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0229",
+          "task": "l2_baseline",
+          "manifest_sha256": "b611e5687bc94971170802b982b79fdfb017b5a443662fc5e9a5b97b09f1acfa"
+        },
+        {
+          "window_id": "w0090",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0090",
+          "task": "l2_baseline",
+          "manifest_sha256": "9f2fa2b6fe94e217519b483b3bc5ffcc59d66535ee3e9824e242eb6d3696647a"
+        },
+        {
+          "window_id": "w0230",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0230",
+          "task": "l2_baseline",
+          "manifest_sha256": "64324bffba17e697ed6009be3525f7e7ff28b02f9814a8850432ae5f45dd2927"
+        },
+        {
+          "window_id": "w0231",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0231",
+          "task": "l2_baseline",
+          "manifest_sha256": "ae93c5fa5f43c821d2061885791d36ee9a2ace53252938e9c877c21ba89223f4"
+        },
+        {
+          "window_id": "w0089",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0089",
+          "task": "l2_baseline",
+          "manifest_sha256": "ee10b94a4f34603c0b66fa08d756487a3061613f5634e5e772bfe3b517c80bdf"
+        },
+        {
+          "window_id": "w0232",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0232",
+          "task": "l2_baseline",
+          "manifest_sha256": "a87e2837f6de2585b886fcb2f4d32db1696c826b9a8fb8827a9e8f5132f7a7fa"
+        },
+        {
+          "window_id": "w0233",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0233",
+          "task": "l2_baseline",
+          "manifest_sha256": "e7969f9af2aac632c282b0d6892faafa899ff190d9ef2ac7ebec535108dfe18c"
+        },
+        {
+          "window_id": "w0234",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0234",
+          "task": "l2_baseline",
+          "manifest_sha256": "e8b4f7c4bf1841d974d58d8fa928b78aea98dd1711cee59800ba49ef22a003d9"
+        },
+        {
+          "window_id": "w0088",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0088",
+          "task": "l2_baseline",
+          "manifest_sha256": "b410cf284052c0fb5b3d1dfd9bd5257a6bbe5d166e8279d96d089fda4796ffbd"
+        },
+        {
+          "window_id": "w0235",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0235",
+          "task": "l2_baseline",
+          "manifest_sha256": "a8450a3dab7342966edeaf5e794cd1201ef9d5f077e7f4976fa116ceb788f9da"
+        },
+        {
+          "window_id": "w0236",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0236",
+          "task": "l2_baseline",
+          "manifest_sha256": "0c1ba894a024c0637f3706fe4586dd7ad2be5277bb453bef69dfb107fe4d0302"
+        },
+        {
+          "window_id": "w0237",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0237",
+          "task": "l2_baseline",
+          "manifest_sha256": "a5cf2369d896daacf2f0139daa98d5e98b0353c3cb3d91c82038d2226769f526"
+        },
+        {
+          "window_id": "w0087",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0087",
+          "task": "l2_baseline",
+          "manifest_sha256": "d8da37c6796dbdae3545b06f662ce2c8782eeab65255a9160874a2e2882db63f"
+        },
+        {
+          "window_id": "w0238",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0238",
+          "task": "l2_baseline",
+          "manifest_sha256": "14b67e01c190714b3ba222d5d70d6f24f678af14a93474716a476f34b559681b"
+        },
+        {
+          "window_id": "w0239",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0239",
+          "task": "l2_baseline",
+          "manifest_sha256": "a70bcc022ac721624feb74ad89c9416a03f27e8f90e4500a803c7a82e1e2f1b0"
+        },
+        {
+          "window_id": "w0086",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0086",
+          "task": "l2_baseline",
+          "manifest_sha256": "d372634c29604dc03a1c77a3be298cf2cae74c63b363af2a8a79b6548a1925b4"
+        },
+        {
+          "window_id": "w0240",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0240",
+          "task": "l2_baseline",
+          "manifest_sha256": "ebc0f74f531ee5654435714333a595368da33a2b6a8d8ce470fd03a3c0d131d6"
+        },
+        {
+          "window_id": "w0241",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0241",
+          "task": "l2_baseline",
+          "manifest_sha256": "6cf782101b184b93d21fd196026d2634c3db3e220e2a6711b89cf9f0b7db6a40"
+        },
+        {
+          "window_id": "w0242",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0242",
+          "task": "l2_baseline",
+          "manifest_sha256": "34234ca911e0c496cb85b45499dac287197e28080e3a53520b01cfc34a6c715c"
+        },
+        {
+          "window_id": "w0085",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0085",
+          "task": "l2_baseline",
+          "manifest_sha256": "477fe0968965210075878ebcbf4824d99c996dbb6b04614342448ab167e70508"
+        },
+        {
+          "window_id": "w0243",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0243",
+          "task": "l2_baseline",
+          "manifest_sha256": "6117cfae1377993ee21fa0cfa74b9a659beb8bb0f3961a347a158e29978e3208"
+        },
+        {
+          "window_id": "w0244",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0244",
+          "task": "l2_baseline",
+          "manifest_sha256": "c94dc3541638b78a91ee9598489226cdc8333235d1dc7070a049041ae75f2b52"
+        },
+        {
+          "window_id": "w0245",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0245",
+          "task": "l2_baseline",
+          "manifest_sha256": "7c7811b8341014baa4dcab99256a1b2adc95f6ffb22a1cfd284b4e145eddfd00"
+        },
+        {
+          "window_id": "w0084",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0084",
+          "task": "l2_baseline",
+          "manifest_sha256": "20ec2515065de9b633460446024e886922fac82e95a1ab8a291d98267168cad6"
+        },
+        {
+          "window_id": "w0246",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0246",
+          "task": "l2_baseline",
+          "manifest_sha256": "b335a2dd7b8c9a56afb7824a6a9806be28ccc501d4ac114cad1ba614708c9724"
+        },
+        {
+          "window_id": "w0247",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0247",
+          "task": "l2_baseline",
+          "manifest_sha256": "c9b27ffe1401711d3d613da83da2d8d424e99ba015b6d29a83c4ca293f7fa039"
+        },
+        {
+          "window_id": "w0248",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0248",
+          "task": "l2_baseline",
+          "manifest_sha256": "cf8039d8aee5f457b156e26ea33a268d9479b6fb9514baca0309ba24d21921e2"
+        },
+        {
+          "window_id": "w0083",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0083",
+          "task": "l2_baseline",
+          "manifest_sha256": "2378f95fd8bb8c5eae1b2bdcdd400d0393ade53c0cbd621833b2af5bd3740376"
+        },
+        {
+          "window_id": "w0249",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0249",
+          "task": "l2_baseline",
+          "manifest_sha256": "0a67ad8d517b56afc62c2bdfc9466b97717da26ed27f01a1f98d4b7595cf51aa"
+        },
+        {
+          "window_id": "w0250",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0250",
+          "task": "l2_baseline",
+          "manifest_sha256": "fbb738450a49f9653646ad03470d3994ecc63666eaa468d870d189042d65c3a6"
+        },
+        {
+          "window_id": "w0251",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0251",
+          "task": "l2_baseline",
+          "manifest_sha256": "370e32837c36a001762037dcfa2131f29ac4c04e7989dcfcd0aef1c81afa886b"
+        },
+        {
+          "window_id": "w0082",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0082",
+          "task": "l2_baseline",
+          "manifest_sha256": "0791edcfba8231fd49a5fe0aadec19f7ad940a581940d4ee851a46e0ae089d0f"
+        },
+        {
+          "window_id": "w0252",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0252",
+          "task": "l2_baseline",
+          "manifest_sha256": "fea9d187b95d329d1f7e8a3b5a409e2ea6995f2209c4265407b552a0ae4fd3c6"
+        },
+        {
+          "window_id": "w0253",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0253",
+          "task": "l2_baseline",
+          "manifest_sha256": "edf7282fe679f776d838c419fe23122003e90e8a85c8877f5cd4bf967c004237"
+        },
+        {
+          "window_id": "w0254",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0254",
+          "task": "l2_baseline",
+          "manifest_sha256": "3b145aa07705340915621b8f28c9784a906aed009ae37ae25067bc818a468691"
+        },
+        {
+          "window_id": "w0081",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0081",
+          "task": "l2_baseline",
+          "manifest_sha256": "55467c6ef5a4cf96c309d771cf6b187a7b1e4d0a00bd20628705b9c1c6ebf08e"
+        },
+        {
+          "window_id": "w0255",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0255",
+          "task": "l2_baseline",
+          "manifest_sha256": "553fdba3680fa5b03606d7516fdee3ca6faf5b609dd7fc013e3dd9836d91a4f7"
+        },
+        {
+          "window_id": "w0256",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0256",
+          "task": "l2_baseline",
+          "manifest_sha256": "cf605c2a2759dcfed37babf3cb6fd48b0dd801b1710ef23cf31ff16e3b19c2cc"
+        },
+        {
+          "window_id": "w0257",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0257",
+          "task": "l2_baseline",
+          "manifest_sha256": "0f347c8b234dd02f758edc780a607b82ff4de1cdfd5c57c6210f256b3f4ac8a8"
+        },
+        {
+          "window_id": "w0080",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0080",
+          "task": "l2_baseline",
+          "manifest_sha256": "f85416721c7545a823de933eb299874642c7f171dcb9f58dded110006873d19d"
+        },
+        {
+          "window_id": "w0258",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0258",
+          "task": "l2_baseline",
+          "manifest_sha256": "3cb3bf860e3997406a225e522daa566d0c321652fd4aa46881dfd0e18e709b17"
+        },
+        {
+          "window_id": "w0259",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0259",
+          "task": "l2_baseline",
+          "manifest_sha256": "70fec198a5cb37ca7ffe44c8c65e57462e3ca707b1650c368be22fa776c4a4d7"
+        },
+        {
+          "window_id": "w0260",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0260",
+          "task": "l2_baseline",
+          "manifest_sha256": "da8c16b043d1b66f2be76e1a82ff3196380822c7efb485c6f8e7d5def9261407"
+        },
+        {
+          "window_id": "w0079",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0079",
+          "task": "l2_baseline",
+          "manifest_sha256": "090871c88a9b6ad154454d322b54d3e7d81486ddf31eaca0f761d21bd27e324d"
+        },
+        {
+          "window_id": "w0261",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0261",
+          "task": "l2_baseline",
+          "manifest_sha256": "ada5118845b2ac0ee7df2edf25282a4f3c0feae8ee4fdc6dc2c7d97b6f8516b4"
+        },
+        {
+          "window_id": "w0262",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0262",
+          "task": "l2_baseline",
+          "manifest_sha256": "0725114ebd0e3a3574c778e90401039270a31bc53bfc5ae18cb1ce7124c73ee4"
+        },
+        {
+          "window_id": "w0263",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0263",
+          "task": "l2_baseline",
+          "manifest_sha256": "a9af257c063d86c879f00cd7483f738a9b915303415131a431829d474809c504"
+        },
+        {
+          "window_id": "w0078",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0078",
+          "task": "l2_baseline",
+          "manifest_sha256": "576ac983c252bd07cfcc669156a38668348d5bbc93466ee5a5f20a9f832647d0"
+        },
+        {
+          "window_id": "w0264",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0264",
+          "task": "l2_baseline",
+          "manifest_sha256": "9981c66ea879988306d54d3bbf6e9d45ffdb96e1a7f940518da20bd92137acbf"
+        },
+        {
+          "window_id": "w0265",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0265",
+          "task": "l2_baseline",
+          "manifest_sha256": "513edb00de2e7d693532d6562779938fd0ebde29286e9cdbc0c7aedf895a4508"
+        },
+        {
+          "window_id": "w0266",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0266",
+          "task": "l2_baseline",
+          "manifest_sha256": "1ebea7498934b2df463a2bd21583bf1abd1a785ed31be6ee959c38d8c5e31f59"
+        },
+        {
+          "window_id": "w0077",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0077",
+          "task": "l2_baseline",
+          "manifest_sha256": "934ca936550b8f2fc822507f6efdb05e093b365d9d37304071940860a8f5f62b"
+        },
+        {
+          "window_id": "w0267",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0267",
+          "task": "l2_baseline",
+          "manifest_sha256": "6e6b6092b6b81b3ce253dfce8ff066d95e3747bf2c4a9707726c1725510bbed9"
+        },
+        {
+          "window_id": "w0268",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0268",
+          "task": "l2_baseline",
+          "manifest_sha256": "7d72d6099e7fefc0fa860c73263974c3d5c5fff32a9e3e994222a66b14af8b84"
+        },
+        {
+          "window_id": "w0269",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0269",
+          "task": "l2_baseline",
+          "manifest_sha256": "3d11ec48a2b49eb818c1c55b51bee7354c42b287e13d690b591d716b1bd4e702"
+        },
+        {
+          "window_id": "w0270",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0270",
+          "task": "l2_baseline",
+          "manifest_sha256": "63ff28e04df7681f0b220c3d8792c36f022f8ebc23d62d757c0864d3788b2b3f"
+        },
+        {
+          "window_id": "w0076",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0076",
+          "task": "l2_baseline",
+          "manifest_sha256": "b554bae72f25ee80f3f32b8ca1e0e295182f5c7580f938d89f0f94889847d66a"
+        },
+        {
+          "window_id": "w0271",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0271",
+          "task": "l2_baseline",
+          "manifest_sha256": "506a9824d33fde48f45da6fb0ba91272e8588b3472ba9acbd4036d5c758c770d"
+        },
+        {
+          "window_id": "w0272",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0272",
+          "task": "l2_baseline",
+          "manifest_sha256": "99436fa91d2b01057c67b68f259143c91bfbf34675fccef5e921fe042cacde08"
+        },
+        {
+          "window_id": "w0273",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0273",
+          "task": "l2_baseline",
+          "manifest_sha256": "16d2fdc72ed5b74b2aff310c6b790681ca16b71bb6ddf09ed32a647e43738773"
+        },
+        {
+          "window_id": "w0075",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0075",
+          "task": "l2_baseline",
+          "manifest_sha256": "caf3bd8e3150c966aed4c2cc579887f841f3c017055b5a4de6179e5c1c6343be"
+        },
+        {
+          "window_id": "w0274",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0274",
+          "task": "l2_baseline",
+          "manifest_sha256": "c4b1d0762dd95bae33750f590dfcf08cfed00bd9bf7a5e1f7161bb59bae41d5b"
+        },
+        {
+          "window_id": "w0275",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0275",
+          "task": "l2_baseline",
+          "manifest_sha256": "369a5cfd7f1b93f96f657c0354e71fa2162b3d69bf9f204881a6429f8ff5ca86"
+        },
+        {
+          "window_id": "w0276",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0276",
+          "task": "l2_baseline",
+          "manifest_sha256": "edc369676d54af22f5a5894ee1e6f770dd0f16d1cdf00cc00f846cf5836a8e6c"
+        },
+        {
+          "window_id": "w0277",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0277",
+          "task": "l2_baseline",
+          "manifest_sha256": "dcab29ae118475d576f95085270b305815fce2ed59c5f3f69b212becbb16ec9f"
+        },
+        {
+          "window_id": "w0074",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0074",
+          "task": "l2_baseline",
+          "manifest_sha256": "648fa8055fb0858ec7d7c7e69b016a6edf9df9b284bd637277528fb8e7f0016d"
+        },
+        {
+          "window_id": "w0073",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0073",
+          "task": "l2_baseline",
+          "manifest_sha256": "181668acc048e8da2b99a1e293e25bec430234b032160af8d8247a5f9761cb36"
+        },
+        {
+          "window_id": "w0072",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0072",
+          "task": "l2_baseline",
+          "manifest_sha256": "6ced3be7ea16b539e405024bceedb9bfb9e47882838d6dea5eeefa80dac4bc4d"
+        },
+        {
+          "window_id": "w0071",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0071",
+          "task": "l2_baseline",
+          "manifest_sha256": "0813f3f46be0f7da02633928e7698bacc2ce86189388fefb6dcce3e62e80f921"
+        },
+        {
+          "window_id": "w0070",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0070",
+          "task": "l2_baseline",
+          "manifest_sha256": "fdfe3a4792e3c166235c25c2350486201fc77d460adf4785513f131d68187cd8"
+        },
+        {
+          "window_id": "w0069",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0069",
+          "task": "l2_baseline",
+          "manifest_sha256": "9d925c66e214e47fa77960e1d275d5c2dbde2542955eb3760b0f7be51c0b6998"
+        },
+        {
+          "window_id": "w0068",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0068",
+          "task": "l2_baseline",
+          "manifest_sha256": "b282fc23c9e138737ecd3a300cf160daa285befa2463ae7ae880610a9acfa183"
+        },
+        {
+          "window_id": "w0067",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0067",
+          "task": "l2_baseline",
+          "manifest_sha256": "09eb74cf1b693c8152d3fc5495f6aebf4ebb2d100f580fcf8c4dcbea70380505"
+        },
+        {
+          "window_id": "w0066",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0066",
+          "task": "l2_baseline",
+          "manifest_sha256": "dacdb49782512c9a011f32c1cf93b574a40879e56f0df1132cc65126b6d8176b"
+        },
+        {
+          "window_id": "w0065",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0065",
+          "task": "l2_baseline",
+          "manifest_sha256": "662b8e89bcfec52369c26213222786efb0ef7050550197bcbc162649d78ca1e2"
+        },
+        {
+          "window_id": "w0064",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0064",
+          "task": "l2_baseline",
+          "manifest_sha256": "c1102df265e6b739d20069efdc7a18565188ce5f4632cc84f6ac11eed9288315"
+        },
+        {
+          "window_id": "w0063",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0063",
+          "task": "l2_baseline",
+          "manifest_sha256": "1924623c39c83a503cd1f928c5c7dbca96523e89621a71b647f74e0b51b69e4d"
+        },
+        {
+          "window_id": "w0062",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0062",
+          "task": "l2_baseline",
+          "manifest_sha256": "f6f315d66b59f0a1aa56b360014c0d4b8a7d3fef92dec4d3409b8ae3be5c4a57"
+        },
+        {
+          "window_id": "w0061",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0061",
+          "task": "l2_baseline",
+          "manifest_sha256": "4fb80abf3e4668acf27f2748450729f2297f6ee27cad8883ed10ad7e7da3c3fa"
+        },
+        {
+          "window_id": "w0060",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0060",
+          "task": "l2_baseline",
+          "manifest_sha256": "487fbdac5725d123a458bf2cbd5cd03fd01509d2f42ab352b66c30cd5f7049b5"
+        },
+        {
+          "window_id": "w0059",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0059",
+          "task": "l2_baseline",
+          "manifest_sha256": "50d9d1091d94095e54c47c0cad41f715f11e0b95ca5457ad329893dbb7e07a5c"
+        },
+        {
+          "window_id": "w0058",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0058",
+          "task": "l2_baseline",
+          "manifest_sha256": "fdd3de602f2159c9edc0408751855a25bfddfb6179dedf081aa61acf902396f3"
+        },
+        {
+          "window_id": "w0057",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0057",
+          "task": "l2_baseline",
+          "manifest_sha256": "37dccf3eef88b259b831761092c9044b526ed4f0b0997f017f93f8a05933db73"
+        },
+        {
+          "window_id": "w0056",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0056",
+          "task": "l2_baseline",
+          "manifest_sha256": "9099c8bdca0eed092c6c28da4019277653af7e827b5d34dbad1379d6fc3ffd78"
+        },
+        {
+          "window_id": "w0055",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0055",
+          "task": "l2_baseline",
+          "manifest_sha256": "2cda9ccad929ca801328e28cea0af220ddf411648cabce0bae50e758380fb810"
+        },
+        {
+          "window_id": "w0054",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0054",
+          "task": "l2_baseline",
+          "manifest_sha256": "487bd8356ecbe01a96d884578510082a4e3200a2dbcaf83d11f0bb2197fd72da"
+        },
+        {
+          "window_id": "w0053",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0053",
+          "task": "l2_baseline",
+          "manifest_sha256": "f070561dc228dcd2975a16faab5b099a55c68fc64a9b1b566d1711e0fa7ec315"
+        },
+        {
+          "window_id": "w0052",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0052",
+          "task": "l2_baseline",
+          "manifest_sha256": "2aa2dad2f4ff47a231ff2b943663534a4cccbd7ffc454f59fa9165d8128f92fa"
+        },
+        {
+          "window_id": "w0051",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0051",
+          "task": "l2_baseline",
+          "manifest_sha256": "de9b0a25e2fbbdcfba26ea3b6d5a969db090220dd7cf0e6921b464016cacfadb"
+        },
+        {
+          "window_id": "w0050",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0050",
+          "task": "l2_baseline",
+          "manifest_sha256": "a20cc23ee1c9f0bdeeaf45564d1f74195ae8315fb76c9f95a3b0d43241ad3793"
+        },
+        {
+          "window_id": "w0049",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0049",
+          "task": "l2_baseline",
+          "manifest_sha256": "e1cca37d8b00a1e6a46d3bbb0a1a082a250cfc9500a1118dbabfd6a942066225"
+        },
+        {
+          "window_id": "w0048",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0048",
+          "task": "l2_baseline",
+          "manifest_sha256": "9909b50a209ec7ec3658ba7374f61173dd319039ad79bb3676e270fed78f90fd"
+        },
+        {
+          "window_id": "w0047",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0047",
+          "task": "l2_baseline",
+          "manifest_sha256": "3388612ff21266ab8477a972561814abc2da769597fa187a223e9a6a29c1c167"
+        },
+        {
+          "window_id": "w0046",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0046",
+          "task": "l2_baseline",
+          "manifest_sha256": "12e339761a0d6d093126e7d5dddefd7cce3e14c118f3eb814cb35fe8e0e29d72"
+        },
+        {
+          "window_id": "w0045",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0045",
+          "task": "l2_baseline",
+          "manifest_sha256": "fc9da00575375fcce7de73eb16594a795cef39cdc37d8ca241e1cb0866ca7c0c"
+        },
+        {
+          "window_id": "w0044",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0044",
+          "task": "l2_baseline",
+          "manifest_sha256": "ddd068e96a3b83286a9be9fa23d4eba4a38f9711fb9816a563e478b10cd451cd"
+        },
+        {
+          "window_id": "w0043",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0043",
+          "task": "l2_baseline",
+          "manifest_sha256": "dcf270f2bc92f5933e6123bc92de96313f3882729cb4867af5a678e44c6e5847"
+        },
+        {
+          "window_id": "w0042",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0042",
+          "task": "l2_baseline",
+          "manifest_sha256": "53ff83cadf6c810e1f59c1ca3179a7651378c3dfe4f1d8cca4749a53ce26893d"
+        },
+        {
+          "window_id": "w0041",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0041",
+          "task": "l2_baseline",
+          "manifest_sha256": "f5740f9b01c6839c0fdd1c4457a1b0c49de53805abbfb6849d51bbbf6ad85ddb"
+        },
+        {
+          "window_id": "w0040",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0040",
+          "task": "l2_baseline",
+          "manifest_sha256": "97bf0d5579a4421b04e7d71cb4a3b7c65a833cd6ab9ff0df86ac2fdc80a0c669"
+        },
+        {
+          "window_id": "w0039",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0039",
+          "task": "l2_baseline",
+          "manifest_sha256": "af0720b2b8a9838747f19ba560ea703e7bb8d6e98925b27ff2464b0e5cab6abc"
+        },
+        {
+          "window_id": "w0038",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0038",
+          "task": "l2_baseline",
+          "manifest_sha256": "f62b60d04ffd932772f3ae3ab342b2a592450060978560c4eeed5f6d6b86d1e4"
+        },
+        {
+          "window_id": "w0037",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0037",
+          "task": "l2_baseline",
+          "manifest_sha256": "eca2131be1235cda2a25a52e8ae7166c0594b938f8e784c1439a3b0c882d694a"
+        },
+        {
+          "window_id": "w0036",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0036",
+          "task": "l2_baseline",
+          "manifest_sha256": "25cb44bd865a8b0f6c3fa817354d43fdfb4597afc04a40d1f0c122873337576e"
+        },
+        {
+          "window_id": "w0035",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0035",
+          "task": "l2_baseline",
+          "manifest_sha256": "393df58f520805a8487ed418e32e30bc461ca827be6df63cfe98f45ab18f033a"
+        },
+        {
+          "window_id": "w0034",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0034",
+          "task": "l2_baseline",
+          "manifest_sha256": "35312ec1b3c081fdba3e6392c32b6530d9adde21909b7f51101c2853b7f35324"
+        },
+        {
+          "window_id": "w0033",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0033",
+          "task": "l2_baseline",
+          "manifest_sha256": "8a6a10aba1d7a4ad3d54c52e0decf8738b6953cbde1b1db3bfafd486af11dbd9"
+        },
+        {
+          "window_id": "w0032",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0032",
+          "task": "l2_baseline",
+          "manifest_sha256": "1fde603fcbcdc2de72ac1c3089ec1af9379d98db9b62a138a8f252e2013f6559"
+        },
+        {
+          "window_id": "w0031",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0031",
+          "task": "l2_baseline",
+          "manifest_sha256": "508c78be80ff818baba08cc77dc0a077a678fdd76d32cba53069e1b4284e2f37"
+        },
+        {
+          "window_id": "w0030",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0030",
+          "task": "l2_baseline",
+          "manifest_sha256": "cfac788c76a55156a9c329f991fde8880a5baf91e291990242a8b9c04d8046a5"
+        },
+        {
+          "window_id": "w0029",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0029",
+          "task": "l2_baseline",
+          "manifest_sha256": "ab3409806e7417e42312e174dd7108b4972db383c9de96aef205be3f6fcb681d"
+        },
+        {
+          "window_id": "w0028",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0028",
+          "task": "l2_baseline",
+          "manifest_sha256": "f30a188cf27564012fc431374fe5307c9d594bf4939c49d0da214423a8fc6544"
+        },
+        {
+          "window_id": "w0027",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0027",
+          "task": "l2_baseline",
+          "manifest_sha256": "995d2a32cb02c81fdfe9aaa66bf063a63256024c3b07e74600f9842589b04549"
+        },
+        {
+          "window_id": "w0026",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0026",
+          "task": "l2_baseline",
+          "manifest_sha256": "a429620bd794f167e1bceef6bdaee3d7eb8806848e46603b72d0175be3ee7649"
+        },
+        {
+          "window_id": "w0025",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0025",
+          "task": "l2_baseline",
+          "manifest_sha256": "2c58a75573d4f828265c9db0f776b710badd4fc7985b0247982ac4d7defc0a4f"
+        },
+        {
+          "window_id": "w0024",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0024",
+          "task": "l2_baseline",
+          "manifest_sha256": "22839df70bf741874298b55eab039b81d800588d732720636d674afbaca053af"
+        },
+        {
+          "window_id": "w0023",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0023",
+          "task": "l2_baseline",
+          "manifest_sha256": "f675c61f4cd424ddf34f0b63bfdef7570940b9ae77a739cc032b509fbd9a370e"
+        },
+        {
+          "window_id": "w0022",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0022",
+          "task": "l2_baseline",
+          "manifest_sha256": "7c81a8dcd7421013b76319d29185baa18f82ed2094bdb6b123d0c874c2c738e4"
+        },
+        {
+          "window_id": "w0021",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0021",
+          "task": "l2_baseline",
+          "manifest_sha256": "ca744fcd2a0d4260930a0ccdf9470c73e709ff1cb08d5ac1194434af1b1193ce"
+        },
+        {
+          "window_id": "w0020",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0020",
+          "task": "l2_baseline",
+          "manifest_sha256": "d1cded8308c7b9d7b4fc91889e23795ab691110cf246aeb41d3003b170424838"
+        },
+        {
+          "window_id": "w0019",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0019",
+          "task": "l2_baseline",
+          "manifest_sha256": "5288b3e88558ea4f32dc82561c46e3d6e93308b79d5f6e268d3637f73736788e"
+        },
+        {
+          "window_id": "w0018",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0018",
+          "task": "l2_baseline",
+          "manifest_sha256": "8f82950bbf965e57fd4379330cba07dc72d9443d973d4703a393a64fb9d11b3e"
+        },
+        {
+          "window_id": "w0017",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0017",
+          "task": "l2_baseline",
+          "manifest_sha256": "37068aed52b3b969e71cf76adefae51a27bd545e41c230125261bc760f2e5fbe"
+        },
+        {
+          "window_id": "w0016",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0016",
+          "task": "l2_baseline",
+          "manifest_sha256": "0000995673e3f9f3a6a0d14bf393e967647471ac507301833c5aecb1b17c5ece"
+        },
+        {
+          "window_id": "w0015",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0015",
+          "task": "l2_baseline",
+          "manifest_sha256": "9dccb29117907a29602bdcd0745b4b20b2701f754a221713246aa5d6537db83f"
+        },
+        {
+          "window_id": "w0014",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0014",
+          "task": "l2_baseline",
+          "manifest_sha256": "393f305a3343c97c05632ff1946f260da3d8af03136015548b3a9837e3c6f9f9"
+        },
+        {
+          "window_id": "w0013",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0013",
+          "task": "l2_baseline",
+          "manifest_sha256": "7ccca4de202e1f79211a131e142e921906c58b301faf6e06dd36a0ea4b0f7ec0"
+        },
+        {
+          "window_id": "w0012",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0012",
+          "task": "l2_baseline",
+          "manifest_sha256": "28ab3b20dd44b8cf52039468ea380bed270dadc96d0f772ffc1cff9363ba3d9e"
+        },
+        {
+          "window_id": "w0011",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0011",
+          "task": "l2_baseline",
+          "manifest_sha256": "70043ec3f2e8b42175c0bd7f13a0db499c155bfcbaabd647699f0c90718645a5"
+        },
+        {
+          "window_id": "w0010",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0010",
+          "task": "l2_baseline",
+          "manifest_sha256": "4fc0ff723aed2dffe83582f4f3897340d580b3671b0884ee50ed2d9d830b3082"
+        },
+        {
+          "window_id": "w0009",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0009",
+          "task": "l2_baseline",
+          "manifest_sha256": "54658f8862a6566cac69041b8df522139b18d9376c1c1cff9ff5cddc3f553dfe"
+        },
+        {
+          "window_id": "w0008",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0008",
+          "task": "l2_baseline",
+          "manifest_sha256": "edc9716591820c6b3bca01d3238bc6a44a5c492f85019d5b47c2087c5240b2e3"
+        },
+        {
+          "window_id": "w0007",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0007",
+          "task": "l2_baseline",
+          "manifest_sha256": "483a3e968a01b0db1bd2ae8484b19dcbbdc73d1660cc614987f6bb55cadd70fe"
+        },
+        {
+          "window_id": "w0006",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0006",
+          "task": "l2_baseline",
+          "manifest_sha256": "1a674bba7693beb490e292e7429bcf5ddfe05dcf36925abec96796327816e7ad"
+        },
+        {
+          "window_id": "w0005",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0005",
+          "task": "l2_baseline",
+          "manifest_sha256": "8d11b6ba00298ef63927c0d47d50ae8fc4010f45b0a5f3a9650c5e2f4c6258f5"
+        },
+        {
+          "window_id": "w0004",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0004",
+          "task": "l2_baseline",
+          "manifest_sha256": "271115f4718a732694c639c43c773162cbabd93d73482486bddfaf75d2815aa4"
+        },
+        {
+          "window_id": "w0003",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0003",
+          "task": "l2_baseline",
+          "manifest_sha256": "43871dc453e5b131ffdc738c4c0a260430a0149f5191169250d4b4ebb947a147"
+        },
+        {
+          "window_id": "w0002",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0002",
+          "task": "l2_baseline",
+          "manifest_sha256": "c6e33724fcdf39dbe5aa331bb9fdb5d09344bfa1d573cad59d3b89eb283e0af0"
+        },
+        {
+          "window_id": "w0001",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0001",
+          "task": "l2_baseline",
+          "manifest_sha256": "18bdcc647c8c693b7cd93eca22ab8e301f9e4a664b6380dbfb3d007a76c416d0"
+        },
+        {
+          "window_id": "w0000",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/3M_40R/w0000",
+          "task": "l2_baseline",
+          "manifest_sha256": "2771d2bbd9618d65ffb6c9f0aae0ab3b997a1f63bf1e5f4b7043faeecddc4fe9"
+        }
+      ]
+    },
+    "5M_40R": {
+      "memory": "4G",
+      "concurrency": 3,
+      "items": [
+        {
+          "window_id": "w0006",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0006",
+          "task": "l2_baseline",
+          "manifest_sha256": "2879879ac05522125e19e6da669ccae6123325288093177f6d9e38b8f39d528e"
+        },
+        {
+          "window_id": "w0007",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0007",
+          "task": "l2_baseline",
+          "manifest_sha256": "50832e0f9e1c9df8d2bd423813c32309a568a9f11af565ee5f54e3abde9f512f"
+        },
+        {
+          "window_id": "w0005",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0005",
+          "task": "l2_baseline",
+          "manifest_sha256": "2ae0aded54fdd32ed97704b8fca02e560a4649bde8d0983dbc16839bab99322e"
+        },
+        {
+          "window_id": "w0008",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0008",
+          "task": "l2_baseline",
+          "manifest_sha256": "b3ecb677abda9fd0367bb5fa2f62e3d3a457eeb2d4e9654c81b1cc1aaa5b4832"
+        },
+        {
+          "window_id": "w0009",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0009",
+          "task": "l2_baseline",
+          "manifest_sha256": "b8e68495dd8a7fbb085d2129dd4c3e6ebb917e783d09bb93c6faa58cae2a39da"
+        },
+        {
+          "window_id": "w0004",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0004",
+          "task": "l2_baseline",
+          "manifest_sha256": "8afbe47dda2a066cf2bfc4cff3eb7ecc488942653a07aca5d6ffd6fe4243e656"
+        },
+        {
+          "window_id": "w0010",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0010",
+          "task": "l2_baseline",
+          "manifest_sha256": "ee49e91a3d2233e0a043ff38cb0a9dd2636c94536ba723cc17933926e8f9867e"
+        },
+        {
+          "window_id": "w0011",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0011",
+          "task": "l2_baseline",
+          "manifest_sha256": "2c78f164333d3fcc18033ac943041493438fb18e2e47573ce4b6a4a9af49187f"
+        },
+        {
+          "window_id": "w0012",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0012",
+          "task": "l2_baseline",
+          "manifest_sha256": "c520e685c33164335d9696d43b0ad9f26cdc2bdf78dc7ce77f79633124f79308"
+        },
+        {
+          "window_id": "w0003",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0003",
+          "task": "l2_baseline",
+          "manifest_sha256": "588b00939c18f70a6787738e08b2f8148e5ae0f164e7b25511509db6e49c970f"
+        },
+        {
+          "window_id": "w0002",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0002",
+          "task": "l2_baseline",
+          "manifest_sha256": "5d0e2cf287ca676fa02dc922548900da250a557c55a4319fe1461742621e1896"
+        },
+        {
+          "window_id": "w0001",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0001",
+          "task": "l2_baseline",
+          "manifest_sha256": "9fedea6a0578c16b21f0cf6dc635a30042de14e262dbbdf5db73649135cec2a3"
+        },
+        {
+          "window_id": "w0000",
+          "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0000",
+          "task": "l2_baseline",
+          "manifest_sha256": "b4a4b95e6cc356639fc4f27aa617dba286ab7ae6b0ee7b76ffe916d4f1c28d33"
+        }
+      ]
+    }
+  },
+  "degree": 2,
+  "m": 0,
+  "alpha_pi": 1,
+  "alpha_gam": 1,
+  "alpha_grv": 1,
+  "matrix_type": "BAND",
+  "diff_scheme": "COLLOC_GL6",
+  "weights": [
+    20,
+    4,
+    20
+  ],
+  "summary_only": true,
+  "baseline_only": true,
+  "maximum_combined_jobs": 9,
+  "maximum_requested_cpus": 72,
+  "maximum_requested_memory_GiB": 108,
+  "accepted": false
+}

@@ -1,0 +1,94 @@
+{
+  "state": "completed_exploratory",
+  "configuration": {
+    "gamma_table": "/Users/mchau/mesa_tutorial/PerTDE/Relativistic/M-gamma.txt",
+    "output": "/Users/mchau/mesa_tutorial/rgb_tde/results/giant_pertde/all_red_giants",
+    "cases": [
+      "1M_10R",
+      "5M_40R",
+      "8M_40R"
+    ],
+    "theories": [
+      "newtonian"
+    ],
+    "mbh": 1000000.0,
+    "rp_min": 0.05,
+    "rp_max": 1.0,
+    "n_rp": 8,
+    "span": 96.0,
+    "max_dkappa": 0.01,
+    "max_omega_dt": 0.1,
+    "max_samples": 200001,
+    "root_xtol": 2e-05,
+    "convergence_rtol": 0.001,
+    "modes": "/Users/mchau/mesa_tutorial/rgb_tde/results/gyre_results/red_giant",
+    "model_root": "/Users/mchau/mesa_tutorial/rgb_tde/mesa/red_giant/models",
+    "pertde_root": "/Users/mchau/mesa_tutorial/rgb_tde/tidal_effect"
+  },
+  "stars": {
+    "1M_10R": {
+      "M_star_g": 1.9884098706980504e+33,
+      "R_star_cm": 695700974263.5609,
+      "U_bind": 24.69137697908163,
+      "count": 99,
+      "omega_min": 1.8353986286458983,
+      "omega_max": 1.87223785617035,
+      "D2_over_N_method": "high_order_strength/4",
+      "modes_sha256": "5ba6e14ca0afcc1188046f9dd340cf793039faa0f7949481ba635a0199aa1d25",
+      "model_sha256": "be55d0df9cf41c45ba19092ac78f754effc47ae8d2de74061669d2921068df05",
+      "tidal_radius_bh": 471.1441691061723
+    },
+    "5M_40R": {
+      "M_star_g": 9.942049353490252e+33,
+      "R_star_cm": 2782805497259.3286,
+      "U_bind": 7.861388055682502,
+      "count": 9831,
+      "omega_min": 1.000054377612511,
+      "omega_max": 79.50699229745526,
+      "D2_over_N_method": "native_strength/4",
+      "modes_sha256": "095b77c9eacb375d0eb0a43b5ba30899777bd66565a9ed6af761be6e5bae5b79",
+      "model_sha256": "5e05794178818a30599d1fef06651895fd936234b3d72fd3bd619ce9c9e226a5",
+      "tidal_radius_bh": 1102.1077599259756
+    },
+    "8M_40R": {
+      "M_star_g": 1.5907278965584403e+34,
+      "R_star_cm": 2782802425743.228,
+      "U_bind": 8.529935206480577,
+      "count": 4939,
+      "omega_min": 1.0000255618228047,
+      "omega_max": 79.01020962408894,
+      "D2_over_N_method": "native_strength/4",
+      "modes_sha256": "3556f9051c8136c230f3097780fd8f983272640ba7d4ebfe58a2aac5a19501cb",
+      "model_sha256": "e5f26b7fe06e1df2b6c2eb1a6bd8987ceb1bfa9142c8c72ec9358e3110778ca4",
+      "tidal_radius_bh": 942.2878400100769
+    }
+  },
+  "gamma_nominal": {
+    "1M_10R": 0.8611593626251348,
+    "5M_40R": 0.6836781523722263,
+    "8M_40R": 0.6476311482867547
+  },
+  "runs": [
+    {
+      "case": "1M_10R",
+      "theory": "newtonian",
+      "report": "1M_10R_newtonian.json"
+    },
+    {
+      "case": "5M_40R",
+      "theory": "newtonian",
+      "report": "5M_40R_newtonian.json"
+    },
+    {
+      "case": "8M_40R",
+      "theory": "newtonian",
+      "report": "8M_40R_newtonian.json"
+    }
+  ],
+  "inputs": {
+    "gamma_table_sha256": "d5b05f279ecc2795391aa992b3742799f11070cae0cba1764d96c11b33ef2c2a",
+    "script_sha256": "ad148dd962e46d3a23b959b215479485d7308c2d91b74889775172b8f97d973a",
+    "pertde_version": "0.1.0.dev0",
+    "numpy": "2.5.2"
+  }
+}

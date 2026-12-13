@@ -1,0 +1,959 @@
+{
+  "agent_roles": [
+    "stellar fourth-variation matching",
+    "quartic solver integration",
+    "independent physics and numerical audit"
+  ],
+  "tests_passed": 78,
+  "original_tests_preserved": 58,
+  "new_tests": 20,
+  "matched_scope": "one complete radial l=2 f-mode multiplet per star",
+  "general_solver_support": "full permutation-symmetric and rotationally invariant quartic tensor on retained canonical coordinates",
+  "eos_closure": "Gamma1 fixed for each material element, both adiabatic density derivatives zero",
+  "physical_comparisons": {
+    "star": "MAMS0p15Msun",
+    "modes": "One complete l=2 f-mode multiplet per star",
+    "coefficient_file": "MAMS0p15Msun-f-quartic-fixed-gamma.npz",
+    "coefficient_provenance": {
+      "calibration_status": "assumed nonlinear EOS completion of MESA linear data",
+      "eos_adiabatic_derivative_in_source": false,
+      "eos_closure": "fixed Gamma1 per material element, both first and second adiabatic density derivatives zero",
+      "interpolation": "shape-preserving cubic on normalized radius",
+      "maximum_scaled_density_mismatch": 6.558181918505972e-16,
+      "omitted_modes_integrated_out": false,
+      "quartic_gravity_angular_points": 96,
+      "quartic_gravity_method": "analytic common-orientation average and relative-angle Gaussian quadrature",
+      "retained_subspace": "one complete radial l=2 multiplet, direct Galerkin restriction",
+      "thermodynamics_sha256": "32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06",
+      "thermodynamics_source": "PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa"
+    },
+    "boundedness": {
+      "scope": "isolated_stellar_polynomial",
+      "method": "single_multiplet_invariant",
+      "quartic_invariant_coefficient": 29938.29266007379,
+      "quartic_invariant_residual_bound": 0.0,
+      "status": "strictly_positive_quartic"
+    },
+    "comparison": "Identical orbital and zero-mode initial states",
+    "interpretation": "Restricted l=2 model with explicit material EOS closure",
+    "binary": {
+      "linear": {
+        "label": "binary_linear_f",
+        "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+        "star_names": [
+          "MAMS0p15Msun",
+          "MAMS0p15Msun"
+        ],
+        "masses_msun": [
+          0.14999999999999997,
+          0.14999999999999997
+        ],
+        "radii_rsun": [
+          0.18512622710448365,
+          0.18512622710448365
+        ],
+        "mode_orders": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "rtol": 2e-10,
+        "atol": 2e-13,
+        "max_step": 0.030849459183919733,
+        "nfev": 16472,
+        "accepted_steps": 1098,
+        "integration_seconds": 1.8243767119856784,
+        "termination": "time_limit",
+        "time_unit_seconds": 1592.858465636675,
+        "energy_unit_joule": 3.79311090499386e+41,
+        "angular_momentum_unit_si": 6.041888816118261e+44,
+        "duration_seconds": 53910.75451347648,
+        "minimum_sampled_separation_rsun": 0.7770753948593543,
+        "max_abs_energy_error": 1.0928757898653885e-16,
+        "energy_reference_scale": 0.00868133533686612,
+        "energy_exchange_scale": 9.356305251626042e-06,
+        "energy_error_over_reference_scale": 1.2588798237344743e-14,
+        "energy_error_over_exchange_scale": 1.1680634187041475e-11,
+        "relative_angular_momentum_error": 6.637882720869875e-15,
+        "E_orb_initial": -0.00868133533686612,
+        "E_orb_final": -0.008681344606573275,
+        "E_modes_final": [
+          1.2095849682221958e-08,
+          1.2095849682221958e-08
+        ],
+        "E_interaction_final": -1.492199210464894e-08,
+        "max_mode_binding_fraction": [
+          4.51254052782076e-05,
+          4.51254052782076e-05
+        ],
+        "max_rms_displacement_fraction": [
+          0.005893685602001433,
+          0.005893685602001433
+        ],
+        "max_sampled_surface_displacement": [
+          0.02211334851016204,
+          0.02211334851016204
+        ],
+        "max_surface_displacement_bound": [
+          0.025554368528778123,
+          0.025554368528778123
+        ],
+        "minimum_surface_enclosure_gap_rsun": 0.39736137298684654,
+        "pericenter_times": [
+          8.463191375325172,
+          25.38956780280985
+        ],
+        "pericenter_radii_rsun": [
+          0.7770750483969514,
+          0.7770750914818362
+        ],
+        "pericenter_angles": [
+          -3.138923316521022,
+          -3.133584310536143
+        ],
+        "max_material_strain_sampled": 0.059521831081261606,
+        "minimum_material_jacobian_sampled": 0.9713490337515519,
+        "validity_sampling": {
+          "times": 41,
+          "radial_points": 128,
+          "directions": 134,
+          "meaning": "Finite sampling of star 1, not a continuous global bound"
+        }
+      },
+      "cubic": {
+        "label": "binary_cubic_f",
+        "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+        "star_names": [
+          "MAMS0p15Msun",
+          "MAMS0p15Msun"
+        ],
+        "masses_msun": [
+          0.14999999999999997,
+          0.14999999999999997
+        ],
+        "radii_rsun": [
+          0.18512622710448365,
+          0.18512622710448365
+        ],
+        "mode_orders": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "rtol": 2e-10,
+        "atol": 2e-13,
+        "max_step": 0.030849459183919733,
+        "nfev": 16472,
+        "accepted_steps": 1098,
+        "integration_seconds": 37.020750280993525,
+        "termination": "time_limit",
+        "time_unit_seconds": 1592.858465636675,
+        "energy_unit_joule": 3.79311090499386e+41,
+        "angular_momentum_unit_si": 6.041888816118261e+44,
+        "duration_seconds": 53910.75451347648,
+        "minimum_sampled_separation_rsun": 0.7770690987546666,
+        "max_abs_energy_error": 3.642919299551295e-17,
+        "energy_reference_scale": 0.00868133533686612,
+        "energy_exchange_scale": 9.637680967117336e-06,
+        "energy_error_over_reference_scale": 4.1962660791149144e-15,
+        "energy_error_over_exchange_scale": 3.779871228338558e-12,
+        "relative_angular_momentum_error": 3.3998911497138386e-15,
+        "E_orb_initial": -0.00868133533686612,
+        "E_orb_final": -0.008681350706444557,
+        "E_modes_final": [
+          2.4461130671140122e-08,
+          2.4461130671140122e-08
+        ],
+        "E_interaction_final": -3.355268289583911e-08,
+        "max_mode_binding_fraction": [
+          4.648247870147835e-05,
+          4.648247870147835e-05
+        ],
+        "max_rms_displacement_fraction": [
+          0.006001922506946049,
+          0.006001922506946049
+        ],
+        "max_sampled_surface_displacement": [
+          0.02250577655731706,
+          0.02250577655731706
+        ],
+        "max_surface_displacement_bound": [
+          0.026025053539163165,
+          0.026025053539163165
+        ],
+        "minimum_surface_enclosure_gap_rsun": 0.3971892054802699,
+        "pericenter_times": [
+          8.463236809457712,
+          25.389701182676504
+        ],
+        "pericenter_radii_rsun": [
+          0.7770687352617641,
+          0.7770686071153807
+        ],
+        "pericenter_angles": [
+          -3.138872670090431,
+          -3.133430697520957
+        ],
+        "tidal_model": "leading weak nonlinear quadrupole modes",
+        "stellar_potential_orders": [
+          3,
+          3
+        ],
+        "nonlinear_coefficient_provenance": [
+          "Same cubic and quadratic-quadrupole coefficients as the quartic run",
+          "Same cubic and quadratic-quadrupole coefficients as the quartic run"
+        ],
+        "nonlinear_stellar_fingerprints": [
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f"
+        ],
+        "multipole_truncation": "monopole-quadrupole",
+        "nonlinear_domain": "Cubic and optional quartic internal potential with quadratic physical mass quadrupole. Requires small material strain and controlled truncation. A positive quartic form does not validate large displacement. No dissipation or disruption model.",
+        "max_cubic_to_harmonic_energy_ratio": [
+          0.006898831152057789,
+          0.006898831152057789
+        ],
+        "max_quartic_to_harmonic_energy_ratio": [
+          0.0,
+          0.0
+        ],
+        "stellar_polynomial_boundedness": [
+          {
+            "scope": "isolated_stellar_polynomial",
+            "status": "unbounded_cubic",
+            "method": "nonzero_odd_cubic"
+          },
+          {
+            "scope": "isolated_stellar_polynomial",
+            "status": "unbounded_cubic",
+            "method": "nonzero_odd_cubic"
+          }
+        ],
+        "max_material_strain_sampled": 0.06057808865517795,
+        "minimum_material_jacobian_sampled": 0.9709074692328591,
+        "validity_sampling": {
+          "times": 42,
+          "radial_points": 128,
+          "directions": 134,
+          "meaning": "Finite sampling of star 1, not a continuous global bound"
+        }
+      },
+      "quartic": {
+        "label": "binary_quartic_f",
+        "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+        "star_names": [
+          "MAMS0p15Msun",
+          "MAMS0p15Msun"
+        ],
+        "masses_msun": [
+          0.14999999999999997,
+          0.14999999999999997
+        ],
+        "radii_rsun": [
+          0.18512622710448365,
+          0.18512622710448365
+        ],
+        "mode_orders": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "rtol": 2e-10,
+        "atol": 2e-13,
+        "max_step": 0.030849459183919733,
+        "nfev": 16472,
+        "accepted_steps": 1098,
+        "integration_seconds": 59.980804949998856,
+        "termination": "time_limit",
+        "time_unit_seconds": 1592.858465636675,
+        "energy_unit_joule": 3.79311090499386e+41,
+        "angular_momentum_unit_si": 6.041888816118261e+44,
+        "duration_seconds": 53910.75451347648,
+        "minimum_sampled_separation_rsun": 0.7770691866048564,
+        "max_abs_energy_error": 4.336808689942018e-17,
+        "energy_reference_scale": 0.00868133533686612,
+        "energy_exchange_scale": 9.63047016861461e-06,
+        "energy_error_over_reference_scale": 4.995554856089184e-15,
+        "energy_error_over_exchange_scale": 4.503215953127124e-12,
+        "relative_angular_momentum_error": 3.3998911497138386e-15,
+        "E_orb_initial": -0.00868133533686612,
+        "E_orb_final": -0.008681350454187383,
+        "E_modes_final": [
+          2.3945851615388157e-08,
+          2.3945851615388157e-08
+        ],
+        "E_interaction_final": -3.2774381949850795e-08,
+        "max_mode_binding_fraction": [
+          4.6447701062649344e-05,
+          4.6447701062649344e-05
+        ],
+        "max_rms_displacement_fraction": [
+          0.005998966614944268,
+          0.005998966614944268
+        ],
+        "max_sampled_surface_displacement": [
+          0.022496146435758705,
+          0.022496146435758705
+        ],
+        "max_surface_displacement_bound": [
+          0.0260122187701996,
+          0.0260122187701996
+        ],
+        "minimum_surface_enclosure_gap_rsun": 0.3971934216407965,
+        "pericenter_times": [
+          8.463236014996628,
+          25.389698914215174
+        ],
+        "pericenter_radii_rsun": [
+          0.7770688234130898,
+          0.7770687019248798
+        ],
+        "pericenter_angles": [
+          -3.138873500588952,
+          -3.1334332703117544
+        ],
+        "tidal_model": "weak nonlinear quadrupole modes through quartic stellar energy",
+        "stellar_potential_orders": [
+          4,
+          4
+        ],
+        "nonlinear_coefficient_provenance": [
+          "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}",
+          "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}"
+        ],
+        "nonlinear_stellar_fingerprints": [
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f"
+        ],
+        "multipole_truncation": "monopole-quadrupole",
+        "nonlinear_domain": "Cubic and optional quartic internal potential with quadratic physical mass quadrupole. Requires small material strain and controlled truncation. A positive quartic form does not validate large displacement. No dissipation or disruption model.",
+        "max_cubic_to_harmonic_energy_ratio": [
+          0.00689589295287973,
+          0.00689589295287973
+        ],
+        "max_quartic_to_harmonic_energy_ratio": [
+          0.0002113770409369665,
+          0.0002113770409369665
+        ],
+        "stellar_polynomial_boundedness": [
+          {
+            "scope": "isolated_stellar_polynomial",
+            "method": "single_multiplet_invariant",
+            "quartic_invariant_coefficient": 29938.29266007379,
+            "quartic_invariant_residual_bound": 0.0,
+            "status": "strictly_positive_quartic"
+          },
+          {
+            "scope": "isolated_stellar_polynomial",
+            "method": "single_multiplet_invariant",
+            "quartic_invariant_coefficient": 29938.29266007379,
+            "quartic_invariant_residual_bound": 0.0,
+            "status": "strictly_positive_quartic"
+          }
+        ],
+        "max_material_strain_sampled": 0.06055216856861641,
+        "minimum_material_jacobian_sampled": 0.9709202990191717,
+        "validity_sampling": {
+          "times": 42,
+          "radial_points": 128,
+          "directions": 134,
+          "meaning": "Finite sampling of star 1, not a continuous global bound"
+        }
+      },
+      "cubic_vs_linear": {
+        "max_quadrupole_difference_over_peak_reference": 0.036057647077683996,
+        "max_position_difference_over_Rstar": 0.0018122725023327572
+      },
+      "quartic_vs_cubic": {
+        "max_quadrupole_difference_over_peak_reference": 0.0010881826215773426,
+        "max_position_difference_over_Rstar": 3.367253824770523e-05
+      },
+      "quartic_numerical_refinement": {
+        "max_quadrupole_difference_over_peak_reference": 4.823367557441365e-12,
+        "max_position_difference_over_Rstar": 6.602428962818254e-13,
+        "metadata": {
+          "label": "binary_quartic_refined_f",
+          "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+          "star_names": [
+            "MAMS0p15Msun",
+            "MAMS0p15Msun"
+          ],
+          "masses_msun": [
+            0.14999999999999997,
+            0.14999999999999997
+          ],
+          "radii_rsun": [
+            0.18512622710448365,
+            0.18512622710448365
+          ],
+          "mode_orders": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "rtol": 2e-12,
+          "atol": 2e-15,
+          "max_step": 0.015424729591959866,
+          "nfev": 32927,
+          "accepted_steps": 2195,
+          "integration_seconds": 131.77902433699637,
+          "termination": "time_limit",
+          "time_unit_seconds": 1592.858465636675,
+          "energy_unit_joule": 3.79311090499386e+41,
+          "angular_momentum_unit_si": 6.041888816118261e+44,
+          "duration_seconds": 53910.75451347648,
+          "minimum_sampled_separation_rsun": 0.7770691866048611,
+          "max_abs_energy_error": 4.336808689942018e-17,
+          "energy_reference_scale": 0.00868133533686612,
+          "energy_exchange_scale": 9.630470168605322e-06,
+          "energy_error_over_reference_scale": 4.995554856089184e-15,
+          "energy_error_over_exchange_scale": 4.5032159531314675e-12,
+          "relative_angular_momentum_error": 2.104694521251424e-15,
+          "E_orb_initial": -0.00868133533686612,
+          "E_orb_final": -0.00868135045418742,
+          "E_modes_final": [
+            2.3945851613064127e-08,
+            2.3945851613064127e-08
+          ],
+          "E_interaction_final": -3.277438194530602e-08,
+          "max_mode_binding_fraction": [
+            4.6447701062604546e-05,
+            4.6447701062604546e-05
+          ],
+          "max_rms_displacement_fraction": [
+            0.0059989666149411255,
+            0.0059989666149411255
+          ],
+          "max_sampled_surface_displacement": [
+            0.022496146435764242,
+            0.022496146435764242
+          ],
+          "max_surface_displacement_bound": [
+            0.02601221877018608,
+            0.02601221877018608
+          ],
+          "minimum_surface_enclosure_gap_rsun": 0.3971934216407988,
+          "pericenter_times": [
+            8.463236014996639,
+            25.389698914215348
+          ],
+          "pericenter_radii_rsun": [
+            0.7770688234130947,
+            0.7770687019248826
+          ],
+          "pericenter_angles": [
+            -3.1388735005889568,
+            -3.1334332703117465
+          ],
+          "tidal_model": "weak nonlinear quadrupole modes through quartic stellar energy",
+          "stellar_potential_orders": [
+            4,
+            4
+          ],
+          "nonlinear_coefficient_provenance": [
+            "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}",
+            "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}"
+          ],
+          "nonlinear_stellar_fingerprints": [
+            "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+            "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f"
+          ],
+          "multipole_truncation": "monopole-quadrupole",
+          "nonlinear_domain": "Cubic and optional quartic internal potential with quadratic physical mass quadrupole. Requires small material strain and controlled truncation. A positive quartic form does not validate large displacement. No dissipation or disruption model.",
+          "max_cubic_to_harmonic_energy_ratio": [
+            0.006895892952881721,
+            0.006895892952881721
+          ],
+          "max_quartic_to_harmonic_energy_ratio": [
+            0.00021137704093672832,
+            0.00021137704093672832
+          ],
+          "stellar_polynomial_boundedness": [
+            {
+              "scope": "isolated_stellar_polynomial",
+              "method": "single_multiplet_invariant",
+              "quartic_invariant_coefficient": 29938.29266007379,
+              "quartic_invariant_residual_bound": 0.0,
+              "status": "strictly_positive_quartic"
+            },
+            {
+              "scope": "isolated_stellar_polynomial",
+              "method": "single_multiplet_invariant",
+              "quartic_invariant_coefficient": 29938.29266007379,
+              "quartic_invariant_residual_bound": 0.0,
+              "status": "strictly_positive_quartic"
+            }
+          ]
+        }
+      }
+    },
+    "encounter": {
+      "linear": {
+        "label": "encounter_linear_f",
+        "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+        "star_names": [
+          "MAMS0p15Msun",
+          "MAMS0p15Msun"
+        ],
+        "masses_msun": [
+          0.14999999999999997,
+          0.14999999999999997
+        ],
+        "radii_rsun": [
+          0.18512622710448365,
+          0.18512622710448365
+        ],
+        "mode_orders": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "rtol": 2e-10,
+        "atol": 2e-13,
+        "max_step": 0.030849459183919733,
+        "nfev": 18587,
+        "accepted_steps": 1239,
+        "integration_seconds": 1.9889070329954848,
+        "termination": "time_limit",
+        "time_unit_seconds": 1592.858465636675,
+        "energy_unit_joule": 3.79311090499386e+41,
+        "angular_momentum_unit_si": 6.041888816118261e+44,
+        "duration_seconds": 60806.19022150053,
+        "minimum_sampled_separation_rsun": 0.7403226869592185,
+        "max_abs_energy_error": 4.790373657373014e-17,
+        "energy_reference_scale": 1.4809359787873668e-05,
+        "energy_exchange_scale": 1.4809359787873668e-05,
+        "energy_error_over_reference_scale": 3.2346932791081966e-12,
+        "energy_error_over_exchange_scale": 3.2346932791081966e-12,
+        "relative_angular_momentum_error": 2.2207896058834868e-15,
+        "E_orb_initial": 2.734620631120177e-07,
+        "E_orb_final": -2.801210305662834e-07,
+        "E_modes_final": [
+          2.7737094350748913e-07,
+          2.7737094350748913e-07
+        ],
+        "E_interaction_final": -1.1587933777895104e-09,
+        "max_mode_binding_fraction": [
+          7.142545528027198e-05,
+          7.142545528027198e-05
+        ],
+        "max_rms_displacement_fraction": [
+          0.007142601604047325,
+          0.007142601604047325
+        ],
+        "max_sampled_surface_displacement": [
+          0.021908527443022303,
+          0.021908527443022303
+        ],
+        "max_surface_displacement_bound": [
+          0.03109359829120055,
+          0.03109359829120055
+        ],
+        "minimum_surface_enclosure_gap_rsun": 0.3588047892942055,
+        "pericenter_times": [
+          10.367744727815266
+        ],
+        "pericenter_radii_rsun": [
+          0.7402766660569402
+        ],
+        "pericenter_angles": [
+          2.3197975385991505
+        ],
+        "max_material_strain_sampled": 0.0686412188974337,
+        "minimum_material_jacobian_sampled": 0.9640528333302154,
+        "validity_sampling": {
+          "times": 42,
+          "radial_points": 128,
+          "directions": 134,
+          "meaning": "Finite sampling of star 1, not a continuous global bound"
+        }
+      },
+      "cubic": {
+        "label": "encounter_cubic_f",
+        "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+        "star_names": [
+          "MAMS0p15Msun",
+          "MAMS0p15Msun"
+        ],
+        "masses_msun": [
+          0.14999999999999997,
+          0.14999999999999997
+        ],
+        "radii_rsun": [
+          0.18512622710448365,
+          0.18512622710448365
+        ],
+        "mode_orders": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "rtol": 2e-10,
+        "atol": 2e-13,
+        "max_step": 0.030849459183919733,
+        "nfev": 18587,
+        "accepted_steps": 1239,
+        "integration_seconds": 50.409317209006986,
+        "termination": "time_limit",
+        "time_unit_seconds": 1592.858465636675,
+        "energy_unit_joule": 3.79311090499386e+41,
+        "angular_momentum_unit_si": 6.041888816118261e+44,
+        "duration_seconds": 60806.19022150053,
+        "minimum_sampled_separation_rsun": 0.7403192823915323,
+        "max_abs_energy_error": 4.127337442086029e-17,
+        "energy_reference_scale": 1.549511004153589e-05,
+        "energy_exchange_scale": 1.549511004153589e-05,
+        "energy_error_over_reference_scale": 2.6636386776359566e-12,
+        "energy_error_over_exchange_scale": 2.6636386776359566e-12,
+        "relative_angular_momentum_error": 2.7759870073543586e-15,
+        "E_orb_initial": 2.734620631120177e-07,
+        "E_orb_final": -3.77555450177796e-07,
+        "E_modes_final": [
+          3.2615413943637663e-07,
+          3.2615413943637663e-07
+        ],
+        "E_interaction_final": -1.2907655832022368e-09,
+        "max_mode_binding_fraction": [
+          7.473282472621472e-05,
+          7.473282472621472e-05
+        ],
+        "max_rms_displacement_fraction": [
+          0.007334413765218984,
+          0.007334413765218984
+        ],
+        "max_sampled_surface_displacement": [
+          0.02257051727955328,
+          0.02257051727955328
+        ],
+        "max_surface_displacement_bound": [
+          0.03192232586286552,
+          0.03192232586286552
+        ],
+        "minimum_surface_enclosure_gap_rsun": 0.35853464557345877,
+        "pericenter_times": [
+          10.367765130268362
+        ],
+        "pericenter_radii_rsun": [
+          0.7402731188731658
+        ],
+        "pericenter_angles": [
+          2.319824635421667
+        ],
+        "tidal_model": "leading weak nonlinear quadrupole modes",
+        "stellar_potential_orders": [
+          3,
+          3
+        ],
+        "nonlinear_coefficient_provenance": [
+          "Same cubic and quadratic-quadrupole coefficients as the quartic run",
+          "Same cubic and quadratic-quadrupole coefficients as the quartic run"
+        ],
+        "nonlinear_stellar_fingerprints": [
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f"
+        ],
+        "multipole_truncation": "monopole-quadrupole",
+        "nonlinear_domain": "Cubic and optional quartic internal potential with quadratic physical mass quadrupole. Requires small material strain and controlled truncation. A positive quartic form does not validate large displacement. No dissipation or disruption model.",
+        "max_cubic_to_harmonic_energy_ratio": [
+          0.007708877428334025,
+          0.007708877428334025
+        ],
+        "max_quartic_to_harmonic_energy_ratio": [
+          0.0,
+          0.0
+        ],
+        "stellar_polynomial_boundedness": [
+          {
+            "scope": "isolated_stellar_polynomial",
+            "status": "unbounded_cubic",
+            "method": "nonzero_odd_cubic"
+          },
+          {
+            "scope": "isolated_stellar_polynomial",
+            "status": "unbounded_cubic",
+            "method": "nonzero_odd_cubic"
+          }
+        ],
+        "max_material_strain_sampled": 0.07054014470792769,
+        "minimum_material_jacobian_sampled": 0.9631840201289199,
+        "validity_sampling": {
+          "times": 42,
+          "radial_points": 128,
+          "directions": 134,
+          "meaning": "Finite sampling of star 1, not a continuous global bound"
+        }
+      },
+      "quartic": {
+        "label": "encounter_quartic_f",
+        "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+        "star_names": [
+          "MAMS0p15Msun",
+          "MAMS0p15Msun"
+        ],
+        "masses_msun": [
+          0.14999999999999997,
+          0.14999999999999997
+        ],
+        "radii_rsun": [
+          0.18512622710448365,
+          0.18512622710448365
+        ],
+        "mode_orders": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "rtol": 2e-10,
+        "atol": 2e-13,
+        "max_step": 0.030849459183919733,
+        "nfev": 18587,
+        "accepted_steps": 1239,
+        "integration_seconds": 69.81125404899649,
+        "termination": "time_limit",
+        "time_unit_seconds": 1592.858465636675,
+        "energy_unit_joule": 3.79311090499386e+41,
+        "angular_momentum_unit_si": 6.041888816118261e+44,
+        "duration_seconds": 60806.19022150053,
+        "minimum_sampled_separation_rsun": 0.7403193334499699,
+        "max_abs_energy_error": 2.630916097907379e-17,
+        "energy_reference_scale": 1.5473087578342828e-05,
+        "energy_exchange_scale": 1.5473087578342828e-05,
+        "energy_error_over_reference_scale": 1.7003174606145096e-12,
+        "energy_error_over_exchange_scale": 1.7003174606145096e-12,
+        "relative_angular_momentum_error": 1.9431909051480512e-15,
+        "E_orb_initial": 2.734620631120177e-07,
+        "E_orb_final": -3.724574796537712e-07,
+        "E_modes_final": [
+          3.236015037340701e-07,
+          3.236015037340701e-07
+        ],
+        "E_interaction_final": -1.2834647188060568e-09,
+        "max_mode_binding_fraction": [
+          7.462661051557439e-05,
+          7.462661051557439e-05
+        ],
+        "max_rms_displacement_fraction": [
+          0.007328012184608196,
+          0.007328012184608196
+        ],
+        "max_sampled_surface_displacement": [
+          0.022547759603291702,
+          0.022547759603291702
+        ],
+        "max_surface_displacement_bound": [
+          0.03189446243814542,
+          0.03189446243814542
+        ],
+        "minimum_surface_enclosure_gap_rsun": 0.35854271636378315,
+        "pericenter_times": [
+          10.367764713971026
+        ],
+        "pericenter_radii_rsun": [
+          0.7402731728235338
+        ],
+        "pericenter_angles": [
+          2.3198241091130773
+        ],
+        "tidal_model": "weak nonlinear quadrupole modes through quartic stellar energy",
+        "stellar_potential_orders": [
+          4,
+          4
+        ],
+        "nonlinear_coefficient_provenance": [
+          "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}",
+          "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}"
+        ],
+        "nonlinear_stellar_fingerprints": [
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+          "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f"
+        ],
+        "multipole_truncation": "monopole-quadrupole",
+        "nonlinear_domain": "Cubic and optional quartic internal potential with quadratic physical mass quadrupole. Requires small material strain and controlled truncation. A positive quartic form does not validate large displacement. No dissipation or disruption model.",
+        "max_cubic_to_harmonic_energy_ratio": [
+          0.0077028317558374216,
+          0.0077028317558374216
+        ],
+        "max_quartic_to_harmonic_energy_ratio": [
+          0.00029355339581611675,
+          0.00029355339581611675
+        ],
+        "stellar_polynomial_boundedness": [
+          {
+            "scope": "isolated_stellar_polynomial",
+            "method": "single_multiplet_invariant",
+            "quartic_invariant_coefficient": 29938.29266007379,
+            "quartic_invariant_residual_bound": 0.0,
+            "status": "strictly_positive_quartic"
+          },
+          {
+            "scope": "isolated_stellar_polynomial",
+            "method": "single_multiplet_invariant",
+            "quartic_invariant_coefficient": 29938.29266007379,
+            "quartic_invariant_residual_bound": 0.0,
+            "status": "strictly_positive_quartic"
+          }
+        ],
+        "max_material_strain_sampled": 0.07047625917907434,
+        "minimum_material_jacobian_sampled": 0.963219540794741,
+        "validity_sampling": {
+          "times": 42,
+          "radial_points": 128,
+          "directions": 134,
+          "meaning": "Finite sampling of star 1, not a continuous global bound"
+        }
+      },
+      "cubic_vs_linear": {
+        "max_quadrupole_difference_over_peak_reference": 0.03300877304504044,
+        "max_position_difference_over_Rstar": 0.0038692718154326347
+      },
+      "quartic_vs_cubic": {
+        "max_quadrupole_difference_over_peak_reference": 0.0010171703582265072,
+        "max_position_difference_over_Rstar": 0.00011053038947178136
+      },
+      "quartic_numerical_refinement": {
+        "max_quadrupole_difference_over_peak_reference": 9.488983460131406e-12,
+        "max_position_difference_over_Rstar": 3.615518521631756e-13,
+        "metadata": {
+          "label": "encounter_quartic_refined_f",
+          "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+          "star_names": [
+            "MAMS0p15Msun",
+            "MAMS0p15Msun"
+          ],
+          "masses_msun": [
+            0.14999999999999997,
+            0.14999999999999997
+          ],
+          "radii_rsun": [
+            0.18512622710448365,
+            0.18512622710448365
+          ],
+          "mode_orders": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "rtol": 2e-12,
+          "atol": 2e-15,
+          "max_step": 0.015424729591959866,
+          "nfev": 37142,
+          "accepted_steps": 2476,
+          "integration_seconds": 106.40981752499647,
+          "termination": "time_limit",
+          "time_unit_seconds": 1592.858465636675,
+          "energy_unit_joule": 3.79311090499386e+41,
+          "angular_momentum_unit_si": 6.041888816118261e+44,
+          "duration_seconds": 60806.19022150053,
+          "minimum_sampled_separation_rsun": 0.7403193334499669,
+          "max_abs_energy_error": 6.643554691023335e-17,
+          "energy_reference_scale": 1.547308757835891e-05,
+          "energy_exchange_scale": 1.547308757835891e-05,
+          "energy_error_over_reference_scale": 4.293619264661305e-12,
+          "energy_error_over_exchange_scale": 4.293619264661305e-12,
+          "relative_angular_momentum_error": 2.4983883066189227e-15,
+          "E_orb_initial": 2.734620631120177e-07,
+          "E_orb_final": -3.7245747958481595e-07,
+          "E_modes_final": [
+            3.236015037371272e-07,
+            3.236015037371272e-07
+          ],
+          "E_interaction_final": -1.283464718775759e-09,
+          "max_mode_binding_fraction": [
+            7.462661051565196e-05,
+            7.462661051565196e-05
+          ],
+          "max_rms_displacement_fraction": [
+            0.007328012184611739,
+            0.007328012184611739
+          ],
+          "max_sampled_surface_displacement": [
+            0.022547759603289766,
+            0.022547759603289766
+          ],
+          "max_surface_displacement_bound": [
+            0.031894462438161256,
+            0.031894462438161256
+          ],
+          "minimum_surface_enclosure_gap_rsun": 0.3585427163637805,
+          "pericenter_times": [
+            10.367764713971024
+          ],
+          "pericenter_radii_rsun": [
+            0.7402731728235308
+          ],
+          "pericenter_angles": [
+            2.3198241091130813
+          ],
+          "tidal_model": "weak nonlinear quadrupole modes through quartic stellar energy",
+          "stellar_potential_orders": [
+            4,
+            4
+          ],
+          "nonlinear_coefficient_provenance": [
+            "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}",
+            "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"omitted_modes_integrated_out\": false, \"quartic_gravity_angular_points\": 96, \"quartic_gravity_method\": \"analytic common-orientation average and relative-angle Gaussian quadrature\", \"retained_subspace\": \"one complete radial l=2 multiplet, direct Galerkin restriction\", \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}"
+          ],
+          "nonlinear_stellar_fingerprints": [
+            "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+            "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f"
+          ],
+          "multipole_truncation": "monopole-quadrupole",
+          "nonlinear_domain": "Cubic and optional quartic internal potential with quadratic physical mass quadrupole. Requires small material strain and controlled truncation. A positive quartic form does not validate large displacement. No dissipation or disruption model.",
+          "max_cubic_to_harmonic_energy_ratio": [
+            0.007702831755840823,
+            0.007702831755840823
+          ],
+          "max_quartic_to_harmonic_energy_ratio": [
+            0.0002935533958160033,
+            0.0002935533958160033
+          ],
+          "stellar_polynomial_boundedness": [
+            {
+              "scope": "isolated_stellar_polynomial",
+              "method": "single_multiplet_invariant",
+              "quartic_invariant_coefficient": 29938.29266007379,
+              "quartic_invariant_residual_bound": 0.0,
+              "status": "strictly_positive_quartic"
+            },
+            {
+              "scope": "isolated_stellar_polynomial",
+              "method": "single_multiplet_invariant",
+              "quartic_invariant_coefficient": 29938.29266007379,
+              "quartic_invariant_residual_bound": 0.0,
+              "status": "strictly_positive_quartic"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Mixed radial quartic coefficients are not supplied",
+    "Omitted l=0 and l=4 daughters have not been integrated out",
+    "Bounded polynomial does not establish validity at large material strain"
+  ]
+}

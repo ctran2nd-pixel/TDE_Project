@@ -1,0 +1,46 @@
+{
+  "state": "completed",
+  "started_utc": "2026-11-16T09:13:31.243693+00:00",
+  "job_id": "17668591",
+  "hostname": "typhon-node18.sns.ias.edu",
+  "case": "1M_logR1p6",
+  "exit_code": 0,
+  "checks": {
+    "guard_armed": true,
+    "post_main_sequence_XcH_le_1e-6": true,
+    "process_exit_zero": true,
+    "expected_termination": true,
+    "radius_tolerance": true,
+    "history_went_below_target": true
+  },
+  "termination_codes": [
+    "log_Rsurf_upper_limit"
+  ],
+  "guard_arming": [
+    [
+      "0",
+      "2.9569747906504334E-01",
+      "1.6000000000000001E+00"
+    ]
+  ],
+  "endpoint": {
+    "model_number": 2759.0,
+    "star_mass": 1.0,
+    "log_R": 1.6000014068737551,
+    "center_h1": 3.3132664648891327e-25,
+    "center_he4": 0.9858507436916808
+  },
+  "radius_Rsun": 39.810846020248086,
+  "target_log_R": 1.6,
+  "log_R_error": 1.4068737550498867e-06,
+  "log_R_tolerance": 1.7000014068737552e-06,
+  "minimum_history_log_R": -0.04528583512439485,
+  "pulse_points": 1641,
+  "output_sha256": {
+    "model.profile": "36b0f716bb7e3528f2a13eed9cfa47c244fa97ad7c0bcfdf101f36cc8f5ed73f",
+    "model.mesa": "1fb7909aff7f392b42fb3c829187f07d83504cef92b42a2c7fc04df7aa771bbf",
+    "pulse_extras.dat": "f93e5d32e086572f0297b53a152f00107b6e9f5847987ea0e40c2b9f6f26249d",
+    "LOGS/history.data": "8016216ae71028fc41f8497f005a8fab7135255ffcef61c62b3ac6349113c8a3"
+  },
+  "finished_utc": "2026-11-16T10:23:30.207234+00:00"
+}

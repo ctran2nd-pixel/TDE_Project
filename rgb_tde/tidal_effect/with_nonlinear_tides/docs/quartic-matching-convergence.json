@@ -1,0 +1,77 @@
+{
+  "star": "MAMS0p15Msun",
+  "radial_convergence": [
+    {
+      "grid": "coarse-4",
+      "n_radius": 97,
+      "pressure": 750364.1114712202,
+      "gravity": -31065.482966135045,
+      "total": 719298.6285050851
+    },
+    {
+      "grid": "coarse-2",
+      "n_radius": 192,
+      "pressure": 749692.0929993645,
+      "gravity": -31025.265833569454,
+      "total": 718666.827165795
+    },
+    {
+      "grid": "original",
+      "n_radius": 383,
+      "pressure": 749535.7733715158,
+      "gravity": -31016.749529744822,
+      "total": 718519.023841771
+    },
+    {
+      "grid": "midpoints",
+      "n_radius": 765,
+      "pressure": 749482.3536786395,
+      "gravity": -31013.259890542548,
+      "total": 718469.0937880969
+    }
+  ],
+  "angular_convergence": [
+    {
+      "n": 32,
+      "gravity": -31017.019110561465
+    },
+    {
+      "n": 64,
+      "gravity": -31016.744424900215
+    },
+    {
+      "n": 96,
+      "gravity": -31016.749529744822
+    }
+  ],
+  "synthetic_uniform_affine_convergence": [
+    {
+      "n_radius": 41,
+      "pressure": 119.40350925870872,
+      "gravity": -3.4299110491071243,
+      "pressure_exact": 119.36620731892151,
+      "gravity_exact": -3.4285714285714284,
+      "pressure_relative_error": 0.0003125000000003819,
+      "gravity_relative_error": 0.00039072265624473523
+    },
+    {
+      "n_radius": 81,
+      "pressure": 119.37553280386834,
+      "gravity": -3.4289062709264186,
+      "pressure_exact": 119.36620731892151,
+      "gravity_exact": -3.4285714285714284,
+      "pressure_relative_error": 7.812500000037303e-05,
+      "gravity_relative_error": 9.766235353891872e-05
+    },
+    {
+      "n_radius": 161,
+      "pressure": 119.3685386901582,
+      "gravity": -3.428655135258273,
+      "pressure_exact": 119.36620731892151,
+      "gravity_exact": -3.4285714285714284,
+      "pressure_relative_error": 1.9531249999982236e-05,
+      "gravity_relative_error": 2.4414450329635073e-05
+    }
+  ],
+  "scope": "Stellar grid refinement interpolates existing profiles and is not an independent stellar-structure calculation. Synthetic affine coefficients have exact analytic references."
+}

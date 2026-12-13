@@ -1,0 +1,356 @@
+{
+  "description": "Radius-selected evolved models; stage is inferred from central abundances",
+  "cases": {
+    "1M_10R": {
+      "mass_msun": 1.0,
+      "surface_radius_rsun": 10.000014004075904,
+      "photosphere_radius_rsun": 10.000014004075908,
+      "center_h1": 5.2725151033169995e-27,
+      "center_he4": 0.9858508893508344,
+      "center_c12": 4.1028089419436876e-05,
+      "center_o16": 0.0017708812490515246,
+      "model_number": 1041,
+      "stage": "core-hydrogen depleted; helium-rich center",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/1M_10R/1M_10R.mesa",
+          "sha256": "be55d0df9cf41c45ba19092ac78f754effc47ae8d2de74061669d2921068df05",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_10R/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/1M_10R/1M_10R.profile",
+          "sha256": "1b5c20acf6302ce9d93f21106658f5a215ed442b6ec62ac6fc4370416eeaf60c",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_10R/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/1M_10R/pulse_extras.dat",
+          "sha256": "51c15b429cb0833914f580af7387bdb66e287c7b6c6172626ca7714c1a1bc141",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_10R/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/1M_10R/inlist_project",
+          "sha256": "fa61255a98d89fa70ef6155f8fbc0b831ae6b437277f5deaee503d6f786c1a0a",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_10R/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/1M_10R/status.json",
+          "sha256": "2f0a207676602d2503c0509e87be903dbeb649c74e5e6575451fdcfec694c4d0",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_10R/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_10R/LOGS/history.data"
+    },
+    "1M_40R": {
+      "mass_msun": 1.0,
+      "surface_radius_rsun": 40.000123173313746,
+      "photosphere_radius_rsun": 40.00012317331376,
+      "center_h1": 3.3556888652156875e-25,
+      "center_he4": 0.9858507392793664,
+      "center_c12": 4.102802061691901e-05,
+      "center_o16": 0.0017715404761087551,
+      "model_number": 2765,
+      "stage": "core-hydrogen depleted; helium-rich center",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/1M_40R/1M_40R.mesa",
+          "sha256": "10ab922a726e91a719fa7543a26d787d85887b7a11cc7230142431c99ab7faca",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_40R/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/1M_40R/1M_40R.profile",
+          "sha256": "6d14d6b21dd9e79ea46b9f3cd4f55887b35e5478ce32cb0ede2c6dded7e72996",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_40R/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/1M_40R/pulse_extras.dat",
+          "sha256": "00dd866dcea785e618e2e6e9c4fb2fec61e295160b5a765a204bc43c594e6fca",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_40R/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/1M_40R/inlist_project",
+          "sha256": "52d1a91b6b0cd016e29013fd9d9abe980f41a84a6e69ca72c6b402ae7e4ebba5",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_40R/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/1M_40R/status.json",
+          "sha256": "3921b2586015a762ba1823ebb04b41d88ac0a6bf6fbe420d962ef7e6d1f3a9e8",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_40R/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_40R/LOGS/history.data"
+    },
+    "1M_logR1p6": {
+      "mass_msun": 1.0,
+      "surface_radius_rsun": 39.810846020248086,
+      "photosphere_radius_rsun": 39.81084602024809,
+      "center_h1": 3.3132664648891327e-25,
+      "center_he4": 0.9858507436916808,
+      "center_c12": 4.102802271083819e-05,
+      "center_o16": 0.0017715210925663384,
+      "model_number": 2759,
+      "stage": "core-hydrogen depleted; helium-rich center",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/1M_logR1p6/1M_logR1p6.mesa",
+          "sha256": "1fb7909aff7f392b42fb3c829187f07d83504cef92b42a2c7fc04df7aa771bbf",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_logR1p6/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/1M_logR1p6/1M_logR1p6.profile",
+          "sha256": "36b0f716bb7e3528f2a13eed9cfa47c244fa97ad7c0bcfdf101f36cc8f5ed73f",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_logR1p6/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/1M_logR1p6/pulse_extras.dat",
+          "sha256": "f93e5d32e086572f0297b53a152f00107b6e9f5847987ea0e40c2b9f6f26249d",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_logR1p6/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/1M_logR1p6/inlist_project",
+          "sha256": "40720fc830624c883fa5b87718532878967be04add0aeed8006806a97b5ef46e",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_logR1p6/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/1M_logR1p6/status.json",
+          "sha256": "c0e0c394cf61ca4315f62c1114c6c663894d63f9a41a127b1813bc501b7ff575",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_logR1p6/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/1M_logR1p6/LOGS/history.data"
+    },
+    "3M_40R": {
+      "mass_msun": 3.0,
+      "surface_radius_rsun": 40.00008745335531,
+      "photosphere_radius_rsun": 40.00008745335532,
+      "center_h1": 6.159362082564312e-42,
+      "center_he4": 9.233984751441097e-28,
+      "center_c12": 0.43155827626714877,
+      "center_o16": 0.5498375262201668,
+      "model_number": 776,
+      "stage": "post-core-helium-exhaustion / early AGB",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/3M_40R/3M_40R.mesa",
+          "sha256": "1fcce88fdd516e6f041835a91eb3f6bbecfc790c056b357cab15a27eebf6c0c6",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_40R/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/3M_40R/3M_40R.profile",
+          "sha256": "23aced38d22d5c3d9a05871b3dd618e04021455a196ea54261edc235a449fc5b",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_40R/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/3M_40R/pulse_extras.dat",
+          "sha256": "cf6dbb0144943e2f59beb4dc3d6800dd62ee375ec1052f709ac6ea911bb425f5",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_40R/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/3M_40R/inlist_project",
+          "sha256": "e17f06b02a6509c0d895c3492536b2e70537b4dbad5856ec9bb308bdd1f99a01",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_40R/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/3M_40R/status.json",
+          "sha256": "873291ff28d6d74d4d2b5e78d44a028bce5732805373b12b39f48e52b8ade49a",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_40R/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_40R/LOGS/history.data"
+    },
+    "3M_logR1p6": {
+      "mass_msun": 3.0,
+      "surface_radius_rsun": 39.81078419030243,
+      "photosphere_radius_rsun": 39.81078419030244,
+      "center_h1": 6.47255377764645e-42,
+      "center_he4": 9.556545413357708e-28,
+      "center_c12": 0.4315582762671488,
+      "center_o16": 0.5498375262201668,
+      "model_number": 773,
+      "stage": "post-core-helium-exhaustion / early AGB",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/3M_logR1p6/3M_logR1p6.mesa",
+          "sha256": "51c5ed6d682361aa13693790dc5884cefd85039bcf4df8ca751481f57bcdc151",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_logR1p6/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/3M_logR1p6/3M_logR1p6.profile",
+          "sha256": "81b57fc614aae7b0289243dd3496de6a50a8dd081616d627760d9820612803da",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_logR1p6/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/3M_logR1p6/pulse_extras.dat",
+          "sha256": "0991689a2c86ae76c6cfc8a232178bdcff91ec57e716b1965aaff366a0830aec",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_logR1p6/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/3M_logR1p6/inlist_project",
+          "sha256": "f171e33aec8b18b0ffc42c17ace9e98289934177cdb6d7124bb70d4cd6807112",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_logR1p6/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/3M_logR1p6/status.json",
+          "sha256": "86b0200c7793b1268ffa65f1bd8d0dd55e2a7cd64c0bda1e7716d88b4b485f9d",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_logR1p6/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/3M_logR1p6/LOGS/history.data"
+    },
+    "5M_40R": {
+      "mass_msun": 5.0,
+      "surface_radius_rsun": 40.000079017670366,
+      "photosphere_radius_rsun": 40.00007901767039,
+      "center_h1": 5.94651748820045e-19,
+      "center_he4": 0.9862167121937172,
+      "center_c12": 0.000135180722703409,
+      "center_o16": 0.00022968413426719872,
+      "model_number": 425,
+      "stage": "core-hydrogen depleted; helium-rich center",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/5M_40R/5M_40R.mesa",
+          "sha256": "5e05794178818a30599d1fef06651895fd936234b3d72fd3bd619ce9c9e226a5",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_40R/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/5M_40R/5M_40R.profile",
+          "sha256": "70671c4d0e9d56f4bf795c770d1b773e28510c219798b3cb83d036a7fd4eaafc",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_40R/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/5M_40R/pulse_extras.dat",
+          "sha256": "9610f4d52b31dae3382bb49bf989cc2b59db262941872b34364fa1be6161452c",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_40R/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/5M_40R/inlist_project",
+          "sha256": "479e9b3b0d851de2a85fbbabf44bb67d4316092d8346d2c947fb9047fdcc936c",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_40R/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/5M_40R/status.json",
+          "sha256": "e221056b950e252d653c932c03a45263281d978306d20a07982f74a76586a171",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_40R/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_40R/LOGS/history.data"
+    },
+    "5M_logR1p6": {
+      "mass_msun": 5.0,
+      "surface_radius_rsun": 39.810801114853575,
+      "photosphere_radius_rsun": 39.81080111485358,
+      "center_h1": 8.542103750468787e-19,
+      "center_he4": 0.9862167178666136,
+      "center_c12": 0.00013517509155033444,
+      "center_o16": 0.00022968398644991877,
+      "model_number": 422,
+      "stage": "core-hydrogen depleted; helium-rich center",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/5M_logR1p6/5M_logR1p6.mesa",
+          "sha256": "93f2e5697570ce4a8764c199f6eb660f0b5c1d8cf2764b529d071b74e0889635",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_logR1p6/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/5M_logR1p6/5M_logR1p6.profile",
+          "sha256": "9bbffcf3a5b94d0d7e84850fa63b71ee4a9f8b873d302c694a930dca38a739d5",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_logR1p6/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/5M_logR1p6/pulse_extras.dat",
+          "sha256": "d18af1f9271f4aaceb764b616b1f3656fd0900f816034677585797f666feab90",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_logR1p6/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/5M_logR1p6/inlist_project",
+          "sha256": "8529f03e2b97de5f8b09896af5854a20a76a3d562a965b356eafaeeaf14c0516",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_logR1p6/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/5M_logR1p6/status.json",
+          "sha256": "0da07336e78c017c80d1b175c0a5dec106da2e27e64063085a2facd279b119e8",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_logR1p6/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/5M_logR1p6/LOGS/history.data"
+    },
+    "8M_40R": {
+      "mass_msun": 8.0,
+      "surface_radius_rsun": 40.00003486766174,
+      "photosphere_radius_rsun": 40.00003486766175,
+      "center_h1": 6.197300950363642e-18,
+      "center_he4": 0.9862249704218958,
+      "center_c12": 0.00017556341669396986,
+      "center_o16": 0.0002090481206115169,
+      "model_number": 417,
+      "stage": "core-hydrogen depleted; helium-rich center",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/8M_40R/8M_40R.mesa",
+          "sha256": "e5f26b7fe06e1df2b6c2eb1a6bd8987ceb1bfa9142c8c72ec9358e3110778ca4",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_40R/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/8M_40R/8M_40R.profile",
+          "sha256": "6848d5c0c237a60c8b1beca27f27b0ace55966bc081a5606e1e675738f390c53",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_40R/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/8M_40R/pulse_extras.dat",
+          "sha256": "8ba61ea58d2fa6caf79171e7dc4de592af659cb3d3a7f82f69e0ddccbe6e13d1",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_40R/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/8M_40R/inlist_project",
+          "sha256": "a01c785d14cf287beffac279672cc6fd67eb0dd3c32e7fd4e6dfc755eafe1b74",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_40R/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/8M_40R/status.json",
+          "sha256": "7b4ad3060f0aa41a382e47294b16b181fe80259d2be20a7362d96ac5121e189f",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_40R/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_40R/LOGS/history.data"
+    },
+    "8M_logR1p6": {
+      "mass_msun": 8.0,
+      "surface_radius_rsun": 39.81086743663739,
+      "photosphere_radius_rsun": 39.810867436637395,
+      "center_h1": 7.387261344213028e-18,
+      "center_he4": 0.9862249789771089,
+      "center_c12": 0.0001755549938429754,
+      "center_o16": 0.00020904758500185066,
+      "model_number": 417,
+      "stage": "core-hydrogen depleted; helium-rich center",
+      "files": {
+        "model": {
+          "path": "mesa/red_giant/models/8M_logR1p6/8M_logR1p6.mesa",
+          "sha256": "86986018bdcb94a81f84204784905df7f86791e525c23c4061635b26f4713b6a",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_logR1p6/model.mesa"
+        },
+        "profile": {
+          "path": "mesa/red_giant/models/8M_logR1p6/8M_logR1p6.profile",
+          "sha256": "e00e1f62c8a2acfee3c1f8a350f4611f3c04c8eee439f52556b71e2bd6361bef",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_logR1p6/model.profile"
+        },
+        "pulse_extras": {
+          "path": "mesa/red_giant/models/8M_logR1p6/pulse_extras.dat",
+          "sha256": "938abceea327d958c27e3c9297f6a4fd908c3bfbd07a97ac56d02c5ec9519667",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_logR1p6/pulse_extras.dat"
+        },
+        "inlist": {
+          "path": "mesa/red_giant/models/8M_logR1p6/inlist_project",
+          "sha256": "f0e60c49c0c18ca2e20bc8575959596f474d5f838e1e8f1541a4a5070522d940",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_logR1p6/inlist_project"
+        },
+        "status": {
+          "path": "mesa/red_giant/models/8M_logR1p6/status.json",
+          "sha256": "0addee655e838b0bbbfec4ed01dfe7ef6b8caf0b4dfd8eff9064a2fbae90ba20",
+          "source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_logR1p6/status.json"
+        }
+      },
+      "history_source": "results/redgiant_runs/20261116T090931Z/runs/cases/8M_logR1p6/LOGS/history.data"
+    }
+  }
+}

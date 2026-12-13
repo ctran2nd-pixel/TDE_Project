@@ -1,0 +1,300 @@
+{
+  "mass_0.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "mass_-1.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "mass_nan": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "mass_inf": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "radius_0.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "radius_-1.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "radius_nan": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "radius_inf": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Stellar masses and radii must be finite and positive"
+  },
+  "omega_0.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "omega_-1.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "omega_nan": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "omega_inf": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "N_0.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "N_-1.0": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "N_nan": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "N_inf": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "D_nan": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "D_inf": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Mode frequencies and norms must be positive and all mode data finite"
+  },
+  "singleton_D": {
+    "status": "accepted",
+    "result": {
+      "state_size": 116,
+      "rhs_size": 116,
+      "coupling_relative_change": 3.095478157959056,
+      "finite_diagnostics": true
+    },
+    "warnings": []
+  },
+  "singleton_N": {
+    "status": "accepted",
+    "result": {
+      "state_size": 116,
+      "rhs_size": 116,
+      "coupling_relative_change": 5.950291724519211e-17,
+      "finite_diagnostics": true
+    },
+    "warnings": []
+  },
+  "singleton_mode_order": {
+    "status": "accepted",
+    "result": {
+      "state_size": 116,
+      "rhs_size": 116,
+      "coupling_relative_change": 0.0,
+      "finite_diagnostics": true
+    },
+    "warnings": []
+  },
+  "one_surface_eigenfunction": {
+    "status": "accepted",
+    "result": {
+      "state_size": 116,
+      "rhs_size": 116,
+      "coupling_relative_change": 0.0,
+      "finite_diagnostics": true
+    },
+    "warnings": []
+  },
+  "zero_binding_U": {
+    "status": "accepted",
+    "result": {
+      "state_size": 116,
+      "rhs_size": 116,
+      "coupling_relative_change": 0.0,
+      "finite_diagnostics": false
+    },
+    "warnings": [
+      "invalid value encountered in divide"
+    ]
+  },
+  "zero_radial_columns": {
+    "status": "rejected",
+    "exception": "IndexError",
+    "message": "index -1 is out of bounds for axis 1 with size 0"
+  },
+  "zero_duration": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Invalid time span, sample count, or initial state shape"
+  },
+  "nan_duration": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Invalid time span, sample count, or initial state shape"
+  },
+  "infinite_duration": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Invalid time span, sample count, or initial state shape"
+  },
+  "one_sample": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Invalid time span, sample count, or initial state shape"
+  },
+  "noninteger_samples": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Invalid time span, sample count, or initial state shape"
+  },
+  "nan_rtol": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Require positive tolerances below one and positive max_step"
+  },
+  "zero_atol": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Require positive tolerances below one and positive max_step"
+  },
+  "nan_max_step": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Require positive tolerances below one and positive max_step"
+  },
+  "negative_max_step": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Require positive tolerances below one and positive max_step"
+  },
+  "nan_outbound": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Outbound radius must be outside contact"
+  },
+  "inside_outbound": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Outbound radius must be outside contact"
+  },
+  "empty_modes_zero": {
+    "status": "accepted",
+    "result": "time_limit",
+    "warnings": []
+  },
+  "empty_modes_adiabatic": {
+    "status": "accepted",
+    "result": [
+      0.9256311355224183,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0
+    ],
+    "warnings": []
+  },
+  "empty_modes_circular": {
+    "status": "accepted",
+    "result": 0.6150404727646016,
+    "warnings": []
+  },
+  "radial_contact_crossing": {
+    "status": "accepted",
+    "result": {
+      "termination": "contact",
+      "final_radius_over_contact": 1.0
+    },
+    "warnings": []
+  },
+  "initial_touch": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Initial stellar surfaces overlap or touch"
+  },
+  "nonfinite_initial_velocity": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Initial position and velocity must be finite"
+  },
+  "scalar_initial_position": {
+    "status": "accepted",
+    "result": [
+      0.9256311355224183,
+      0.9256311355224183,
+      0.9256311355224183,
+      0.0,
+      0.1,
+      0.0
+    ],
+    "warnings": []
+  },
+  "singleton_initial_velocity": {
+    "status": "accepted",
+    "result": [
+      0.9256311355224183,
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "warnings": []
+  },
+  "overcontact_eccentric_pericenter": {
+    "status": "accepted",
+    "result": [
+      0.9996816263642117,
+      0.0,
+      0.0,
+      0.0,
+      0.24498797623922375,
+      0.0
+    ],
+    "warnings": []
+  },
+  "encounter_inside_contact": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+  },
+  "encounter_start_inside_rp": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+  },
+  "negative_vinfinity": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+  },
+  "circular_contact": {
+    "status": "rejected",
+    "exception": "ValueError",
+    "message": "Circular orbit must be outside contact"
+  }
+}

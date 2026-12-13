@@ -1,0 +1,228 @@
+{
+  "stellar_models": [
+    "MAMS0p15Msun",
+    "MAMS0p3Msun"
+  ],
+  "masses": [
+    0.14999999999999997,
+    0.29999999999999993
+  ],
+  "radii": [
+    0.18512622710448365,
+    0.31991511670318695
+  ],
+  "mode_counts": [
+    11,
+    31
+  ],
+  "a": 2.0201653752306825,
+  "e": 0.2,
+  "period_code": 26.893913041046765,
+  "all_state_finite": true,
+  "max_COM_numerator": 0.0,
+  "max_total_linear_momentum": 0.0,
+  "max_exchange_position_residual": 0.0,
+  "max_exchange_velocity_residual": 0.0,
+  "max_exchange_mode_coordinate_residual": 0.0,
+  "max_exchange_mode_momentum_residual": 0.0,
+  "max_exchange_energy_residual": 0.0,
+  "max_exchange_angular_momentum_residual": 0.0,
+  "original_metadata": {
+    "label": "audit_23_unequal_binary",
+    "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+    "star_names": [
+      "MAMS0p15Msun",
+      "MAMS0p3Msun"
+    ],
+    "masses_msun": [
+      0.14999999999999997,
+      0.29999999999999993
+    ],
+    "radii_rsun": [
+      0.18512622710448365,
+      0.31991511670318695
+    ],
+    "mode_orders": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        -20,
+        -19,
+        -18,
+        -17,
+        -16,
+        -15,
+        -14,
+        -13,
+        -12,
+        -11,
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "rtol": 1e-10,
+    "atol": 1e-12,
+    "max_step": null,
+    "nfev": 6854,
+    "accepted_steps": 396,
+    "integration_seconds": 0.3077331000022241,
+    "termination": "time_limit",
+    "time_unit_seconds": 1592.858465636675,
+    "energy_unit_joule": 3.79311090499386e+41,
+    "angular_momentum_unit_si": 6.041888816118261e+44,
+    "duration_seconds": 42838.19706152791,
+    "minimum_sampled_separation_rsun": 1.6159648261516522,
+    "max_abs_energy_error": 5.377642775528102e-17,
+    "energy_error_over_exchange_scale": 4.828323437991691e-15,
+    "relative_angular_momentum_error": 1.9312044367026812e-15,
+    "E_orb_initial": -0.011137702029681958,
+    "E_orb_final": -0.011137702870711284,
+    "E_modes_final": [
+      1.413597597433823e-08,
+      4.192981128618334e-08
+    ],
+    "E_interaction_final": -1.0971539674088427e-07,
+    "max_mode_binding_fraction": [
+      1.5907422917986018e-06,
+      1.8785730285843453e-06
+    ],
+    "max_rms_displacement_fraction": [
+      0.0011321412119803629,
+      0.0012206335145352497
+    ],
+    "max_sampled_surface_displacement": [
+      0.003911112168348986,
+      0.004831616423050928
+    ]
+  },
+  "swapped_metadata": {
+    "label": "audit_23_unequal_binary_swapped",
+    "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+    "star_names": [
+      "MAMS0p3Msun",
+      "MAMS0p15Msun"
+    ],
+    "masses_msun": [
+      0.29999999999999993,
+      0.14999999999999997
+    ],
+    "radii_rsun": [
+      0.31991511670318695,
+      0.18512622710448365
+    ],
+    "mode_orders": [
+      [
+        -20,
+        -19,
+        -18,
+        -17,
+        -16,
+        -15,
+        -14,
+        -13,
+        -12,
+        -11,
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "rtol": 1e-10,
+    "atol": 1e-12,
+    "max_step": null,
+    "nfev": 6854,
+    "accepted_steps": 396,
+    "integration_seconds": 0.29583714599721134,
+    "termination": "time_limit",
+    "time_unit_seconds": 1592.858465636675,
+    "energy_unit_joule": 3.79311090499386e+41,
+    "angular_momentum_unit_si": 6.041888816118261e+44,
+    "duration_seconds": 42838.19706152791,
+    "minimum_sampled_separation_rsun": 1.6159648261516522,
+    "max_abs_energy_error": 5.377642775528102e-17,
+    "energy_error_over_exchange_scale": 4.828323437991691e-15,
+    "relative_angular_momentum_error": 1.9312044367026812e-15,
+    "E_orb_initial": -0.011137702029681958,
+    "E_orb_final": -0.011137702870711284,
+    "E_modes_final": [
+      4.192981128618334e-08,
+      1.413597597433823e-08
+    ],
+    "E_interaction_final": -1.0971539674088427e-07,
+    "max_mode_binding_fraction": [
+      1.8785730285843453e-06,
+      1.5907422917986018e-06
+    ],
+    "max_rms_displacement_fraction": [
+      0.0012206335145352497,
+      0.0011321412119803629
+    ],
+    "max_sampled_surface_displacement": [
+      0.004831616423050928,
+      0.003911112168348986
+    ]
+  },
+  "max_abs_mode_coordinate": 0.0001747282622487695,
+  "source_sha256": "f41882495726d3c4bcd1d200f0600723e16a7529c4f1ab72c2bd2eec0a8da9ff"
+}

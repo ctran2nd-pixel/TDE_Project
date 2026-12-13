@@ -1,0 +1,72 @@
+{
+  "model": "Equal 0.15 Msun stars, both all 11 l=2 modes, conservative linear dynamical tides",
+  "nominal_rp_over_Rstar": 3,
+  "start_and_outbound_over_Rstar": 60,
+  "rtol": 1e-10,
+  "atol": 2e-13,
+  "max_step_over_tdyn": 0.12,
+  "energy_unit": "G Mstar^2 / Rstar",
+  "limitation": "First-passage outcomes only. Neither a precise critical speed nor permanent capture is established.",
+  "results": [
+    {
+      "v_infinity_kms": 7.862967224748544,
+      "E_orb_initial_stellar": 0.00010000000000000154,
+      "E_orb_out_stellar": -0.0005328688445201778,
+      "E_modes_out_stellar": 0.0006327941593513916,
+      "E_interaction_out_stellar": 7.468516758804571e-08,
+      "capture_margin_stellar": 0.0005327941593267956,
+      "first_pass_capture": true,
+      "actual_rp_over_Rstar": 2.99600217385701,
+      "termination": "outbound_radius",
+      "max_abs_energy_error_stellar": 2.5794012261396207e-15,
+      "relative_angular_momentum_error": 6.890679925661519e-15,
+      "min_surface_enclosure_gap_over_Rstar": 0.8385836859826717,
+      "duration_seconds": 109296.40355004062
+    },
+    {
+      "v_infinity_kms": 15.0,
+      "E_orb_initial_stellar": 0.0003639230698623377,
+      "E_orb_out_stellar": -0.00027046994330964813,
+      "E_modes_out_stellar": 0.0006343419812694532,
+      "E_interaction_out_stellar": 5.103190167641362e-08,
+      "capture_margin_stellar": 0.0002704189113846353,
+      "first_pass_capture": true,
+      "actual_rp_over_Rstar": 2.9960090769022902,
+      "termination": "outbound_radius",
+      "max_abs_energy_error_stellar": 2.333637768487376e-15,
+      "relative_angular_momentum_error": 6.7277694604087484e-15,
+      "min_surface_enclosure_gap_over_Rstar": 0.8385274954140653,
+      "duration_seconds": 108747.05433212125
+    },
+    {
+      "v_infinity_kms": 20.0,
+      "E_orb_initial_stellar": 0.0006469743464219318,
+      "E_orb_out_stellar": 1.1031664282569403e-05,
+      "E_modes_out_stellar": 0.0006359877455729058,
+      "E_interaction_out_stellar": -4.5063433831552335e-08,
+      "capture_margin_stellar": -1.1076727736271667e-05,
+      "first_pass_capture": false,
+      "actual_rp_over_Rstar": 2.9960163083841063,
+      "termination": "outbound_radius",
+      "max_abs_energy_error_stellar": 1.9870711503461888e-15,
+      "relative_angular_momentum_error": 6.244566652931724e-15,
+      "min_surface_enclosure_gap_over_Rstar": 0.8384902787622273,
+      "duration_seconds": 108168.50370976455
+    },
+    {
+      "v_infinity_kms": 25.0,
+      "E_orb_initial_stellar": 0.0010108974162842694,
+      "E_orb_out_stellar": 0.00037290179055023424,
+      "E_modes_out_stellar": 0.0006380588518085901,
+      "E_interaction_out_stellar": -6.32260754131692e-08,
+      "capture_margin_stellar": -0.00037296501664736914,
+      "first_pass_capture": false,
+      "actual_rp_over_Rstar": 2.996025667806058,
+      "termination": "outbound_radius",
+      "max_abs_energy_error_stellar": 2.172174299031636e-15,
+      "relative_angular_momentum_error": 1.0722005226611597e-14,
+      "min_surface_enclosure_gap_over_Rstar": 0.8384862755582677,
+      "duration_seconds": 107440.40994433557
+    }
+  ]
+}

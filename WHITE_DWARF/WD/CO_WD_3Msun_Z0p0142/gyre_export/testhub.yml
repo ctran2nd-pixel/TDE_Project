@@ -1,0 +1,11 @@
+      runtime_minutes:   0.08
+      model_number:         1670
+      star_age:     4.4631589826289123E+08
+      num_retries:           45
+      log_rel_run_E_err:        -9.8999799318393542
+      steps:            1
+      retries:           45
+      redos:            0
+      solver_calls_made:           46
+      solver_calls_failed:           45
+      solver_iterations:          193

@@ -1,0 +1,149 @@
+{
+  "label": "solar_multimode_eccentric_a10R_e02",
+  "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+  "star_names": [
+    "MAMS1Msun",
+    "MAMS1Msun"
+  ],
+  "masses_msun": [
+    0.9999999999999997,
+    0.9999999999999997
+  ],
+  "radii_rsun": [
+    1.0357883728023871,
+    1.0357883728023871
+  ],
+  "mode_orders": [
+    [
+      -20,
+      -19,
+      -18,
+      -17,
+      -16,
+      -15,
+      -14,
+      -13,
+      -12,
+      -11,
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      -20,
+      -19,
+      -18,
+      -17,
+      -16,
+      -15,
+      -14,
+      -13,
+      -12,
+      -11,
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  ],
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "max_step": null,
+  "nfev": 8120,
+  "accepted_steps": 490,
+  "integration_seconds": 0.4346832209994318,
+  "termination": "time_limit",
+  "time_unit_seconds": 1592.858465636675,
+  "energy_unit_joule": 3.79311090499386e+41,
+  "angular_momentum_unit_si": 6.041888816118261e+44,
+  "duration_seconds": 235911.22507851172,
+  "minimum_sampled_separation_rsun": 8.28627668168655,
+  "max_abs_energy_error": 1.1796119636642288e-16,
+  "energy_error_over_exchange_scale": 2.4436567127640023e-15,
+  "relative_angular_momentum_error": 9.958274442409223e-16,
+  "E_orb_initial": -0.04827240902958003,
+  "E_orb_final": -0.04827240902960637,
+  "E_modes_final": [
+    4.2400071771657405e-09,
+    4.2400071771657405e-09
+  ],
+  "E_interaction_final": -1.69368316927079e-08,
+  "max_mode_binding_fraction": [
+    2.9452773179065273e-08,
+    2.9452773179065273e-08
+  ],
+  "max_rms_displacement_fraction": [
+    0.00016027066591531414,
+    0.00016027066591531414
+  ],
+  "max_sampled_surface_displacement": [
+    0.002050584700833565,
+    0.002050584700833565
+  ],
+  "finite_state": true,
+  "finite_diagnostics": true,
+  "max_out_of_plane_orbit": 0.0,
+  "max_out_of_plane_modes": 0.0,
+  "semimajor_axis_rsun": 10.357883728023872,
+  "initial_eccentricity": 0.2,
+  "period_days": 2.730453993964256,
+  "separation_in_stellar_radii": [
+    7.999970746212892,
+    12.0
+  ],
+  "max_abs_delta_Etotal": 1.1796119636642288e-16,
+  "peak_to_peak_Eorb": 8.758419633297931e-08,
+  "max_E_error_over_Eorb_exchange": 1.346831977745799e-09,
+  "max_Jmode": 1.0830189677978503e-08,
+  "omega_range": [
+    0.5701944726731529,
+    18.374678511860143
+  ],
+  "k2": 0.013087052991313538,
+  "modes_each": 33,
+  "state_size": 666,
+  "max_family_energy": {
+    "g": 7.639721464624229e-08,
+    "f": 9.800702711132573e-09,
+    "p": 1.1383231624550953e-08
+  }
+}

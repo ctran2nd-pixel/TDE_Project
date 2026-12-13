@@ -1,0 +1,88 @@
+{
+  "star": "MAMS0p15Msun",
+  "mode_orders": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "a_over_Rstar": 6,
+  "eccentricity_initial": 0.4,
+  "period_seconds": 21390.711481062997,
+  "duration_initial_Kepler_periods": 2,
+  "energy_unit_GMstar2_over_Rstar": 0.12153869471612568,
+  "preparations": {
+    "zero": {
+      "initial_Eorb": -0.01012822455967714,
+      "initial_Emodes": 0.0,
+      "initial_Einteraction": 0.0,
+      "initial_H": -0.01012822455967714,
+      "initial_Jz": 0.03967995163207274,
+      "peak_Emodes": 2.912453901709806e-05,
+      "peak_Emodes_over_GMstar2_Rstar": 0.0002396318233063419,
+      "final_Emodes": 4.40834587052285e-07,
+      "final_Emodes_over_GMstar2_Rstar": 3.6271130612512277e-06,
+      "final_Eorb": -0.010128697384701698,
+      "pericenter_times_over_initial_period": [
+        0.5002649852368255,
+        1.5007778545487138
+      ],
+      "pericenter_radii_over_Rstar": [
+        3.595288338776182,
+        3.595341757683376
+      ],
+      "pericenter_angles_rad": [
+        -3.13539304842738,
+        -3.122980579601049
+      ],
+      "max_abs_energy_error": 6.071532165918825e-17,
+      "energy_error_over_exchange_scale": 2.084679232984401e-12,
+      "relative_angular_momentum_error": 1.398972250419503e-15,
+      "termination": "time_limit"
+    },
+    "adiabatic": {
+      "initial_Eorb": -0.01012822455967714,
+      "initial_Emodes": 1.0150640707500354e-07,
+      "initial_Einteraction": -2.024275664060238e-07,
+      "initial_H": -0.01012832548083647,
+      "initial_Jz": 0.039679954307076215,
+      "peak_Emodes": 2.7753097808767904e-05,
+      "peak_Emodes_over_GMstar2_Rstar": 0.00022834783501328522,
+      "final_Emodes": 6.072062543353788e-07,
+      "final_Emodes_over_GMstar2_Rstar": 4.995991241749078e-06,
+      "final_Eorb": -0.010128795451185392,
+      "pericenter_times_over_initial_period": [
+        0.500262192820504,
+        1.5007660743535107
+      ],
+      "pericenter_radii_over_Rstar": [
+        3.595258563083421,
+        3.595324090493582
+      ],
+      "pericenter_angles_rad": [
+        -3.1354331258067676,
+        -3.1230961625065934
+      ],
+      "max_abs_energy_error": 7.28583859910259e-17,
+      "energy_error_over_exchange_scale": 2.634871350896836e-12,
+      "relative_angular_momentum_error": 3.672301909784855e-15,
+      "termination": "time_limit"
+    }
+  },
+  "comparison": {
+    "initial_RV_max_absolute_difference": 0.0,
+    "initial_H_adiabatic_minus_zero": -1.0092115933051093e-07,
+    "initial_Jz_adiabatic_minus_zero": 2.6750034756717334e-09,
+    "max_abs_radius_difference_over_Rstar": 0.00013275071929871117,
+    "max_abs_Emodes_difference": 3.134197716999844e-06
+  },
+  "adiabatic_initial_mode_kinetic_energy": 2.926238719916464e-10,
+  "adiabatic_initial_mode_elastic_energy": 1.012137832030119e-07
+}

@@ -1,0 +1,246 @@
+{
+  "format_version": 1,
+  "audit": "Agent 61 of 64, input lineage and portable model provenance",
+  "input_archive": {
+    "filename": "PerTDE-main.zip",
+    "sha256": "36c7b847a57ed0492cd8b2938297a74725911759cab0ddc3d1ffade605e96c06",
+    "size_bytes": 77967203,
+    "root_directory": "PerTDE-main",
+    "file_count": 947,
+    "branch": "unverified",
+    "commit": "unavailable",
+    "branch_commit_evidence": "The archive/folder name contains main. No Git history or commit metadata is present, so the branch and exact revision cannot be established from this upload."
+  },
+  "lineage": "Uploaded PerTDE archive -> byte-identical extracted raw inputs -> validated l=2 GYRE/MESA conversion in build_stellar_models.py -> data/*.npz. The new two-star solver consumes those portable mode models. Legacy files retain their original bytes.",
+  "verification": {
+    "all_archive_files_match_extracted_source": true,
+    "archive_files_checked": 947,
+    "unique_raw_stellar_files_checked": 844,
+    "raw_stellar_files_match_archive_and_manifest": true,
+    "gamma_table_matches_archive_and_manifest": true,
+    "model_count": 25,
+    "total_radial_mode_count": 794,
+    "five_stf_components_per_radial_mode": true,
+    "issues": []
+  },
+  "legacy_files": [
+    {
+      "path": "legacy/README.md",
+      "original_archive_member": "PerTDE-main/README.md",
+      "sha256": "d40e54ea3aca61efaa3457b86131b41cf5383b22f123625e9616d930e3e49e8f",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "legacy/TDECalculator.py",
+      "original_archive_member": "PerTDE-main/TDECalculator.py",
+      "sha256": "cc00340965ffab4e0c059c982433a3d79860152a66c9529a205569ea05c15074",
+      "byte_identical_to_original": true
+    }
+  ],
+  "portable_data_manifest": {
+    "path": "data/manifest.json",
+    "sha256": "4a487764b3f4c0ff9b1e9ae111aa1c1ff63056cde708b5dbd68bbe14b5745b25",
+    "contains": "Per-model raw source file SHA256 hashes, aggregate raw-input hashes, original normalization, conversion constants, units, fallback provenance and retained mode orders."
+  },
+  "gamma_table": {
+    "original_archive_member": "PerTDE-main/M-gamma.txt",
+    "sha256": "d5b05f279ecc2795391aa992b3742799f11070cae0cba1764d96c11b33ef2c2a",
+    "purpose": "Legacy diagnostic retained as provenance. It is not used to certify disruption or merger in the new binary examples."
+  },
+  "converted_models": [
+    {
+      "path": "data/MAMS0p15Msun.npz",
+      "sha256": "cce786ca8648d1c3c3d14eae0d9254b77e0600c853728e0c7fb68d707ea084ff",
+      "size_bytes": 73183,
+      "mode_count": 11,
+      "raw_input_set_sha256": "96a5805c0682ba11af8e6769046b5677d30a966aaaf24c865b918e71fdd423ca"
+    },
+    {
+      "path": "data/MAMS0p3Msun.npz",
+      "sha256": "5971511ef3d3d1c9df1945fd27c30bdf6bfeea94b4ca1f0528da30a782046d92",
+      "size_bytes": 235295,
+      "mode_count": 31,
+      "raw_input_set_sha256": "a1d6b91ce9ff2262f94e0b55ab6ea2bec25d06caa1a7c668a2c873db68c68a3b"
+    },
+    {
+      "path": "data/MAMS0p4Msun.npz",
+      "sha256": "3a758604e2ed44a6a385c92e83e1151fb0d47112a5b10620c05e0facbfe04cb3",
+      "size_bytes": 264336,
+      "mode_count": 31,
+      "raw_input_set_sha256": "9ebc7648c532a553307d24c8117676e65e51f297928982e2dadb63b9bf8572b6"
+    },
+    {
+      "path": "data/MAMS0p5Msun.npz",
+      "sha256": "e72a08fb280de64b836ecd788ac6b3683deaf25a6f0279816556f6ec743d7487",
+      "size_bytes": 322532,
+      "mode_count": 31,
+      "raw_input_set_sha256": "f2e0c398744094715ecdbeec07f94a2b8737262a3003a4afbdfed3489a1d0400"
+    },
+    {
+      "path": "data/MAMS0p7Msun.npz",
+      "sha256": "9c3c12f7ddcb47553fa4684d012aa4aa43b59adeeaf2e128e0b41e01b30b22af",
+      "size_bytes": 411601,
+      "mode_count": 31,
+      "raw_input_set_sha256": "3c7678e7a18ea9a030d57366488bc6d84924d5b8977191829f516836b7bb2631"
+    },
+    {
+      "path": "data/MAMS0p85Msun.npz",
+      "sha256": "529e52a01f51ac44ae7be3dca73bd379bcc4c072407de9dad3ad14c76d9bddc7",
+      "size_bytes": 607779,
+      "mode_count": 31,
+      "raw_input_set_sha256": "d6d0216345083ddf5fc557b91a51df05991638ce2cfd6baf71327d38edcdb03f"
+    },
+    {
+      "path": "data/MAMS1Msun.npz",
+      "sha256": "38311307123ee8b758bc3d99c7a8bf777d0cdac90edd7466ff929aa39d61e4d7",
+      "size_bytes": 593006,
+      "mode_count": 33,
+      "raw_input_set_sha256": "0f32292f747525923c82b459f2ad0a49c2b228a0520ece66319eca7275e91045"
+    },
+    {
+      "path": "data/MAMS1p1Msun.npz",
+      "sha256": "d97bfc8ab7bd39ae0cda65e9ebb5bd00a754c0d9cb3f7248c6aea95716fe9a4e",
+      "size_bytes": 798159,
+      "mode_count": 33,
+      "raw_input_set_sha256": "f2e53eaca1c8207f749f9a0d669a941e808b6e6e3da25712c39f757eddd7ad0b"
+    },
+    {
+      "path": "data/MAMS1p2Msun.npz",
+      "sha256": "bcaffb6156d0742ae7f790a9f06a81a0a9c795b1f7a6c23b6274eb05afcfb34b",
+      "size_bytes": 722920,
+      "mode_count": 33,
+      "raw_input_set_sha256": "f47eee7aa60bc06abf3250d81c1e0fcc4a88e6dd39bb29442f6ebe43a44583be"
+    },
+    {
+      "path": "data/MAMS1p4Msun.npz",
+      "sha256": "4d7acde59dd2d5233a2ea63354e0d81c07cce312927ea3924cd8e86ed4fe2e52",
+      "size_bytes": 710830,
+      "mode_count": 34,
+      "raw_input_set_sha256": "35d2f4f70398c210d8eb24fe22b50e2020fdc634fe3057a67020f66dee72e37a"
+    },
+    {
+      "path": "data/MAMS1p6Msun.npz",
+      "sha256": "e85a765f1d0b9db4f57d6190cce0f8ec34522a4f435a0a566b932b1b3a3bbbfe",
+      "size_bytes": 688096,
+      "mode_count": 33,
+      "raw_input_set_sha256": "665dd14ab9dc332bf4e279a45e267d73e5cc858f4a136ad63b8159918f1f4f54"
+    },
+    {
+      "path": "data/MAMS1p8Msun.npz",
+      "sha256": "b7d9e35b10540200cf869cd8c813463e65af30dae7b6a8ffd64ca980d2a2292e",
+      "size_bytes": 713760,
+      "mode_count": 33,
+      "raw_input_set_sha256": "e772d3ddac7d02200c8250dfb0e5b1aecd6add7a43e8f114a9de0e066c06d9a1"
+    },
+    {
+      "path": "data/MAMS2Msun.npz",
+      "sha256": "357b58848a34adeeb4f2352431dde5d79366e70b073ccd7047a954e35005e4cf",
+      "size_bytes": 675483,
+      "mode_count": 33,
+      "raw_input_set_sha256": "bca31c47b35e520a0e5849a8635157a25ce07657caf974890ea560f98463ac1d"
+    },
+    {
+      "path": "data/MAMS2p5Msun.npz",
+      "sha256": "c3f876fd2c74aaf481af1454a2875edfa6397ee2d0064b309d48cc6cbae51574",
+      "size_bytes": 664472,
+      "mode_count": 33,
+      "raw_input_set_sha256": "7a5972bc3e921610283d3515ad744032cca674f2f837fba8af91096923d66122"
+    },
+    {
+      "path": "data/MAMS3Msun.npz",
+      "sha256": "2c066d5daced0ac9c9108df73c09f0b14f52ad6859a732345f16daef14fd865c",
+      "size_bytes": 486461,
+      "mode_count": 33,
+      "raw_input_set_sha256": "7c7f2a4e31a8eae5871071cd96ef8b2847a55a3bdf7fe33a4495c07dee8a51e2"
+    },
+    {
+      "path": "data/MAMS3p5Msun.npz",
+      "sha256": "66274a77bce238c1c431970f4656cd8cb92613d845606138f85f46c06bab1705",
+      "size_bytes": 608038,
+      "mode_count": 33,
+      "raw_input_set_sha256": "597ed4b8bb6121d45572293813bbcf59b90f6ba5723a497681de660213824f05"
+    },
+    {
+      "path": "data/MAMS4Msun.npz",
+      "sha256": "56b5d9f0dc2a06bf00995a14e967c4d87872e7e493a20891daacfb8358dd1f27",
+      "size_bytes": 597169,
+      "mode_count": 33,
+      "raw_input_set_sha256": "a815526658879700a03f671d483cda5a86d0cea3e98a7a0f6bedd8925c7a90c4"
+    },
+    {
+      "path": "data/MAMS4p5Msun.npz",
+      "sha256": "96b7488e63fe9c57149c31b42b1af28fd2d46b657c33b77da2472b83dc8018ce",
+      "size_bytes": 588223,
+      "mode_count": 33,
+      "raw_input_set_sha256": "13194a48c022a171ee7c900a56ad96114317c265d05f57c09161b7159ad82510"
+    },
+    {
+      "path": "data/MAMS5Msun.npz",
+      "sha256": "baf0d415a0496f9b1133f1a7202eb375369361fc20b19682ef42c099292758ff",
+      "size_bytes": 570473,
+      "mode_count": 33,
+      "raw_input_set_sha256": "656f24885a7e883b1ffd06dbf5d760de78674de5ca334d9fe6043d98439dc50e"
+    },
+    {
+      "path": "data/MAMS5p5Msun.npz",
+      "sha256": "35c143a847d5bd66b6e7ac2c6d1c7ea29dd799cb2fcd3d8c85fc59834629319a",
+      "size_bytes": 556552,
+      "mode_count": 33,
+      "raw_input_set_sha256": "276021c7a93ca83e7ab69e0ace359d4f2dc1bbcc5747f562a46feeb9f94ad3e1"
+    },
+    {
+      "path": "data/MAMS6Msun.npz",
+      "sha256": "06814ff502b30518eb4dc074a3c1807395501bd39453b219b4d05d9c50431f6e",
+      "size_bytes": 541257,
+      "mode_count": 33,
+      "raw_input_set_sha256": "803ca21530c5a4e005b2e1b2a24e8922aba6b05305a13c0228e5b2405c670046"
+    },
+    {
+      "path": "data/MAMS6p5Msun.npz",
+      "sha256": "97e355f92e48d4c6458bafa842837c8b21808f5210b2b9cb25c202304b8b68fb",
+      "size_bytes": 539483,
+      "mode_count": 33,
+      "raw_input_set_sha256": "826c3ba3ed15fa14977bf856f99d892c6100abd1663ac897ee54d302ec1584a7"
+    },
+    {
+      "path": "data/MAMS7Msun.npz",
+      "sha256": "4e40a0bf44aa70d84ca742c8cd978bb9544a75d89bbc42513e2792eaf86de43d",
+      "size_bytes": 531022,
+      "mode_count": 33,
+      "raw_input_set_sha256": "bc4509ebac075adeb113d535851a4d0c811fa221c9bb507c8bdae2be36209dce"
+    },
+    {
+      "path": "data/MAMS7p5Msun.npz",
+      "sha256": "f3759e4f558bc971d77c1018ac8b5cc8c264dd40d180caa0b417f024d2bc4789",
+      "size_bytes": 551003,
+      "mode_count": 33,
+      "raw_input_set_sha256": "25e44802b341e3e17612afc99a4e078d91042a06de6487713972f605c352243c"
+    },
+    {
+      "path": "data/MAMS8Msun.npz",
+      "sha256": "2ab876517c861264c20bbf7ab7b5bcdf58fc1ecea947c13c140425f899114fcc",
+      "size_bytes": 363249,
+      "mode_count": 33,
+      "raw_input_set_sha256": "9ca9ea09ca62c649fdf4c45c231a64afa15ff4f428830f07b6a1f9bd5ea723cc"
+    }
+  ],
+  "observed_runtime_versions": {
+    "python": "3.12.14",
+    "python_implementation": "CPython",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "pillow": "12.3.0"
+  },
+  "scope": "Hashes cover the immutable uploaded archive, retained legacy files, conversion manifest and all portable stellar models. Solver code, generated results and this file are deliberately excluded because a final package checksum inventory is created after all writing completes.",
+  "license_note": "This provenance record does not grant a new license or change any rights in the uploaded PerTDE source or data.",
+  "nonlinear_upgrade": {
+    "date": "2026-10-12",
+    "source_archive": "PerTDE-binary-complete.zip",
+    "source_sha256": "08931a38981e3ee5a23d3f6b62bc8f5aa10cd5b12b9fc3fa6609af5762b35143",
+    "validation": "docs/nonlinear-validation.json",
+    "theory": "docs/nonlinear-theory.md",
+    "usage": "docs/nonlinear-quickstart.md",
+    "historical_results": "Existing linear outputs and earlier audit retained without relabeling"
+  }
+}

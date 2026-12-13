@@ -1,0 +1,4 @@
+gfortran -fopenmp -o ../star  run_star_extras.o run_star.o  run.o  -L/Users/mchau/mesa/lib -lstar -lgyre_mesa -lgyre -lionization -latm -lcolors -lturb -lstar_data -lnet -leos -lkap -lrates -lneu -lchem -linterp_2d -linterp_1d -lnum -lauto_diff -lforum -lmtx -lconst -lmath -lutils `mesasdk_crmath_link` `mesasdk_lapack95_link` `mesasdk_lapack_link` `mesasdk_blas_link` `mesasdk_hdf5_link`  `mesasdk_pgplot_link` -lz 
+ld: warning: duplicate -rpath '/Applications/mesasdk/lib/pkgconfig/../../math-slots/crmath/lib' ignored
+ld: warning: duplicate -rpath '/Applications/mesasdk/lib/pkgconfig/../../math-slots/crmath/lib' ignored
+ld: warning: ignoring duplicate libraries: '-lblas', '-llapack', '-lz'

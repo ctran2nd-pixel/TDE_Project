@@ -1,0 +1,825 @@
+{
+  "schema_version": 1,
+  "snapshot_note": "64 个任务已实际启动并完成。01–64 均有完成报告。完成不等于 64 次完整独立复现，也不等于全部物理近似已验证。",
+  "target_count": 64,
+  "launched_count": 64,
+  "completed_count": 64,
+  "pending_count": 0,
+  "all_tasks_completed": true,
+  "counting_unit": "unique numbered agent task, not report file copies or full independent replications",
+  "report_copy_check": {
+    "unique_existing_ids_before_self_report": 61,
+    "filesystem_copies_observed": 118,
+    "divergent_duplicate_contents": 0,
+    "duplicate_id_different_task_reports": 0
+  },
+  "authoritative_results": [
+    "results/binary.npz",
+    "results/binary.json",
+    "results/capture.npz",
+    "results/capture.json",
+    "results/summary.json"
+  ],
+  "historical_report_policy": "审查报告记录检查时的源代码和测量。有些含修复前行为、旧字段或初始结果文件。最终数值以随包结果数组及 JSON 为准，最终状态以本 JSON 为准。",
+  "entries": [
+    {
+      "id": 1,
+      "title": "Audit 01: action and angular normalization",
+      "scope": "作用量与角向归一化",
+      "method": "独立推导",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认 4π/15 与 16π/15 系数及完整 STF 收缩",
+      "report": "audits/01_action.md"
+    },
+    {
+      "id": 2,
+      "title": "Audit 02 — Newtonian force and quadrupole order",
+      "scope": "轨道力与多极截断",
+      "method": "独立推导及代数验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认力的符号、5/2 系数、约化质量和 QQ 双计数规则",
+      "report": "audits/02_force.md"
+    },
+    {
+      "id": 3,
+      "title": "Audit 03 — Energy and angular momentum",
+      "scope": "总能量及总角动量",
+      "method": "独立推导",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认模态角动量和包含相互作用能的守恒式",
+      "report": "audits/03_conservation.md"
+    },
+    {
+      "id": 4,
+      "title": "Audit 04: conservative tidal capture and concrete encounter parameters",
+      "scope": "捕获参数及独立基准",
+      "method": "独立简化计算",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "给出可观测首次捕获的低质量双星参数，区分后续存活",
+      "report": "audits/04_capture.md"
+    },
+    {
+      "id": 5,
+      "title": "05_data",
+      "scope": "原始恒星数据转换",
+      "method": "数据审查及实现",
+      "completion_status": "completed",
+      "outcome": "implemented_and_checked",
+      "result": "扫描 25 模型、794 模态，处理缺失元数据与密度界面",
+      "report": "audits/05_data.md"
+    },
+    {
+      "id": 6,
+      "title": "Audit 06 — canonical modes and numerical integration",
+      "scope": "正则化与积分方法",
+      "method": "独立推导",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认五维 STF 正则振子，说明短程 DOP853 与长程方法边界",
+      "report": "audits/06_numerics.md"
+    },
+    {
+      "id": 7,
+      "title": "Audit 07 — circular binary initial data",
+      "scope": "自洽圆轨道初值",
+      "method": "独立推导",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认常量项及 2Ω 驱动响应和模态初始速度",
+      "report": "audits/07_initial_binary.md"
+    },
+    {
+      "id": 8,
+      "title": "Audit 08 — Equilibrium tide and circular-orbit limit",
+      "scope": "静态潮汐极限",
+      "method": "独立推导",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认极化率、消去模态后的势能及 R⁻⁷ 力",
+      "report": "audits/08_static_limit.md"
+    },
+    {
+      "id": 9,
+      "title": "Audit 09: dimensions and physical units",
+      "scope": "单位与频率换算",
+      "method": "独立量纲核查",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认太阳单位、GYRE 角频率及本征函数符号约定",
+      "report": "audits/09_units.md"
+    },
+    {
+      "id": 10,
+      "title": "Reviewer 10/64: STF basis and tensor dynamics",
+      "scope": "STF 基底与瞬时动力学",
+      "method": "独立代数验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "检查正交完备、旋转协变、力梯度与转矩",
+      "report": "audits/10_stf_basis.md"
+    },
+    {
+      "id": 11,
+      "title": "Audit 11: RHS, acceleration, quadrupoles",
+      "scope": "实际 RHS 与 Hamiltonian",
+      "method": "独立代数验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "非共面不等质量随机状态的力与模态驱动匹配",
+      "report": "audits/11_core_rhs.md"
+    },
+    {
+      "id": 12,
+      "title": "Reviewer 12: diagnostics tensor shapes, energies, angular momenta, and displacement",
+      "scope": "诊断数组与位移重建",
+      "method": "独立代码及数值审查",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "发现 D=0 位移被抹除，改用非零规范符号并保留样本标签",
+      "report": "audits/12_diagnostics.md"
+    },
+    {
+      "id": 13,
+      "title": "Reviewer 13: circular_initial_state independent numerical audit",
+      "scope": "圆轨道实现及边界",
+      "method": "独立积分和初值审查",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "确认周期解，修复极弱耦合端点根及非有限输入",
+      "report": "audits/13_circular_code.md"
+    },
+    {
+      "id": 14,
+      "title": "Review 14/64: encounter initial conditions and stopping events",
+      "scope": "遭遇初值与停止事件",
+      "method": "独立推导及边界审查",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "确认入射双曲线、出射方向事件和背景半径接触定义",
+      "report": "audits/14_capture_ic.md"
+    },
+    {
+      "id": 15,
+      "title": "Review 15: finite-start convergence of the capture encounter",
+      "scope": "有限初始距离",
+      "method": "独立数值收敛",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "60→120 Rstar 的出射束缚能变化约 0.0115%",
+      "report": "audits/15_finite_start.md"
+    },
+    {
+      "id": 16,
+      "title": "Audit 16 — supplied-mode truncation in the capture encounter",
+      "scope": "保留模态的截断",
+      "method": "独立数值比较",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "f-only 与全部 11 模态保留捕获，未检验缺失角阶",
+      "report": "audits/16_mode_truncation.md"
+    },
+    {
+      "id": 17,
+      "title": "Audit 17: capture tolerance convergence",
+      "scope": "捕获积分容差",
+      "method": "独立数值收敛",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "三组容差和步长收敛，首次出射负轨道能稳定",
+      "report": "audits/17_tolerance_capture.md"
+    },
+    {
+      "id": 18,
+      "title": "Audit 18 — physical regression suite",
+      "scope": "物理回归测试",
+      "method": "测试实现及运行",
+      "completion_status": "completed",
+      "outcome": "implemented_and_checked",
+      "result": "建立 12 项具有独立物理预期的测试",
+      "report": "audits/18_regression_tests.md"
+    },
+    {
+      "id": 19,
+      "title": "Review 19 — Surface displacement mapping",
+      "scope": "表面位移映射",
+      "method": "独立重建及角向验证",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "增加全方向谱上界及保存时刻的表面包围球间隙",
+      "report": "audits/19_surface_mapping.md"
+    },
+    {
+      "id": 20,
+      "title": "Reviewer 20: bound eccentric binary result",
+      "scope": "束缚双星结果",
+      "method": "独立输出分析",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "确认八个周期与进动，纠正能量误差的交换尺度命名",
+      "report": "audits/20_bound_orbit.md"
+    },
+    {
+      "id": 21,
+      "title": "Review 21: definition and evidence for first-pass tidal capture",
+      "scope": "捕获定义",
+      "method": "独立输出分析",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "确认首次捕获，484 天为轨道元推算而非实际返程",
+      "report": "audits/21_capture_definition.md"
+    },
+    {
+      "id": 22,
+      "title": "Reviewer 22/64: Solar-mass multimode binary",
+      "scope": "太阳质量多模态",
+      "method": "独立数值算例",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "33+33 模态的一周期测试通过，g modes 不可普遍忽略",
+      "report": "audits/22_solar_multimode.md"
+    },
+    {
+      "id": 23,
+      "title": "Audit 23: unequal-mass binary",
+      "scope": "不等质量双星",
+      "method": "独立数值算例",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "检查交换星标对称性、守恒及质心重建",
+      "report": "audits/23_unequal_binary.md"
+    },
+    {
+      "id": 24,
+      "title": "Agent 24 — figures, animation, and interpretation audit",
+      "scope": "静态图与 GIF",
+      "method": "可视化实现及自检",
+      "completion_status": "completed",
+      "outcome": "implemented_and_checked",
+      "result": "按实际质心轨迹、时间和物理振幅绘图",
+      "report": "audits/24_figures.md"
+    },
+    {
+      "id": 25,
+      "title": "Audit 25 — Theory document and implementation correspondence",
+      "scope": "完整理论文档",
+      "method": "推导整理及源代码对照",
+      "completion_status": "completed",
+      "outcome": "implemented_and_checked",
+      "result": "建立 THEORY.md 并核对实现使用的方程和约定",
+      "report": "audits/25_theory_document.md"
+    },
+    {
+      "id": 26,
+      "title": "Audit 26 — interactive numerical report",
+      "scope": "交互数值报告",
+      "method": "可视化实现及自检",
+      "completion_status": "completed",
+      "outcome": "implemented_and_checked",
+      "result": "建立离线 HTML，核对数据映射及 JavaScript 执行",
+      "report": "audits/26_interactive_report.md"
+    },
+    {
+      "id": 27,
+      "title": "Agent 27: bound eccentric binary numerical convergence",
+      "scope": "束缚轨道容差",
+      "method": "独立数值收敛",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "两周期轨迹与近心点事件的容差收敛通过",
+      "report": "audits/27_bound_convergence.md"
+    },
+    {
+      "id": 28,
+      "title": "Audit 28: analytic point-mass controls",
+      "scope": "点质量对照",
+      "method": "独立解析与输出核查",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "核对 conic 不变量、相同初始轨道和各自时间数组",
+      "report": "audits/28_pointmass_controls.md"
+    },
+    {
+      "id": 29,
+      "title": "Audit 29: angular momentum of canonical STF modes",
+      "scope": "模态角动量",
+      "method": "独立推导及代数验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "检查旋转生成元、正负号、因子二和瞬时转矩平衡",
+      "report": "audits/29_mode_angular_momentum.md"
+    },
+    {
+      "id": 30,
+      "title": "Audit 30: Full-trajectory rotational covariance",
+      "scope": "三维旋转协变",
+      "method": "独立数值算例",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "一般三维旋转下完整轨道及五个模态分量协变",
+      "report": "audits/30_rotation_covariance.md"
+    },
+    {
+      "id": 31,
+      "title": "Audit 31: Conservative time reversal",
+      "scope": "时间反演",
+      "method": "独立数值算例",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "向量场时间反演与正反向积分恢复通过",
+      "report": "audits/31_time_reversal.md"
+    },
+    {
+      "id": 32,
+      "title": "Audit 32: arbitrary signed eigenfunction normalization",
+      "scope": "本征函数归一化不变性",
+      "method": "独立数值代数验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "逐模态带符号重标度保持动力学和物理位移",
+      "report": "audits/32_normalization_invariance.md"
+    },
+    {
+      "id": 33,
+      "title": "Audit 33: omitted quadrupole–quadrupole interaction",
+      "scope": "遗漏 QQ 项大小",
+      "method": "后处理物理范围评估",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "估计保留轨迹上的 QQ 项，未把估计称为演化误差界",
+      "report": "audits/33_quadrupole_quadrupole.md"
+    },
+    {
+      "id": 34,
+      "title": "Audit 34: omitted higher multipoles",
+      "scope": "遗漏高阶多极矩",
+      "method": "物理范围审查",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "明确缺少 ℓ>2 收敛证据，不能由积分守恒推出物理精度",
+      "report": "audits/34_higher_multipoles.md"
+    },
+    {
+      "id": 35,
+      "title": "Review 35 — Contact geometry and linear validity",
+      "scope": "接触与表面几何",
+      "method": "独立输出重建",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "保存时刻和局部加密均有正间隙，未声称连续时间证明",
+      "report": "audits/35_contact_validity.md"
+    },
+    {
+      "id": 36,
+      "title": "Audit 36: interior displacement gradient and linearity diagnostic",
+      "scope": "内部应变",
+      "method": "独立输出重建",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "捕获外层最大采样主应变约 0.19，保留线性近似限定",
+      "report": "audits/36_interior_strain.md"
+    },
+    {
+      "id": 37,
+      "title": "Audit 37: mode spectrum, encounter timescales, and energy partition",
+      "scope": "频谱与遭遇时间尺度",
+      "method": "独立输出分析",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "确认 f-mode 主导该模型及动力学潮汐的必要性",
+      "report": "audits/37_frequency_timescales.md"
+    },
+    {
+      "id": 38,
+      "title": "Audit 38: dependence on initial stellar preparation",
+      "scope": "模态初始准备",
+      "method": "独立数值比较",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "瞬时绝热初值仍含自由振荡，准备方式改变物理初态",
+      "report": "audits/38_initial_mode_preparation.md"
+    },
+    {
+      "id": 39,
+      "title": "Audit 39: independent prescribed-orbit forced response",
+      "scope": "预设轨道的受迫响应",
+      "method": "独立卷积与 ODE 比较",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "Fourier 卷积匹配振子积分，单独验证驱动归一化",
+      "report": "audits/39_prescribed_orbit_response.md"
+    },
+    {
+      "id": 40,
+      "title": "Agent 40: small incoming-speed scan",
+      "scope": "入射速度扫描",
+      "method": "独立参数算例",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "四个实际速度算例检查捕获趋势，不声称精确截面",
+      "report": "audits/40_capture_speed_scan.md"
+    },
+    {
+      "id": 41,
+      "title": "Audit 41. Pericenter dependence of a tidal encounter",
+      "scope": "近心距扫描",
+      "method": "独立参数算例",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "3 Rstar 捕获，3.5 和 4 Rstar 在本模型中出射非束缚",
+      "report": "audits/41_pericenter_scan.md"
+    },
+    {
+      "id": 42,
+      "title": "Audit 42 — damping, heat, spin, and radiation reservoirs",
+      "scope": "耗散扩展记账",
+      "method": "独立推导",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "给出阻尼、热和自旋库的守恒关系，未实现耗散",
+      "report": "audits/42_damping_extension.md"
+    },
+    {
+      "id": 43,
+      "title": "Audit 43: static equilibrium tide versus dynamical capture",
+      "scope": "静态与动力学潮汐",
+      "method": "独立简化模型比较",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "静态势在等半径往返归还轨道能，动力学模态可留存能量",
+      "report": "audits/43_adiabatic_comparison.md"
+    },
+    {
+      "id": 44,
+      "title": "Audit 44: Newtonian homology symmetry",
+      "scope": "Newtonian 尺度对称性",
+      "method": "独立数值验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "检验质量、长度、时间及模态量的同伦缩放",
+      "report": "audits/44_scaling_symmetry.md"
+    },
+    {
+      "id": 45,
+      "title": "Agent 45: outgoing capture label and free-mode phase bound",
+      "scope": "捕获端点相位裕量",
+      "method": "独立不等式及输出分析",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "出射束缚能约为相互作用相位界的 4229.7 倍",
+      "report": "audits/45_capture_phase_margin.md"
+    },
+    {
+      "id": 46,
+      "title": "Audit 46: tidal-field derivative and adiabatic initial momentum",
+      "scope": "潮汐场时间导数",
+      "method": "独立推导及代数验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "检查移动静态响应的初始速度及瞬时能量交换",
+      "report": "audits/46_tidal_field_derivative.md"
+    },
+    {
+      "id": 47,
+      "title": "Audit 47: one deformable star and one point mass",
+      "scope": "单颗可变形星极限",
+      "method": "独立数值及卷积验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "一星无模态时正确退化，并匹配 PerTDE 线性响应核",
+      "report": "audits/47_one_deformable_limit.md"
+    },
+    {
+      "id": 48,
+      "title": "Audit 48: result serialization and reconstruction",
+      "scope": "保存与重建",
+      "method": "独立接口审查及回归实现",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "修复 NPZ 后缀配对和非有限 JSON 元数据，加入三项测试",
+      "report": "audits/48_serialization.md"
+    },
+    {
+      "id": 49,
+      "title": "Audit 49: complete bundled stellar-model and selector coverage",
+      "scope": "全部模型及选择器",
+      "method": "独立数据加载审查",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "25 模型 × 5 选择器与 manifest 一致",
+      "report": "audits/49_all_models_loading.md"
+    },
+    {
+      "id": 50,
+      "title": "Audit 50: focused input boundaries and event failures",
+      "scope": "输入形状与边界",
+      "method": "独立对抗性接口审查",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "修复模态/本征函数广播、绑定能系数及三维初值形状",
+      "report": "audits/50_input_boundaries.md"
+    },
+    {
+      "id": 51,
+      "title": "Audit 51: output sampling and pericenter events",
+      "scope": "输出采样和近心点事件",
+      "method": "独立数值比较",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "301 与 3601 保存时刻不改变积分事件及端点状态",
+      "report": "audits/51_event_sampling.md"
+    },
+    {
+      "id": 52,
+      "title": "Agent 52: circular-branch scope and event audit",
+      "scope": "圆轨道根分支",
+      "method": "独立推导及对抗性初值审查",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "修复零耦合假共振及两个根的误拒，公开弱潮汐频率范围",
+      "report": "audits/52_circular_branch.md"
+    },
+    {
+      "id": 53,
+      "title": "Audit 53: rigorous angular surface-displacement bound",
+      "scope": "表面谱上界证明",
+      "method": "独立推导及数值验证",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "证明径向谱范数和水平本征值跨度构成全角向上界",
+      "report": "audits/53_surface_bound_proof.md"
+    },
+    {
+      "id": 54,
+      "title": "Audit 54: independent unit and final-number audit",
+      "scope": "最终数字与物理单位",
+      "method": "独立输出重算",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "按 SI 常数核算 NPZ、JSON、文档和交互报告数值",
+      "report": "audits/54_units_and_numbers.md"
+    },
+    {
+      "id": 55,
+      "title": "Agent 55 — Independent report UI and scientific mapping review",
+      "scope": "交互报告边界与映射",
+      "method": "独立界面逻辑审查及修复",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "修复失败捕获、空事件、非均匀时间与不等质量显示",
+      "report": "audits/55_report_ui.md"
+    },
+    {
+      "id": 56,
+      "title": "Agent 56: independent scientific figure review",
+      "scope": "科学图与动画",
+      "method": "独立可视化审查及修复",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "修复接触前停止和空近心点，检查 PNG/PDF/GIF",
+      "report": "audits/56_figure_review.md"
+    },
+    {
+      "id": 57,
+      "title": "Audit 57 — documentation and code correspondence",
+      "scope": "文档与代码一致性",
+      "method": "独立文档审查及修订",
+      "completion_status": "completed",
+      "outcome": "fixed",
+      "result": "修正数学排版及物理/API 限定，与实际实现对应",
+      "report": "audits/57_documentation.md"
+    },
+    {
+      "id": 58,
+      "title": "Audit 58: independent regression closeout",
+      "scope": "回归测试收尾",
+      "method": "独立测试审查及补充",
+      "completion_status": "completed",
+      "outcome": "implemented_and_checked",
+      "result": "增加七项真实缺陷回归，22 项测试通过",
+      "report": "audits/58_regression_review.md"
+    },
+    {
+      "id": 59,
+      "title": "Audit 59: CLI runtime and working-directory independence",
+      "scope": "CLI 复现",
+      "method": "独立接口执行",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "外部目录运行、参数选择和无效参数共 12 个命令符合预期",
+      "report": "audits/59_cli_reproduction.md"
+    },
+    {
+      "id": 60,
+      "title": "Audit 60 — Runtime portability and dependency isolation",
+      "scope": "运行依赖与可移植性",
+      "method": "独立隔离执行",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "复制最小运行文件后成功执行，不声称遍历最低依赖版本",
+      "report": "audits/60_portability.md"
+    },
+    {
+      "id": 61,
+      "title": "Audit 61: input provenance and model hash inventory",
+      "scope": "输入来源与哈希",
+      "method": "独立文件核验",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "947 原始文件、844 数据源文件及 25 模型哈希一致",
+      "report": "audits/61_provenance.md"
+    },
+    {
+      "id": 62,
+      "title": "Audit 62: coverage accounting and review index",
+      "scope": "审查索引及计数",
+      "method": "独立覆盖范围核算",
+      "completion_status": "completed",
+      "outcome": "completed",
+      "result": "按唯一任务编号核算，区分完成状态、缺陷修复与物理限定",
+      "report": "audits/62_audit_index.md"
+    },
+    {
+      "id": 63,
+      "title": "Audit 63: reproduction from an independently extracted archive",
+      "scope": "压缩包端到端复现",
+      "method": "独立解压与完整执行",
+      "completion_status": "completed",
+      "outcome": "passed",
+      "result": "干净提取后 22 项测试、两主模拟及对照、PNG/PDF 和 HTML 全部重新生成",
+      "report": "audits/63_end_to_end.md"
+    },
+    {
+      "id": 64,
+      "title": "Review 64: final scientific claim audit",
+      "scope": "最终科学结论",
+      "method": "独立原始状态重算",
+      "completion_status": "completed",
+      "outcome": "qualified",
+      "result": "不导入求解器重算能量、角动量和轨道，确认两项主结论及线性模型限定",
+      "report": "audits/64_final_science_claims.md"
+    }
+  ],
+  "resolved_findings": [
+    {
+      "audits": [
+        12
+      ],
+      "change": "采用 sign(0)=+1 的模态坐标规范，零重叠模式的自由位移不再被抹除。",
+      "verification": "19 和 32 对位移及符号不变性复核"
+    },
+    {
+      "audits": [
+        13
+      ],
+      "change": "拒绝非有限初值，接受极弱耦合时浮点舍入至 Kepler 端点的圆轨道根。",
+      "verification": "52 的宽轨道复核"
+    },
+    {
+      "audits": [
+        19
+      ],
+      "change": "保留 sampled 位移标签，新增全角向谱上界和保存时刻的表面包围球间隙。",
+      "verification": "35、53 的独立几何及不等式核验"
+    },
+    {
+      "audits": [
+        20
+      ],
+      "change": "将 reference scale 与实际 exchange scale 分开，避免把初始束缚能误称为交换能。",
+      "verification": "54、57 对元数据和文档复核"
+    },
+    {
+      "audits": [
+        48
+      ],
+      "change": "统一 NPZ/JSON 文件后缀，严格 JSON 序列化先于写盘，拒绝 NaN 和 infinity。",
+      "verification": "tests/test_io.py 三项回归"
+    },
+    {
+      "audits": [
+        50
+      ],
+      "change": "校验模态向量、径向网格和本征函数的形状及有限性，要求正绑定能系数和三分量位置/速度。",
+      "verification": "58 对实际故障添加回归"
+    },
+    {
+      "audits": [
+        52
+      ],
+      "change": "共振只考虑非零耦合模式，利用残差凹性和最大值选择低频根，保留并公开至 1.1ΩK 的初始化范围。",
+      "verification": "58 的解析二次方程参考回归，README/THEORY 公开范围"
+    },
+    {
+      "audits": [
+        55
+      ],
+      "change": "根据实际终止状态生成捕获说明，处理空事件，按物理时间选帧并修复不等质量/半径显示。",
+      "verification": "生成页面的 JavaScript 与 DOM/canvas stub 检查"
+    },
+    {
+      "audits": [
+        56
+      ],
+      "change": "绘图和动画支持接触前结束及空近心点，避免错误的出射与捕获标签。",
+      "verification": "实际接触停止算例及 PNG/PDF/GIF 目视检查"
+    },
+    {
+      "audits": [
+        58
+      ],
+      "change": "针对形状广播和圆轨道分支添加七项回归，汇总为 22 项自动测试。",
+      "verification": "22 项测试执行通过"
+    }
+  ],
+  "coverage_qualifications": [
+    "未演化捕获后的远心点、返回近心点或长期存活。484 天是由出射轨道元推算的 Kepler 周期。",
+    "本模型保留线性、无自转、无阻尼、Newtonian 单极–四极耦合。高阶多极矩、QQ 耦合、非线性流体、质量转移、GR/GW 和耗散均未完整实现。",
+    "25 个模型和 794 个径向阶数是所提供的数据全集，不是无限模态谱的收敛证明。",
+    "全角向表面界在被计算的时刻成立。保存时刻均有正间隙不等于连续时间的变形表面无接触证明。",
+    "圆轨道初始化公开限制在最低非零耦合共振以下、频率修正不超过 10% 的弱潮汐范围。严格圆轨道的近心点事件不具备 apsidal 意义。",
+    "离线报告通过 JavaScript/DOM 执行及数据映射检查。没有可用 Chromium 时未声称真实浏览器像素检查。科学 PNG 和 GIF 已另行目视检查。",
+    "隔离运行验证当前 Python 3.12 环境。没有逐一安装并执行所有声明的最低依赖版本。",
+    "来源 zip 缺少 Git 历史，不能由 PerTDE-main 名称确认确切分支或 commit。"
+  ],
+  "intentional_overlap": [
+    {
+      "ids": [
+        1,
+        6,
+        9,
+        32
+      ],
+      "distinction": "归一化的角积分、正则化、单位和任意重标度是互补检查。"
+    },
+    {
+      "ids": [
+        2,
+        10,
+        11
+      ],
+      "distinction": "解析力、STF 表示和实际 RHS 梯度使用不同参照。"
+    },
+    {
+      "ids": [
+        3,
+        12,
+        29,
+        46
+      ],
+      "distinction": "守恒推导、诊断实现、旋转生成元和场时间导数各有独立范围。"
+    },
+    {
+      "ids": [
+        4,
+        15,
+        16,
+        17,
+        21,
+        39,
+        40,
+        41,
+        45
+      ],
+      "distinction": "参数寻找、初始距离、模态数、容差、定义、卷积、参数趋势和相位裕量不可合称九次完整复现。"
+    },
+    {
+      "ids": [
+        13,
+        52,
+        58
+      ],
+      "distinction": "初值实现审查、根分支缺陷发现与修复后的回归是阶段性复核。"
+    },
+    {
+      "ids": [
+        19,
+        35,
+        36,
+        53
+      ],
+      "distinction": "表面映射、接触几何、内部应变和严格角向界回答不同物理问题。"
+    },
+    {
+      "ids": [
+        24,
+        26,
+        55,
+        56
+      ],
+      "distinction": "24/26 为可视化实现及自检，55/56 为后续独立审查。"
+    },
+    {
+      "ids": [
+        60,
+        61,
+        63
+      ],
+      "distinction": "最小依赖执行、源数据溯源与最终压缩包端到端执行互补。"
+    }
+  ]
+}
+

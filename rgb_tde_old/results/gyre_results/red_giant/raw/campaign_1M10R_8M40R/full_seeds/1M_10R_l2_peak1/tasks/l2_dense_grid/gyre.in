@@ -1,0 +1,52 @@
+&constants
+/
+&model
+  model_type = 'EVOL'
+  file = '../../frozen/input_model.mesa'
+  file_format = 'MESA'
+/
+&mode
+  l = 2
+  m = 0
+/
+&osc
+  outer_bound = 'VACUUM'
+  variables_set = 'GYRE'
+  alpha_pi = 1.0
+  alpha_gam = 1.0
+  alpha_grv = 1.0
+/
+&rot
+/
+&num
+  diff_scheme = 'COLLOC_GL6'
+  matrix_type = 'BAND'
+/
+&scan
+  grid_type = 'LINEAR'
+  freq_min = 1.8351722551691083
+  freq_max = 1.8722464421422218
+  freq_units = 'NONE'
+  n_freq = 2000
+/
+&scan
+  grid_type = 'INVERSE'
+  freq_min = 1.8351722551691083
+  freq_max = 1.8722464421422218
+  freq_units = 'NONE'
+  n_freq = 2000
+/
+&grid
+  w_osc = 40
+  w_exp = 8
+  w_ctr = 40
+/
+&ad_output
+  summary_file = 'summary.h5'
+  summary_item_list = 'id,l,m,n_pg,n_p,n_g,omega,omega_int,freq,E_norm,E,Q,M_star,R_star'
+  detail_template = 'detail.id%id.l%l.n%n.h5'
+  detail_item_list = 'id,l,m,n_pg,n_p,n_g,omega,x,xi_r,xi_h,c_1,As,V_2,Gamma_1,rho,M_r,P,eul_P,lag_P,eul_Phi,deul_Phi,eul_rho'
+  freq_units = 'NONE'
+/
+&nad_output
+/

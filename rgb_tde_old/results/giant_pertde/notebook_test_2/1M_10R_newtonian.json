@@ -1,0 +1,552 @@
+{
+  "case": "1M_10R",
+  "theory": "newtonian",
+  "gamma": 0.8611593626251348,
+  "scan": [
+    0.05,
+    1.0
+  ],
+  "initial_points": [
+    0.05,
+    0.07670637023171953,
+    0.11767734468251262,
+    0.1805320393820497,
+    0.2769591490305376,
+    0.42489062049196813,
+    0.6518363448688389,
+    1.0
+  ],
+  "evaluations": [
+    {
+      "Rp_bh": 23.557208455308615,
+      "Rp_over_rt": 0.05,
+      "peak_energy_bh": 3.1922424137549163e-10,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 70.73221416444422,
+      "peak_tau": 8773.650042847039,
+      "peak_R_over_rt": 1.4423474934045197,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": -278.8115078520264,
+        "R_bh": 56.279523248744134
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.00019735109956032476,
+        "omega_p": 0.009276640805425725
+      }
+    },
+    {
+      "Rp_bh": 36.13975906797393,
+      "Rp_over_rt": 0.07670637023171953,
+      "peak_energy_bh": 8.711592189068996e-11,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 19.302738469216877,
+      "peak_tau": 8850.863995796408,
+      "peak_R_over_rt": 1.4267171586621696,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": -288.0637884273826,
+        "R_bh": 58.1051208012929
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.000375000366673697,
+        "omega_p": 0.004882009261527685
+      }
+    },
+    {
+      "Rp_bh": 55.44299478306305,
+      "Rp_over_rt": 0.11767734468251262,
+      "peak_energy_bh": 2.34232416876067e-11,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 5.190012325926491,
+      "peak_tau": 8920.889424146859,
+      "peak_R_over_rt": 1.3992489489010425,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": -218.6527161317689,
+        "R_bh": 62.59203937016681
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0007125639295587322,
+        "omega_p": 0.0025692505433326704
+      }
+    },
+    {
+      "Rp_bh": 74.40119833972265,
+      "Rp_over_rt": 0.15791599093940256,
+      "peak_energy_bh": 9.324377390793176e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 2.066051925486133,
+      "peak_tau": 8876.12748611391,
+      "peak_R_over_rt": 1.3620510308215912,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 71.62887193087256,
+        "R_bh": 74.86315795715379
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0011077039612697355,
+        "omega_p": 0.0016527477802623072
+      }
+    },
+    {
+      "Rp_bh": 75.16481761942754,
+      "Rp_over_rt": 0.15953676718959703,
+      "peak_energy_bh": 9.02725034519269e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 2.0002159045971637,
+      "peak_tau": 8871.81806034597,
+      "peak_R_over_rt": 1.360328159587523,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 94.80872734332982,
+        "R_bh": 75.95555451019491
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0011248010808816078,
+        "omega_p": 0.0016276258036153745
+      }
+    },
+    {
+      "Rp_bh": 75.16952906487708,
+      "Rp_over_rt": 0.15954676719757438,
+      "peak_energy_bh": 9.02545534131495e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 1.999818176034448,
+      "peak_tau": 8872.652222055272,
+      "peak_R_over_rt": 1.3604134270320574,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 94.95703087001336,
+        "R_bh": 75.96263208928812
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0011249068389104654,
+        "omega_p": 0.0016274727825019027
+      }
+    },
+    {
+      "Rp_bh": 75.27089920397144,
+      "Rp_over_rt": 0.15976192456498203,
+      "peak_energy_bh": 8.986945757933706e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 1.9912854026856293,
+      "peak_tau": 8872.135353882826,
+      "peak_R_over_rt": 1.360191198971794,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 98.15890475249634,
+        "R_bh": 76.11505800787842
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.001127183101646849,
+        "omega_p": 0.0016241862218314299
+      }
+    },
+    {
+      "Rp_bh": 80.0345222294183,
+      "Rp_over_rt": 0.1698726790596925,
+      "peak_energy_bh": 7.393481257600964e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 1.6382129924722744,
+      "peak_tau": 8843.228612114122,
+      "peak_R_over_rt": 1.3493219637908158,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 294.08686681035107,
+        "R_bh": 86.43989529911846
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0012358616278707031,
+        "omega_p": 0.0014813594191215003
+      }
+    },
+    {
+      "Rp_bh": 85.05661769169858,
+      "Rp_over_rt": 0.1805320393820497,
+      "peak_energy_bh": 6.086119556063764e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 1.348533902109117,
+      "peak_tau": 8801.012671467703,
+      "peak_R_over_rt": 1.3367464001560754,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 674.6802614581443,
+        "R_bh": 110.98103703244149
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.001353991619291191,
+        "omega_p": 0.0013521171306319108
+      }
+    },
+    {
+      "Rp_bh": 93.27097946507278,
+      "Rp_over_rt": 0.1979669612425028,
+      "peak_energy_bh": 4.520323269365992e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 1.0015920852490228,
+      "peak_tau": 8713.460936846895,
+      "peak_R_over_rt": 1.3145542864554685,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 6833.2722169139315,
+        "R_bh": 517.3551149153119
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0015547967320288048,
+        "omega_p": 0.0011774884944526698
+      }
+    },
+    {
+      "Rp_bh": 93.31330782850807,
+      "Rp_over_rt": 0.19805680287954477,
+      "peak_energy_bh": 4.513669387650056e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 1.000117749263358,
+      "peak_tau": 8710.894708033637,
+      "peak_R_over_rt": 1.314206239906562,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 8135.148748121993,
+        "R_bh": 588.7151213144703
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0015558552520705002,
+        "omega_p": 0.0011766873947571571
+      }
+    },
+    {
+      "Rp_bh": 93.31801927486504,
+      "Rp_over_rt": 0.1980668028894481,
+      "peak_energy_bh": 4.512929526515456e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.9999538142940115,
+      "peak_tau": 8711.554444015579,
+      "peak_R_over_rt": 1.3142725949886545,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0015559730876920517,
+        "omega_p": 0.0011765982828749082
+      }
+    },
+    {
+      "Rp_bh": 94.62890621168447,
+      "Rp_over_rt": 0.2008491506776132,
+      "peak_energy_bh": 4.312900840973276e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.9556323938284542,
+      "peak_tau": 8696.14902321146,
+      "peak_R_over_rt": 1.3106234757969073,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.001588874310738664,
+        "omega_p": 0.0011522341640253595
+      }
+    },
+    {
+      "Rp_bh": 100.60256507792822,
+      "Rp_over_rt": 0.21352819725814634,
+      "peak_energy_bh": 3.5315069426563192e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.7824947889761547,
+      "peak_tau": 8609.653671087028,
+      "peak_R_over_rt": 1.2923676928010288,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0017416761074547195,
+        "omega_p": 0.001051145649492469
+      }
+    },
+    {
+      "Rp_bh": 113.92775209335575,
+      "Rp_over_rt": 0.24181080773957778,
+      "peak_energy_bh": 2.3439488145422524e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.5193612140053047,
+      "peak_tau": 8380.794489617532,
+      "peak_R_over_rt": 1.2487891401799631,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0020989307279699913,
+        "omega_p": 0.0008722323413437625
+      }
+    },
+    {
+      "Rp_bh": 115.23844302598769,
+      "Rp_over_rt": 0.24459273951031052,
+      "peak_energy_bh": 2.256587720724432e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.5000041514873182,
+      "peak_tau": 8350.88718805663,
+      "peak_R_over_rt": 1.2437693237782164,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.00213525568040836,
+        "omega_p": 0.0008573939317777124
+      }
+    },
+    {
+      "Rp_bh": 115.24315447344091,
+      "Rp_over_rt": 0.24460273952254066,
+      "peak_energy_bh": 2.2562811496851617e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.4999362229104882,
+      "peak_tau": 8351.399324032493,
+      "peak_R_over_rt": 1.2438201744636208,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0021353866295190814,
+        "omega_p": 0.0008573413534898213
+      }
+    },
+    {
+      "Rp_bh": 115.42538783025248,
+      "Rp_over_rt": 0.2449895284690266,
+      "peak_energy_bh": 2.244463548168734e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.49731773404583207,
+      "peak_tau": 8347.832899208486,
+      "peak_R_over_rt": 1.243189312232343,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0021404536437449623,
+        "omega_p": 0.0008553118020219342
+      }
+    },
+    {
+      "Rp_bh": 122.90448074833354,
+      "Rp_over_rt": 0.26086384764455617,
+      "peak_energy_bh": 1.820199944921951e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.40331138942198613,
+      "peak_tau": 8183.037255821444,
+      "peak_R_over_rt": 1.2155305549185986,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.002351827083966296,
+        "omega_p": 0.0007784395696681409
+      }
+    },
+    {
+      "Rp_bh": 130.48768814634516,
+      "Rp_over_rt": 0.2769591490305376,
+      "peak_energy_bh": 1.4892792650680548e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.329987533132085,
+      "peak_tau": 7996.318667710846,
+      "peak_R_over_rt": 1.1858879860380633,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.002572812387866893,
+        "omega_p": 0.0007115774441276629
+      }
+    },
+    {
+      "Rp_bh": 200.1847383526943,
+      "Rp_over_rt": 0.42489062049196813,
+      "peak_energy_bh": 3.6708252653757763e-13,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.08133642912331357,
+      "peak_tau": 5607.757998378802,
+      "peak_R_over_rt": 0.878102289196035,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.004888777366738949,
+        "omega_p": 0.0003744812098894263
+      }
+    },
+    {
+      "Rp_bh": 307.10889309643346,
+      "Rp_over_rt": 0.6518363448688389,
+      "peak_energy_bh": 1.1980244144567813e-13,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.026545264574038,
+      "peak_tau": 36533.779823340126,
+      "peak_R_over_rt": 3.3284354283495348,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.009289501346574391,
+        "omega_p": 0.00019707788339492254
+      }
+    },
+    {
+      "Rp_bh": 471.1441691061723,
+      "Rp_over_rt": 1.0,
+      "peak_energy_bh": 4.270539919995225e-14,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.009462462591103888,
+      "peak_tau": 29503.645358985523,
+      "peak_R_over_rt": 2.697408075829412,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.017651618962055755,
+        "omega_p": 0.0001037159972189016
+      }
+    }
+  ],
+  "sensitivity": {
+    "0.5": {
+      "largest_observed_crossing": {
+        "root": 0.24459273951031052,
+        "bracket": [
+          0.1805320393820497,
+          0.2769591490305376
+        ]
+      }
+    },
+    "1.0": {
+      "largest_observed_crossing": {
+        "root": 0.1980668028894481,
+        "bracket": [
+          0.1805320393820497,
+          0.2769591490305376
+        ]
+      }
+    },
+    "2.0": {
+      "largest_observed_crossing": {
+        "root": 0.15954676719757438,
+        "bracket": [
+          0.11767734468251262,
+          0.1805320393820497
+        ]
+      }
+    }
+  },
+  "convergence": {
+    "baseline": {
+      "Rp_bh": 93.31801927486504,
+      "Rp_over_rt": 0.1980668028894481,
+      "peak_energy_bh": 4.512929526515456e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.9999538142940115,
+      "peak_tau": 8711.554444015579,
+      "peak_R_over_rt": 1.3142725949886545,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0015559730876920517,
+        "omega_p": 0.0011765982828749082
+      }
+    },
+    "half_step": {
+      "Rp_bh": 93.31801927486504,
+      "Rp_over_rt": 0.1980668028894481,
+      "peak_energy_bh": 4.512929565772367e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.9999538229923742,
+      "peak_tau": 8711.554444015579,
+      "peak_R_over_rt": 1.3142725949886545,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 38401,
+        "dkappa": 0.005,
+        "omega_max_dt": 0.0007779865438460259,
+        "omega_p": 0.0011765982828749082
+      }
+    },
+    "double_span": {
+      "Rp_bh": 93.31801927486504,
+      "Rp_over_rt": 0.1980668028894481,
+      "peak_energy_bh": 4.512056953964944e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 0.9997604737499135,
+      "peak_tau": 8711.554444015579,
+      "peak_R_over_rt": 1.3142725949886545,
+      "peak_at_window_edge": false,
+      "first_crossing": null,
+      "grid": {
+        "samples": 38401,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0015559730876920517,
+        "omega_p": 0.0011765982828749082
+      }
+    },
+    "half_step_relative_peak_difference": 8.698764379699792e-09,
+    "double_span_relative_peak_difference": 0.00019338686532869887,
+    "relative_tolerance": 0.001,
+    "passed": true,
+    "disrupting_bracket_sample": {
+      "Rp_over_rt": 0.19805680287954477,
+      "Rp_bh": 93.31330782850807,
+      "peak_energy_bh": 4.513669387650056e-12,
+      "threshold_energy_bh": 4.5131379689787766e-12,
+      "peak_ratio": 1.000117749263358,
+      "peak_tau": 8710.894708033637,
+      "peak_R_over_rt": 1.314206239906562,
+      "peak_at_window_edge": false,
+      "first_crossing": {
+        "tau": 8135.148748121993,
+        "R_bh": 588.7151213144703
+      },
+      "grid": {
+        "samples": 19201,
+        "dkappa": 0.01,
+        "omega_max_dt": 0.0015558552520705002,
+        "omega_p": 0.0011766873947571571
+      }
+    }
+  },
+  "warning": "Quadrupole-only, finite mode band; gamma is calibrated on main-sequence stars."
+}

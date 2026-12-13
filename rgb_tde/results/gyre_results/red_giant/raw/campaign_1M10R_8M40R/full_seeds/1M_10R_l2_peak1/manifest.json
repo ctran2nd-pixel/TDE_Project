@@ -1,0 +1,93 @@
+{
+  "created_utc": "2026-11-17T08:14:01.208041+00:00",
+  "purpose": "exploratory finite-band convergence pilot; not a complete tidal catalogue",
+  "model_source": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_10R/1M_10R.mesa",
+  "model_sha256": "be55d0df9cf41c45ba19092ac78f754effc47ae8d2de74061669d2921068df05",
+  "eos_source": "/home/zihanz/mesa_project/mesa/red_giant/models/1M_10R/pulse_extras.dat",
+  "eos_sha256": "51c15b429cb0833914f580af7387bdb66e287c7b6c6172626ca7714c1a1bc141",
+  "paired_points": 1491,
+  "output": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1",
+  "gyre_executable_source": "/home/zihanz/mesa/gyre/gyre/bin/gyre",
+  "gyre_directory": "/home/zihanz/mesa/gyre/gyre",
+  "sdk_root": "/home/zihanz/mesasdk",
+  "python": "/home/zihanz/anaconda3/bin/python3.9",
+  "python_version": "3.9.13 (main, Aug 25 2022, 23:26:10) \n[GCC 11.2.0]",
+  "expected_gyre_version": "7.2.1",
+  "frequency": {
+    "minimum": 1.8351722551691083,
+    "maximum": 1.8722464421422218,
+    "units": "NONE",
+    "grids": [
+      "LINEAR",
+      "INVERSE"
+    ]
+  },
+  "degrees": [
+    2
+  ],
+  "m": 0,
+  "diff_scheme": "COLLOC_GL6",
+  "matrix_type": "BAND",
+  "scout_p_isolated": false,
+  "summary_only": false,
+  "acceptance": {
+    "frequency_relative": 1e-05,
+    "frequency_local_gap_fraction": 0.01,
+    "eigenfunction_L2": 0.001,
+    "root_chi_provisional": 1e-08,
+    "root_n_iter_max": 20
+  },
+  "slurm": {
+    "partition": "typhon",
+    "cpus": 8,
+    "memory": "24G",
+    "walltime": "02:00:00"
+  },
+  "frozen_sha256": {
+    "frozen/input_model.mesa": "be55d0df9cf41c45ba19092ac78f754effc47ae8d2de74061669d2921068df05",
+    "frozen/pulse_extras.dat": "51c15b429cb0833914f580af7387bdb66e287c7b6c6172626ca7714c1a1bc141",
+    "frozen/gyre": "e8ef10480d45931036eb7d70a45dcbec58050384a1a5e0c4db01ed89017d3d1c",
+    "frozen/mode_campaign.py": "cc2d30c614a1029c3f4a8ab93cc00b1c6b554d5d34a3179ef0b5e4acf5c3db59",
+    "frozen/gyre_pipeline.py": "33edc1a5feb296ca97afcb984d201bed206e56d82cae0dfe500fd57f459202dc",
+    "frozen/lib/libgyre.so": "56780a5209309781f0f748d98d3b35e486236d9aeb06cc1a810c885d71ccd584",
+    "frozen/lib/libforum.so": "4ceb44a76203f19183946b5854fe240a94de8dad51c402c26232d0a5bd2f2e18"
+  },
+  "tasks": {
+    "l2_baseline": {
+      "degree": 2,
+      "pass": "baseline",
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/tasks/l2_baseline",
+      "n_freq": 1000,
+      "weights": [
+        20,
+        4,
+        20
+      ],
+      "inlist_sha256": "9579fb067ae43e2f683d6f1dd062bc5cd9ed947b77d417f7f0cf7eec32c4b31c"
+    },
+    "l2_dense_scan": {
+      "degree": 2,
+      "pass": "dense_scan",
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/tasks/l2_dense_scan",
+      "n_freq": 2000,
+      "weights": [
+        20,
+        4,
+        20
+      ],
+      "inlist_sha256": "39cbb3bc3598c12d22d3a0dc78e90e1b9900f32c4566a2e87709eba8a032fbaa"
+    },
+    "l2_dense_grid": {
+      "degree": 2,
+      "pass": "dense_grid",
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/tasks/l2_dense_grid",
+      "n_freq": 2000,
+      "weights": [
+        40,
+        8,
+        40
+      ],
+      "inlist_sha256": "c69176dddb3da05778329076700d34e43104c53f8607bac10d2835c655e7ad6e"
+    }
+  }
+}

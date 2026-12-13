@@ -1,0 +1,56 @@
+{
+  "star": "MAMS0p15Msun",
+  "mode_orders": [
+    0
+  ],
+  "stellar_fingerprint": "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+  "provenance": {
+    "calibration_status": "assumed nonlinear EOS completion of MESA linear data",
+    "eos_adiabatic_derivative_in_source": false,
+    "eos_closure": "fixed Gamma1 per material element, both first and second adiabatic density derivatives zero",
+    "interpolation": "shape-preserving cubic on normalized radius",
+    "maximum_scaled_density_mismatch": 6.558181918505972e-16,
+    "omitted_modes_integrated_out": false,
+    "quartic_gravity_angular_points": 96,
+    "quartic_gravity_method": "analytic common-orientation average and relative-angle Gaussian quadrature",
+    "retained_subspace": "one complete radial l=2 multiplet, direct Galerkin restriction",
+    "thermodynamics_sha256": "32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06",
+    "thermodynamics_source": "PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa"
+  },
+  "beta": [
+    [
+      0.9961138331688193
+    ]
+  ],
+  "kappa": [
+    [
+      [
+        -6208.936498366108
+      ]
+    ]
+  ],
+  "quartic_convention": "V4=K0000*(sum_a u_a^2)^2/24 for one radial multiplet",
+  "intrinsic_polynomial_coercive": true,
+  "boundedness_scope": "retained stellar polynomial only, fixed separation excludes orbital collision",
+  "calibration_limit": "a positive matched quartic does not validate large material strain",
+  "kappa_pressure": [
+    [
+      [
+        -5986.790687515542
+      ]
+    ]
+  ],
+  "kappa_gravity": [
+    [
+      [
+        -222.14581085056608
+      ]
+    ]
+  ],
+  "quartic_K0000_pressure": 749535.7733715158,
+  "quartic_K0000_gravity": -31016.749529744822,
+  "quartic_K0000_total": 718519.023841771,
+  "isolated_kappa_squared_over_omega_squared_K0000": 1.0827092124307818,
+  "isolated_origin_unique_global_minimum_certified": true,
+  "isolated_no_extra_stationary_points_certified": true
+}

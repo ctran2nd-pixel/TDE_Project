@@ -1,0 +1,355 @@
+{
+  "audit": 63,
+  "pass": true,
+  "staging_directory": "/tmp/pertde-audit63-edx05a1i",
+  "archive_path": "/tmp/pertde-audit63-edx05a1i/PerTDE-binary-stage.zip",
+  "archive_bytes": 13501896,
+  "archive_file_count": 41,
+  "versions": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "pillow": "12.3.0"
+    },
+    "hdf_modules_imported": [],
+    "module_path": "/tmp/pertde-audit63-edx05a1i/extracted/PerTDE-binary/binary_tides.py"
+  },
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "commands": [
+    {
+      "label": "versions",
+      "arguments": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import json,sys,importlib.metadata as m; import binary_tides; print(json.dumps({'python':sys.version, 'packages':{x:m.version(x) for x in ['numpy','scipy','matplotlib','pillow']},'hdf_modules_imported':[x for x in sys.modules if x.split('.')[0] in ['h5py','pygyre']], 'module_path':binary_tides.__file__}))"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.4179580479976721,
+      "log": "63_versions.log"
+    },
+    {
+      "label": "tests",
+      "arguments": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.654661775995919,
+      "log": "63_tests.log"
+    },
+    {
+      "label": "examples",
+      "arguments": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "run_examples.py",
+        "--case",
+        "all"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 8.278266942994378,
+      "log": "63_examples.log"
+    },
+    {
+      "label": "figures",
+      "arguments": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "make_figures.py",
+        "--case",
+        "all"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 2.789122412003053,
+      "log": "63_figures.log"
+    },
+    {
+      "label": "report",
+      "arguments": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "make_report.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.6803549269970972,
+      "log": "63_report.log"
+    }
+  ],
+  "numerical_comparison_tolerance": {
+    "relative": 1e-10,
+    "absolute": 1e-14
+  },
+  "comparisons": {
+    "binary": {
+      "E_orb_initial": {
+        "reference": -0.01012822455967714,
+        "reproduced": -0.01012822455967714,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "E_orb_final": {
+        "reference": -0.010134198394354128,
+        "reproduced": -0.010134198394354128,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "E_modes_final": {
+        "reference": [
+          2.650818313776849e-06,
+          2.650818313776849e-06
+        ],
+        "reproduced": [
+          2.650818313776849e-06,
+          2.650818313776849e-06
+        ],
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "E_interaction_final": {
+        "reference": 5.712768900298707e-07,
+        "reproduced": 5.712768900298707e-07,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "duration_seconds": {
+        "reference": 171125.69184850398,
+        "reproduced": 171125.69184850398,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "pericenter_radii_rsun": {
+        "reference": [
+          0.665576653248721,
+          0.665588784090936,
+          0.6656117944697404,
+          0.6656434525218955,
+          0.6656809843913489,
+          0.6657215330373142,
+          0.6657625169905267,
+          0.6658018353988007
+        ],
+        "reproduced": [
+          0.665576653248721,
+          0.665588784090936,
+          0.6656117944697404,
+          0.6656434525218955,
+          0.6656809843913489,
+          0.6657215330373142,
+          0.6657625169905267,
+          0.6658018353988007
+        ],
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "pericenter_times": {
+        "reference": [
+          6.718088557372275,
+          20.153990319681004,
+          33.58909199905209,
+          47.02294172959207,
+          60.45519397932369,
+          73.88562557672797,
+          87.31413511331431,
+          100.74072998550248
+        ],
+        "reproduced": [
+          6.718088557372275,
+          20.153990319681004,
+          33.58909199905209,
+          47.02294172959207,
+          60.45519397932369,
+          73.88562557672797,
+          87.31413511331431,
+          100.74072998550248
+        ],
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "mean_apsidal_advance_degrees": {
+        "reference": 0.7198502942356563,
+        "reproduced": 0.7198502942356563,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "orbital_energy_always_negative": {
+        "reference": true,
+        "reproduced": true,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      }
+    },
+    "capture": {
+      "E_orb_initial": {
+        "reference": 1.2153869471612753e-05,
+        "reproduced": 1.2153869471612753e-05,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "E_orb_final": {
+        "reference": -6.476418381787252e-05,
+        "reproduced": -6.476418381787252e-05,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "E_modes_final": {
+        "reference": [
+          3.8454488075778085e-05,
+          3.8454488075778085e-05
+        ],
+        "reproduced": [
+          3.8454488075778085e-05,
+          3.8454488075778085e-05
+        ],
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "E_interaction_final": {
+        "reference": 9.077137783306172e-09,
+        "reproduced": 9.077137783306172e-09,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "duration_seconds": {
+        "reference": 109296.40355004062,
+        "reproduced": 109296.40355004062,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "pericenter_radii_rsun": {
+        "reference": [
+          0.5546385788429795
+        ],
+        "reproduced": [
+          0.5546385788429795
+        ],
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "pericenter_times": {
+        "reference": [
+          34.097483622813414
+        ],
+        "reproduced": [
+          34.097483622813414
+        ],
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "outgoing_interaction_phase_bound": {
+        "reference": 1.531166599049897e-08,
+        "reproduced": 1.531166599049897e-08,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "endpoint_orbital_energy_upper_bound": {
+        "reference": -6.473979501096199e-05,
+        "reproduced": -6.473979501096199e-05,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "first_pass_capture": {
+        "reference": true,
+        "reproduced": true,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "endpoint_phase_robust_binding": {
+        "reference": true,
+        "reproduced": true,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      },
+      "permanent_capture_established": {
+        "reference": false,
+        "reproduced": false,
+        "max_absolute_difference": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "outputs": {
+    "results/binary.npz": {
+      "exists": true,
+      "bytes": 3439455,
+      "sha256": "00e49f03c0e3647e457be9c6cabe0f246b1c9d50a1699e1a64e4e2c2e07bfe83"
+    },
+    "results/binary.json": {
+      "exists": true,
+      "bytes": 2920,
+      "sha256": "ca00c9c099718a9eb19bd9a6cdc3d00c4cd230fae5156434673c3e3b01b8e763"
+    },
+    "results/binary_point_mass.npz": {
+      "exists": true,
+      "bytes": 95725,
+      "sha256": "506480bfcda84506bfcf98d39802db2d399d3472b15b06800ff08835007ee0c3"
+    },
+    "results/binary_point_mass.json": {
+      "exists": true,
+      "bytes": 2207,
+      "sha256": "56fbb97ca24fa0d1a81bf9f8b9dbe78be9266b40082677ba15f7467afce4f5dd"
+    },
+    "results/capture.npz": {
+      "exists": true,
+      "bytes": 2555451,
+      "sha256": "eeae9d8a161039d81bc775f37dc38629cea511d23de42fcadb5fe8685dfd825a"
+    },
+    "results/capture.json": {
+      "exists": true,
+      "bytes": 3327,
+      "sha256": "5f3c4c939109ffada1c8a1f154301bd8960a4d20402eafb5005f9dd5a4910ae6"
+    },
+    "results/capture_point_mass.npz": {
+      "exists": true,
+      "bytes": 140845,
+      "sha256": "204180d2e9f52329168156503cbbededa50cb9e24addb625abf8a00d1d324c2c"
+    },
+    "results/capture_point_mass.json": {
+      "exists": true,
+      "bytes": 1719,
+      "sha256": "3a6246b95142c2b995d47228de2342fa9db7ceafd17c8ce00ab9d45c94d0542f"
+    },
+    "results/summary.json": {
+      "exists": true,
+      "bytes": 6747,
+      "sha256": "1e82556dae16f01368db37836e8a8bc11921138ef3399af40585b160900645a2"
+    },
+    "results/binary_overview.png": {
+      "exists": true,
+      "bytes": 590574,
+      "sha256": "262375780abe1536b2da3b7c6329b9674bf9c2c30be92a9fdd2777cfb02d36a1"
+    },
+    "results/binary_overview.pdf": {
+      "exists": true,
+      "bytes": 151654,
+      "sha256": "22f98a6df981fa86d1043d6e2d97ce36c3559e11563923550cab924f4b98579f"
+    },
+    "results/capture_overview.png": {
+      "exists": true,
+      "bytes": 521814,
+      "sha256": "78537f95a3d453f47b084fcfd8b7869efcf6b3ec2d1d0c48f689f33672ad9293"
+    },
+    "results/capture_overview.pdf": {
+      "exists": true,
+      "bytes": 95293,
+      "sha256": "fc9c41a97ef019a03f2df1044975ddc7410d13b07eea219ca04db4323162a35e"
+    },
+    "report.html": {
+      "exists": true,
+      "bytes": 1588941,
+      "sha256": "d8a5681068787de5f3a4509e474376ede1285ba83301f8c55b1a10211bc92015"
+    }
+  },
+  "source_changes_during_reproduction": [],
+  "report_external_script_or_stylesheet_dependencies": [],
+  "network_or_installation_commands": [],
+  "limitations": [
+    "One installed Python and dependency environment was tested.",
+    "GIF generation was intentionally not repeated.",
+    "Generated PNG/PDF and HTML presence are checked here, earlier visualization audits inspect rendering.",
+    "The staging archive excludes generated results and audit material, and is not the final delivery archive."
+  ]
+}

@@ -1,0 +1,2288 @@
+--- before/README.md
++++ after/README.md
+@@ -5,10 +5,29 @@
+ 
+ The code evolves the relative orbit and both stars' quadrupole modes from a
+ common Hamiltonian, including tidal backreaction on the orbit. The original
+-linear solver and a leading weak nonlinear extension are both available.
++linear solver and weak nonlinear extensions through cubic or quartic stellar
++potential energy are available.
+ 
+ ## Nonlinear tides
+ 
++For the quartic extension, start with `docs/quartic-quickstart.md` and
++`docs/quartic-theory.md`.
++The matched example retains all five components of one f-mode multiplet per
++star and includes both pressure and perturbed self-gravity at fourth order.
++The evolution also accepts externally supplied general multi-mode quartic
++tensors. The bundled eleven-radial-mode coefficient file remains cubic.
++
++```bash
++python -m examples.quartic_comparison --case all --refine
++python plot_quartic_comparison.py
++```
++
++Quartic coefficients are matched to stellar eigenfunctions and explicit EOS
++data. A positive quartic potential is checked where it can be certified.
++Fourth order alone does not guarantee boundedness, and a bounded polynomial
++does not extend a weak-deformation model to disruption or mass loss.
++
++The cubic implementation remains available for comparisons.
+ Start with `docs/nonlinear-quickstart.md` and `docs/nonlinear-theory.md`.
+ The extension includes the intrinsic cubic pressure/self-gravity potential,
+ the quadratic physical mass quadrupole, its tidal forcing, and consistent
+@@ -28,7 +47,9 @@
+ 
+ `results/nonlinear/` contains the new paired runs. Existing files directly in
+ `results/`, the older reports, videos, and numbered 64-task audits describe the
+-historical linear model. The five current reviews are in `audits/nonlinear/`.
++historical linear model. The five cubic reviews are in `audits/nonlinear/`.
++The quartic audit is in `audits/quartic.md`, and the new runs are in
++`results/quartic/`.
+ 
+ ## Run
+ 
+@@ -146,6 +167,10 @@
+ and point-mass trajectories with frozen samples from the original outputs.
+ These tests use temporary directories and preserve `results/`.
+ 
++The final quartic suite passes 78 tests, comprising all 58 tests in the cubic
++package and 20 new checks. The complete run is recorded in
++`audits/quartic-test-log.txt`.
++
+ `docs/trajectory-comparison.json` records the full-array comparison performed
+ during this refactor. In that environment all four trajectories' saved time,
+ state, and diagnostic arrays were bitwise identical to the pre-refactor data.
+@@ -161,7 +186,8 @@
+ to `binary_tides.py` refer to the pre-refactor implementation.
+ 
+ The stellar backgrounds are spherical and nonrotating. Dynamics are Newtonian
+-and undamped at monopole--quadrupole interstellar order. The nonlinear option
+-is a small-strain cubic truncation. It does not model daughter-mode saturation,
+-mass loss, or permanent capture. See `THEORY.md` for the linear baseline and
+-`docs/nonlinear-theory.md` for the extension.
++and undamped at monopole--quadrupole interstellar order. The nonlinear options
++are small-strain truncations in the retained l=2 subspace. They do not include
++the full l=0 and l=4 daughter response, mass loss, or permanent capture.
++See `THEORY.md` for the linear baseline, `docs/nonlinear-theory.md` for cubic
++terms and `docs/quartic-theory.md` for fourth-order matching and boundedness.
+--- before/binary_tides/diagnostics.py
++++ after/binary_tides/diagnostics.py
+@@ -74,12 +74,17 @@
+     )
+     harmonic_energy_per_star = energy_per_star.copy()
+     cubic_energy_per_star = np.zeros_like(energy_per_star)
++    quartic_energy_per_star = np.zeros_like(energy_per_star)
+     if system.nonlinear is not None:
+         cubic_energy_per_star = np.column_stack([
+-            coefficients.intrinsic_energy(u[:, system.owner == index])
++            coefficients.cubic_energy(u[:, system.owner == index])
+             for index, coefficients in enumerate(system.nonlinear)
+         ])
+-        energy_per_star += cubic_energy_per_star
++        quartic_energy_per_star = np.column_stack([
++            coefficients.quartic_energy(u[:, system.owner == index])
++            for index, coefficients in enumerate(system.nonlinear)
++        ])
++        energy_per_star += cubic_energy_per_star + quartic_energy_per_star
+ 
+     # Q_A,a = sum_n c_An u_An,a, with arrays shaped (time, star, component).
+     quadrupole_components = np.stack(
+@@ -156,4 +161,5 @@
+     if system.nonlinear is not None:
+         result["E_modes_harmonic"] = harmonic_energy_per_star
+         result["E_modes_cubic"] = cubic_energy_per_star
++        result["E_modes_quartic"] = quartic_energy_per_star
+     return result
+--- before/binary_tides/initial_conditions.py
++++ after/binary_tides/initial_conditions.py
+@@ -15,7 +15,9 @@
+     """Prepare y = (R,V,u,p) from two Cartesian vectors.
+ 
+     zero      sets u = p = 0 at the initial time.
+-    adiabatic sets u = -c E/(2 omega**2), p = -c Edot/(2 omega**2).
++    adiabatic follows the stable instantaneous equilibrium and its time
++              derivative. In the linear limit this gives
++              u = -c E/(2 omega**2), p = -c Edot/(2 omega**2).
+ 
+     These choices affect only initialization. Evolution always uses rhs().
+     """
+@@ -56,8 +58,8 @@
+         / system.omega[:, None] ** 2
+     )
+     if system.nonlinear is not None and system.n_modes:
+-        # Continue from the weak-field linear equilibrium. Its Hessian must
+-        # remain positive for this instantaneous adiabatic preparation.
++        # Start from the weak-field linear equilibrium. The full cubic and
++        # quartic Hessian must remain positive for adiabatic preparation.
+         solution = root(
+             lambda flat: -system.mode_acceleration(position, flat.reshape(u.shape)).ravel(),
+             u.ravel(),
+--- before/binary_tides/integrate.py
++++ after/binary_tides/integrate.py
+@@ -139,19 +139,36 @@
+         ],
+     }
+     if system.nonlinear is not None:
+-        metadata["tidal_model"] = "leading weak nonlinear quadrupole modes"
++        has_quartic = any(c.has_quartic for c in system.nonlinear)
++        metadata["tidal_model"] = (
++            "weak nonlinear quadrupole modes through quartic stellar energy"
++            if has_quartic else "leading weak nonlinear quadrupole modes"
++        )
++        metadata["stellar_potential_orders"] = [
++            4 if c.has_quartic else (3 if np.any(c.kappa) else 2)
++            for c in system.nonlinear
++        ]
+         metadata["nonlinear_coefficient_provenance"] = [c.provenance for c in system.nonlinear]
+         metadata["nonlinear_stellar_fingerprints"] = [c.fingerprint for c in system.nonlinear]
+         metadata["multipole_truncation"] = "monopole-quadrupole"
+         metadata["nonlinear_domain"] = (
+-            "Cubic internal potential and quadratic physical mass quadrupole. "
+-            "Requires small material strain. No saturation, dissipation, or disruption model."
++            "Cubic and optional quartic internal potential with quadratic physical mass quadrupole. "
++            "Requires small material strain and controlled truncation. "
++            "A positive quartic form does not validate large displacement. "
++            "No dissipation or disruption model."
+         )
+         harmonic = diagnostics["E_modes_harmonic"]
+         cubic = diagnostics["E_modes_cubic"]
+         metadata["max_cubic_to_harmonic_energy_ratio"] = np.max(
+             np.abs(cubic) / np.maximum(harmonic, 1e-30), axis=0
+         ).tolist()
++        quartic = diagnostics["E_modes_quartic"]
++        metadata["max_quartic_to_harmonic_energy_ratio"] = np.max(
++            np.abs(quartic) / np.maximum(harmonic, 1e-30), axis=0
++        ).tolist()
++        metadata["stellar_polynomial_boundedness"] = [
++            c.boundedness_report() for c in system.nonlinear
++        ]
+     return metadata
+ 
+ 
+--- before/binary_tides/nonlinear.py
++++ after/binary_tides/nonlinear.py
+@@ -1,9 +1,10 @@
+-"""Leading nonlinear couplings for the retained quadrupole mode multiplets.
++"""Cubic and quartic couplings for retained quadrupole mode multiplets.
+ 
+ Each radial mode has a canonical STF tensor ``U_n = u[n,a] BASIS[a]``.
+ Its kinetic energy is ``dot(U_n):dot(U_n)/2``.  This module uses
+ 
+     V_3 = (1/6) sum_nmp kappa[n,m,p] tr(U_n U_m U_p)
++    V_4 = (1/24) sum_ijkl quartic[i,j,k,l] u_i u_j u_k u_l
+     Q_2 = sum_nm beta[n,m] STF(U_n U_m)
+     V_tide,2 = (1/2) E:Q_2.
+ 
+@@ -13,9 +14,13 @@
+ conservation.  The intrinsic cubic kappa requires an independent stellar
+ fluid calculation or explicitly specified model coefficients.
+ 
+-These terms give the leading weakly nonlinear, quadrupole-only truncation.
+-They do not provide higher-angular-degree daughter modes, quartic fluid
+-couplings, dissipation or a nonlinear disruption prescription.
++The indices of ``quartic`` flatten ``u[n,a]`` in C order.  Keeping all five
++STF components allows distinct angular channels between radial multiplets.
++An optional quartic tensor extends the material-energy expansion to fourth
++order.  The physical Newtonian mass quadrupole remains exactly quadratic in
++material displacement.  These terms do not supply other angular degrees,
++dissipation or a nonlinear disruption prescription.  Quartic matching does
++not by itself guarantee a potential bounded below.
+ """
+ 
+ from __future__ import annotations
+@@ -31,7 +36,39 @@
+ 
+ 
+ CONVENTION = "canonical-unit-inertia-unit-STF-kappa-trace-1over6-beta-Q2-v1"
+-ARCHIVE_VERSION = 1
++QUARTIC_CONVENTION = "canonical-unit-inertia-flatten-n-STF-component-quartic-1over24-v1"
++ARCHIVE_VERSION = 2
++
++
++def _rotation_generators():
++    """Infinitesimal rotations of the unit-normalized STF components."""
++    result = []
++    for axis in np.eye(3):
++        x, y, z = axis
++        generator = np.array([[0., -z, y], [z, 0., -x], [-y, x, 0.]])
++        commutator = generator @ BASIS - BASIS @ generator
++        result.append(np.einsum("aij,bij->ab", BASIS, commutator))
++    return np.asarray(result)
++
++
++_ROTATIONS = _rotation_generators()
++_TRIPLE = np.einsum("aij,bjk,cki->abc", BASIS, BASIS, BASIS)
++
++
++def _quartic_rotation_residual(quartic, count):
++    """Maximum infinitesimal SO(3) violation in a fourth derivative tensor."""
++    if not quartic.size:
++        return 0.0
++    shaped = quartic.reshape((count, 5) * 4)
++    residual = 0.0
++    for generator in _ROTATIONS:
++        variation = np.zeros_like(shaped)
++        for axis in (1, 3, 5, 7):
++            moved = np.moveaxis(shaped, axis, -1)
++            rotated = np.einsum("...b,ba->...a", moved, generator)
++            variation += np.moveaxis(rotated, -1, axis)
++        residual = max(residual, float(np.max(np.abs(variation))))
++    return residual
+ 
+ 
+ def _trapezoid(values, coordinate, axis=-1):
+@@ -118,6 +155,7 @@
+     beta: np.ndarray
+     fingerprint: str
+     provenance: str = ""
++    quartic: np.ndarray | None = None
+ 
+     def __post_init__(self):
+         for name in ("kappa", "beta"):
+@@ -141,6 +179,26 @@
+         ):
+             if not np.allclose(value, transpose, rtol=1e-12, atol=0):
+                 raise ValueError("kappa and beta must be symmetric in their radial indices")
++        if self.quartic is not None:
++            if np.iscomplexobj(self.quartic):
++                raise ValueError("Quartic coefficients must be real")
++            quartic = np.array(self.quartic, dtype=float, copy=True)
++            if quartic.shape != (5 * count,) * 4:
++                raise ValueError("quartic must have shape (5*n_modes,)*4")
++            if not np.all(np.isfinite(quartic)):
++                raise ValueError("Quartic coefficients must be finite")
++            scale = float(np.max(np.abs(quartic))) if quartic.size else 0.0
++            for axis in range(3):
++                if not np.allclose(
++                    quartic, quartic.swapaxes(axis, axis + 1),
++                    rtol=1e-12, atol=1e-14 * scale,
++                ):
++                    raise ValueError("quartic must be fully permutation symmetric")
++            if scale and _quartic_rotation_residual(quartic, count) > 1e-9 * scale:
++                raise ValueError("quartic must be rotationally invariant in the STF components")
++            quartic.setflags(write=False)
++            object.__setattr__(self, "quartic", quartic)
++        object.__setattr__(self, "_has_quartic", self.quartic is not None and bool(np.any(self.quartic)))
+         if (
+             not isinstance(self.fingerprint, str)
+             or len(self.fingerprint) != 64
+@@ -158,20 +216,26 @@
+ 
+     @property
+     def is_zero(self) -> bool:
+-        return not np.any(self.kappa) and not np.any(self.beta)
++        return not np.any(self.kappa) and not np.any(self.beta) and not self.has_quartic
++
++    @property
++    def has_quartic(self) -> bool:
++        """Whether a nonzero fourth-order material potential is present."""
++        return self._has_quartic
+ 
+     @classmethod
+-    def from_star(cls, star: Star, kappa, beta=None, *, provenance=""):
+-        """Bind explicit kappa to a star and compute beta unless supplied.
++    def from_star(cls, star: Star, kappa, beta=None, *, quartic=None, provenance=""):
++        """Bind cubic and optional quartic coefficients to this exact star.
+ 
+         Set kappa explicitly to zero for a model retaining only nonlinear
+         tidal driving and the physical quadrupole correction.  Such a model
+-        is not a complete intrinsic fluid response.
++        is not a complete intrinsic fluid response.  Quartic tensors use
++        flattened canonical indices and include no 1/24 symmetry factor.
+         """
+         fingerprint = stellar_fingerprint(star)
+         if beta is None:
+             beta = quadratic_quadrupole_from_star(star)
+-        coefficients = cls(kappa, beta, fingerprint, provenance)
++        coefficients = cls(kappa, beta, fingerprint, provenance, quartic)
+         coefficients.validate_for_star(star)
+         return coefficients
+ 
+@@ -205,6 +269,8 @@
+                 provenance=np.asarray(self.provenance),
+                 kappa=self.kappa,
+                 beta=self.beta,
++                quartic_convention=np.asarray(QUARTIC_CONVENTION),
++                quartic=np.empty((0,)) if self.quartic is None else self.quartic,
+             )
+         return path
+ 
+@@ -217,16 +283,29 @@
+             }
+             if not required.issubset(data.files):
+                 raise ValueError("Nonlinear archive is missing required metadata or coefficients")
+-            if data["archive_version"].shape != () or data["archive_version"].item() != ARCHIVE_VERSION:
++            if data["archive_version"].shape != () or data["archive_version"].item() not in (1, 2):
+                 raise ValueError("Unsupported nonlinear coupling archive version")
++            version = int(data["archive_version"].item())
+             for name in ("convention", "fingerprint", "provenance"):
+                 if data[name].shape != () or data[name].dtype.kind != "U":
+                     raise ValueError(f"Nonlinear archive {name} must be scalar Unicode text")
+             if data["convention"].item() != CONVENTION:
+                 raise ValueError("Nonlinear coefficient normalization convention does not match")
++            quartic = None
++            if version == 2:
++                if not {"quartic", "quartic_convention"}.issubset(data.files):
++                    raise ValueError("Version 2 archive is missing quartic metadata or coefficients")
++                if (
++                    data["quartic_convention"].shape != ()
++                    or data["quartic_convention"].dtype.kind != "U"
++                    or data["quartic_convention"].item() != QUARTIC_CONVENTION
++                ):
++                    raise ValueError("Quartic coefficient normalization convention does not match")
++                if data["quartic"].shape != (0,):
++                    quartic = data["quartic"]
+             result = cls(
+                 data["kappa"], data["beta"], data["fingerprint"].item(),
+-                data["provenance"].item(),
++                data["provenance"].item(), quartic,
+             )
+         result.validate_for_star(star)
+         return result
+@@ -241,7 +320,7 @@
+             raise ValueError("Canonical mode coordinates must be finite")
+         return value
+ 
+-    def intrinsic_gradient(self, u) -> np.ndarray:
++    def cubic_gradient(self, u) -> np.ndarray:
+         """Return dV_3/du, with the same (..., n_modes, 5) shape as u."""
+         u = self._coordinates(u)
+         if not np.any(self.kappa):
+@@ -252,11 +331,145 @@
+         )
+         return np.einsum("...nij,aij->...na", gradient, BASIS)
+ 
++    def cubic_energy(self, u):
++        """Return V_3, using Euler's identity for the cubic homogeneous potential."""
++        u = self._coordinates(u)
++        value = np.sum(u * self.cubic_gradient(u), axis=(-2, -1)) / 3
++        return float(value) if value.ndim == 0 else value
++
++    def quartic_gradient(self, u) -> np.ndarray:
++        """Return dV_4/du = K_ijkl u_j u_k u_l / 6."""
++        u = self._coordinates(u)
++        if not self.has_quartic:
++            return np.zeros_like(u)
++        flat = u.reshape(u.shape[:-2] + (5 * self.n_modes,))
++        gradient = np.einsum(
++            "ijkl,...j,...k,...l->...i", self.quartic, flat, flat, flat,
++            optimize=True,
++        ) / 6
++        return gradient.reshape(u.shape)
++
++    def quartic_energy(self, u):
++        """Return V_4 = K_ijkl u_i u_j u_k u_l / 24."""
++        u = self._coordinates(u)
++        value = np.sum(u * self.quartic_gradient(u), axis=(-2, -1)) / 4
++        return float(value) if value.ndim == 0 else value
++
++    def quartic_hessian(self, u) -> np.ndarray:
++        """Return d²V_4/du_i du_j = K_ijkl u_k u_l / 2."""
++        u = self._coordinates(u)
++        size = 5 * self.n_modes
++        if not self.has_quartic:
++            return np.zeros(u.shape[:-2] + (size, size))
++        flat = u.reshape(u.shape[:-2] + (size,))
++        return np.einsum(
++            "ijkl,...k,...l->...ij", self.quartic, flat, flat, optimize=True,
++        ) / 2
++
++    def intrinsic_gradient(self, u) -> np.ndarray:
++        """Return d(V_3 + V_4)/du in canonical coordinates."""
++        return self.cubic_gradient(u) + self.quartic_gradient(u)
++
+     def intrinsic_energy(self, u):
+-        """Return V_3, using Euler's identity for the cubic homogeneous potential."""
+-        u = self._coordinates(u)
+-        value = np.sum(u * self.intrinsic_gradient(u), axis=(-2, -1)) / 3
+-        return float(value) if value.ndim == 0 else value
++        """Return V_3 + V_4 without mixing their Euler symmetry factors."""
++        return self.cubic_energy(u) + self.quartic_energy(u)
++
++    def intrinsic_hessian(self, u) -> np.ndarray:
++        """Return d²(V_3 + V_4)/du² with flattened final component axes."""
++        u = self._coordinates(u)
++        size = 5 * self.n_modes
++        cubic = np.einsum(
++            "nmp,...pc,abc->...namb", self.kappa, u, _TRIPLE, optimize=True,
++        ).reshape(u.shape[:-2] + (size, size))
++        return cubic + self.quartic_hessian(u)
++
++    def boundedness_report(self, *, random_samples=128, max_pair_dimension=400):
++        """Assess the isolated stellar polynomial without replacing coefficients.
++
++        For one radial multiplet, SO(3) invariance gives V4 = K0000 |u|⁴/24
++        and its sign is decisive.  For several multiplets, a positive
++        eigenvalue lower bound on the symmetric-pair matrix is sufficient
++        for strict positivity of V4.  A negative evaluated quartic ray is
++        sufficient to prove unboundedness.  Positive directional samples
++        alone remain inconclusive.  The full binary's r -> 0 point-mass
++        singularity and the validity of the displacement expansion are
++        separate issues.
++        """
++        if (
++            not isinstance(random_samples, (int, np.integer)) or random_samples < 0
++            or not isinstance(max_pair_dimension, (int, np.integer))
++            or max_pair_dimension < 0
++        ):
++            raise ValueError("Boundedness sampling and matrix limits must be nonnegative integers")
++        report = {"scope": "isolated_stellar_polynomial"}
++        size = 5 * self.n_modes
++        if size == 0:
++            return dict(report, status="empty_modes", method="no_retained_coordinates")
++        if not self.has_quartic:
++            if np.any(self.kappa):
++                return dict(report, status="unbounded_cubic", method="nonzero_odd_cubic")
++            return dict(report, status="harmonic_only", method="positive_harmonic_frequencies")
++
++        scale = float(np.max(np.abs(self.quartic)))
++        tolerance = 1e-11 * scale
++        if self.n_modes == 1:
++            coefficient = float(self.quartic[0, 0, 0, 0])
++            identity = np.eye(5)
++            invariant = coefficient / 3 * (
++                np.einsum("ij,kl->ijkl", identity, identity)
++                + np.einsum("ik,jl->ijkl", identity, identity)
++                + np.einsum("il,jk->ijkl", identity, identity)
++            )
++            residual = float(np.max(np.abs(self.quartic - invariant)))
++            # The finite residual comes from numerical matching.  This
++            # bound covers every unit vector, since sum_i |u_i| <= sqrt(5).
++            error_bound = 25 * residual
++            report.update(
++                method="single_multiplet_invariant",
++                quartic_invariant_coefficient=coefficient / 24,
++                quartic_invariant_residual_bound=error_bound / 24,
++            )
++            if coefficient - error_bound > tolerance:
++                return dict(report, status="strictly_positive_quartic")
++            if coefficient < -tolerance:
++                return dict(
++                    report, status="unbounded_quartic",
++                    quartic_direction_coefficient=coefficient / 24,
++                    negative_direction=[1., 0., 0., 0., 0.],
++                )
++
++        row, column = np.triu_indices(size)
++        pair_dimension = len(row)
++        report["quartic_pair_dimension"] = pair_dimension
++        if pair_dimension <= max_pair_dimension:
++            weight = np.where(row == column, 1.0, np.sqrt(2.0))
++            matrix = self.quartic[
++                row[:, None], column[:, None], row[None, :], column[None, :]
++            ] * weight[:, None] * weight[None, :]
++            eigenvalue = float(np.linalg.eigvalsh(matrix)[0])
++            report["quartic_pair_min_eigenvalue"] = eigenvalue
++            if eigenvalue > tolerance * max(1, pair_dimension):
++                return dict(
++                    report, status="strictly_positive_quartic",
++                    method="positive_symmetric_pair_matrix",
++                )
++
++        rng = np.random.default_rng(0)
++        directions = np.concatenate((np.eye(size), rng.normal(size=(random_samples, size))))
++        directions /= np.linalg.norm(directions, axis=1)[:, None]
++        values = np.asarray([
++            np.einsum("ijkl,i,j,k,l", self.quartic, d, d, d, d, optimize=True)
++            for d in directions
++        ])
++        index = int(np.argmin(values))
++        report["quartic_direction_coefficient"] = float(values[index] / 24)
++        report["evaluated_directions"] = len(directions)
++        if values[index] < -tolerance:
++            return dict(
++                report, status="unbounded_quartic", method="negative_quartic_ray",
++                negative_direction=directions[index].tolist(),
++            )
++        return dict(report, status="inconclusive", method="no_negative_ray_found")
+ 
+     def quadrupole(self, u) -> np.ndarray:
+         """Return only Q_2, with tensor shape (..., 3, 3)."""
+--- before/binary_tides/quartic_matching.py
++++ after/binary_tides/quartic_matching.py
+@@ -0,0 +1,256 @@
++"""Fourth variations of a Newtonian stellar material-coordinate energy.
++
++The matched archive path currently retains one complete radial l=2 multiplet.
++Its five real angular components are all kept. General multi-radial quartic
++vertices have additional angular invariants and are deliberately not inferred
++from the single-multiplet coefficient. Low-level density and pair kernels are
++valid for any supplied displacement field.
++"""
++
++from __future__ import annotations
++
++import json
++
++import numpy as np
++from scipy.integrate import trapezoid
++
++from .matching import canonical_eigenfunctions, load_thermodynamics, match_couplings
++from .nonlinear import NonlinearCouplings
++from .nonlinear_gravity import _prepare_profiles
++from .nonlinear_pressure import _eos_profile, _real_array
++from .tensors import BASIS
++
++
++def quartic_pressure_density(gradient, pressure, gamma1, dgamma1_dlnrho,
++                            d2gamma1_dlnrho2):
++    """Return the homogeneous degree-four internal-energy density U4.
++
++    ``gradient[...,i,j] = partial_j xi_i``. Thermodynamic inputs broadcast
++    against its leading axes. Both adiabatic derivatives are explicit inputs.
++    This is U4 itself, not the fourth derivative K = 24 U4 for one direction.
++    """
++    A = _real_array(gradient, "gradient")
++    if A.shape[-2:] != (3, 3):
++        raise ValueError("gradient must have final shape (3,3)")
++    p = _real_array(pressure, "pressure")
++    g = _real_array(gamma1, "gamma1")
++    gp = _real_array(dgamma1_dlnrho, "dgamma1_dlnrho")
++    gpp = _real_array(d2gamma1_dlnrho2, "d2gamma1_dlnrho2")
++    if np.any(p < 0) or np.any(g <= 0):
++        raise ValueError("pressure must be nonnegative and gamma1 positive")
++    t1 = np.trace(A, axis1=-2, axis2=-1)
++    t2 = np.einsum("...ij,...ji->...", A, A)
++    t3 = np.einsum("...ij,...jk,...ki->...", A, A, A)
++    return p / 24 * (
++        (g * (g*g - 3*g + 3) + 3*(g-1)*gp + gpp) * t1**4
++        + 6*(g*(g-2) + gp) * t1*t1*t2
++        + 3*g*t2*t2 + 8*g*t1*t3
++    )
++
++
++def quartic_gravity_pair_kernel(separation, relative_displacement):
++    """Return delta-xi^4 contracted with the fourth derivative of 1/d.
++
++    The contribution to W4 is minus G/48 times the double mass integral of
++    this kernel. Coincident samples with equal displacement are set to zero.
++    This only omits a measure-zero point, with no softening of nearby pairs.
++    """
++    d = _real_array(separation, "separation")
++    v = _real_array(relative_displacement, "relative_displacement")
++    if d.shape[-1:] != (3,) or v.shape[-1:] != (3,):
++        raise ValueError("separation and relative_displacement require final dimension 3")
++    d, v = np.broadcast_arrays(d, v)
++    length = np.linalg.norm(d, axis=-1)
++    speed2 = np.sum(v*v, axis=-1)
++    if np.any((length == 0) & (speed2 != 0)):
++        raise ValueError("Coincident material points must have equal displacement")
++    n = np.divide(d, length[..., None], out=np.zeros_like(d), where=length[..., None] > 0)
++    along = np.sum(n*v, axis=-1)
++    numerator = 105*along**4 - 90*along*along*speed2 + 9*speed2*speed2
++    return np.divide(numerator, length**5, out=np.zeros_like(length), where=length > 0)
++
++
++def _one_multiplet(radial, horizontal):
++    radial = _real_array(radial, "radial")
++    horizontal = _real_array(horizontal, "horizontal")
++    if radial.ndim == 2 and radial.shape[0] == 1:
++        radial = radial[0]
++    if horizontal.ndim == 2 and horizontal.shape[0] == 1:
++        horizontal = horizontal[0]
++    if radial.ndim != 1 or horizontal.shape != radial.shape:
++        raise ValueError("Quartic profile matching currently requires one complete radial l=2 multiplet")
++    return radial, horizontal
++
++
++def pressure_self_coupling(radius, pressure, gamma1, dgamma1_dlnrho,
++                           d2gamma1_dlnrho2, radial, horizontal):
++    """Return K0000 from pressure for one canonical quadrupole multiplet.
++
++    The physical eigenfunction is radial*Y20*n + horizontal*grad_Omega Y20.
++    Canonical normalization must be applied by the caller. Angular integration
++    is exact polynomial quadrature. Radial derivatives and integration retain
++    the supplied smooth grid and need resolution checks.
++    """
++    r = _real_array(radius, "radius")
++    p = _real_array(pressure, "pressure")
++    u, v = _one_multiplet(radial, horizontal)
++    if r.ndim != 1 or len(r) < 3 or r[0] != 0 or np.any(np.diff(r) <= 0):
++        raise ValueError("pressure matching needs a strictly increasing radial grid starting at zero")
++    if p.shape != r.shape or u.shape != r.shape or np.any(p < 0):
++        raise ValueError("pressure and eigenfunctions must match the radial grid")
++    g = _eos_profile(gamma1, r, "gamma1")
++    gp = _eos_profile(dgamma1_dlnrho, r, "dgamma1_dlnrho")
++    gpp = _eos_profile(d2gamma1_dlnrho2, r, "d2gamma1_dlnrho2")
++    scale = max(np.max(np.abs(u)), np.max(np.abs(v)), np.finfo(float).tiny)
++    if max(abs(u[0]), abs(v[0])) > 128*np.finfo(float).eps*scale:
++        raise ValueError("Regular l=2 eigenfunctions vanish at the center")
++    du = np.gradient(u, r/r[-1], edge_order=2) / r[-1]
++    dv = np.gradient(v, r/r[-1], edge_order=2) / r[-1]
++    ur = np.divide(u, r, out=du.copy(), where=r > 0)
++    vr = np.divide(v, r, out=dv.copy(), where=r > 0)
++    coefficients = np.stack((du, dv, ur, vr), axis=-1)
++
++    mu, w = np.polynomial.legendre.leggauss(10)
++    n = np.stack((np.sqrt(1-mu*mu), np.zeros_like(mu), mu), axis=-1)
++    T = BASIS[0]
++    c = np.sqrt(15/(8*np.pi))
++    nn = np.einsum("ai,aj->aij", n, n)
++    P = np.eye(3)-nn
++    s = np.einsum("ai,ij,aj->a", n, T, n)
++    Y = c*s
++    grad = 2*c*(n@T-s[:,None]*n)
++    hessian = 2*c*(np.einsum("aij,jk,akl->ail", P,T,P)-s[:,None,None]*P)
++    ng = np.einsum("ai,aj->aij",n,grad)
++    matrices = np.stack((Y[:,None,None]*nn, ng.transpose(0,2,1),
++                         ng+Y[:,None,None]*P, hessian-ng), axis=1)
++    gradient = np.einsum("rx,axij->raij",coefficients,matrices)
++    density = quartic_pressure_density(gradient, p[:,None], g[:,None],
++                                       gp[:,None], gpp[:,None])
++    angular = np.sum(density*(2*np.pi*w)[None,:],axis=1)
++    return float(24*trapezoid(r*r*angular,r))
++
++
++def _trapezoid_weights(r):
++    dr=np.diff(r)
++    w=np.empty_like(r)
++    w[0],w[-1]=dr[0]/2,dr[-1]/2
++    w[1:-1]=(dr[:-1]+dr[1:])/2
++    return w
++
++
++def gravity_self_coupling(radius, rho, radial, horizontal, *, angular_points=64,
++                          gravitational_constant=1.0):
++    """Return the complete self-gravity K0000 for one l=2 multiplet.
++
++    Common pair orientation is integrated analytically using the unique
++    symmetric quartic invariant of one STF tensor. Only two radial integrals
++    and one relative-angle integral remain. With mu=1-2t^2, the angular measure
++    4t dt cancels the integrable diagonal endpoint singularity. No Cowling
++    approximation, force softening, background differentiation, or density
++    surface extrapolation is used. Radial weights are trapezoidal, including
++    one-sided density interfaces with continuous displacement.
++    """
++    u,v=_one_multiplet(radial,horizontal)
++    r,density,u,v=_prepare_profiles(radius,rho,u[None,:],v[None,:])
++    u,v=u[0],v[0]
++    jumps=np.flatnonzero(np.diff(r)==0)
++    if jumps.size:
++        scale=max(float(np.max(np.abs(v))),np.finfo(float).tiny)
++        if not np.allclose(v[jumps],v[jumps+1],rtol=5e-8,atol=5e-12*scale):
++            raise ValueError("Quartic pair matching requires continuous displacement across density interfaces")
++    if not isinstance(angular_points,(int,np.integer)) or angular_points < 8:
++        raise ValueError("angular_points must be an integer of at least 8")
++    if not np.isfinite(gravitational_constant) or gravitational_constant < 0:
++        raise ValueError("gravitational_constant must be finite and nonnegative")
++    if gravitational_constant == 0:
++        return 0.0
++    nodes,weights=np.polynomial.legendre.leggauss(angular_points)
++    t=(nodes+1)/2
++    angular_weight=2*t*weights
++    mu=1-2*t*t
++    n=np.stack((np.sqrt(1-mu*mu),np.zeros_like(mu),mu),axis=-1)
++    n0=np.array([0.0,0.0,1.0])
++    c=np.sqrt(15/(8*np.pi))
++    s=np.einsum("ti,aij,tj->ta",n,BASIS,n)
++    bn=np.einsum("aij,tj->tia",BASIS,n)
++    s0=np.einsum("i,aij,j->a",n0,BASIS,n0)
++    bn0=np.einsum("aij,j->ia",BASIS,n0)
++    source=c*((u-2*v)[:,None,None,None]*s[None,:,None,:]*n[None,:,:,None]
++              +2*v[:,None,None,None]*bn[None,:,:,:])
++    target=c*((u-2*v)[:,None,None]*s0[None,None,:]*n0[None,:,None]
++              +2*v[:,None,None]*bn0[None,:,:])
++    mass_weight=_trapezoid_weights(r)*density*r*r
++    total=0.0
++    for i in range(1,len(r)):
++        if mass_weight[i] == 0:
++            continue
++        d=r[i]*n0[None,None,:]-r[:i+1,None,None]*n[None,:,:]
++        length=np.linalg.norm(d,axis=-1)
++        direction=d/length[...,None]
++        D=target[i][None,None,:,:]-source[:i+1]
++        C=np.einsum("...ia,...ja->...ij",D,D)
++        tr=np.trace(C,axis1=-2,axis2=-1)
++        tr2=np.einsum("...ij,...ji->...",C,C)
++        Cw=np.einsum("...ij,...j->...i",C,direction)
++        s2=np.einsum("...i,...i->...",direction,Cw)
++        wC2w=np.einsum("...i,...i->...",Cw,Cw)
++        numerator=315*s2*s2-90*s2*tr-180*wC2w+9*tr*tr+18*tr2
++        angular=np.sum(numerator/(35*length**5)*angular_weight[None,:],axis=1)
++        pair_weights=2*mass_weight[:i+1].copy()
++        pair_weights[-1]*=0.5
++        total += mass_weight[i]*np.dot(pair_weights,angular)
++    return float(-4*np.pi*np.pi*gravitational_constant*total)
++
++
++def isotropic_quartic_tensor(diagonal_coefficient):
++    """K_abcd for one STF multiplet from its diagonal coefficient K0000.
++
++    This gives V4=K0000*(u.u)^2/24. Its sign determines coercivity for one
++    multiplet. Positive semidefiniteness of a multi-multiplet tensor is a
++    different problem and is not certified by this helper.
++    """
++    coefficient=float(diagonal_coefficient)
++    if not np.isfinite(coefficient):
++        raise ValueError("diagonal_coefficient must be finite")
++    delta=np.eye(5)
++    return coefficient/3*(np.einsum("ab,cd->abcd",delta,delta)
++                          +np.einsum("ac,bd->abcd",delta,delta)
++                          +np.einsum("ad,bc->abcd",delta,delta))
++
++
++def match_quartic_couplings(star, pressure, gamma1, dgamma1_dlnrho,
++                            d2gamma1_dlnrho2, *, angular_points=64, provenance=""):
++    """Match cubic and quartic terms for one retained radial l=2 multiplet."""
++    if len(star.omega) != 1:
++        raise ValueError("Quartic stellar matching currently requires exactly one radial l=2 multiplet")
++    cubic,components=match_couplings(star,pressure,gamma1,dgamma1_dlnrho,
++                                   provenance=provenance)
++    radial,horizontal=canonical_eigenfunctions(star)
++    radius=star.radius*star.r
++    kp=pressure_self_coupling(radius,pressure,gamma1,dgamma1_dlnrho,
++                             d2gamma1_dlnrho2,radial,horizontal)
++    kg=gravity_self_coupling(radius,star.rho,radial,horizontal,
++                            angular_points=angular_points)
++    quartic=isotropic_quartic_tensor(kp+kg)
++    result=NonlinearCouplings.from_star(star,cubic.kappa,cubic.beta,
++                                       quartic=quartic,provenance=provenance)
++    components.update({"quartic_K0000_pressure":np.asarray(kp),
++                       "quartic_K0000_gravity":np.asarray(kg),
++                       "quartic_K0000_total":np.asarray(kp+kg)})
++    return result,components
++
++
++def match_quartic_fixed_gamma_closure(star,thermodynamics_directory=None,*,
++                                     angular_points=64):
++    """Explicit material-polytrope EOS closure with both adiabatic derivatives zero."""
++    p,g,metadata=load_thermodynamics(star,thermodynamics_directory)
++    metadata.update({
++        "eos_closure":"fixed Gamma1 per material element, both first and second adiabatic density derivatives zero",
++        "calibration_status":"assumed nonlinear EOS completion of MESA linear data",
++        "retained_subspace":"one complete radial l=2 multiplet, direct Galerkin restriction",
++        "omitted_modes_integrated_out":False,
++        "quartic_gravity_method":"analytic common-orientation average and relative-angle Gaussian quadrature",
++        "quartic_gravity_angular_points":int(angular_points),
++    })
++    return match_quartic_couplings(star,p,g,np.zeros_like(g),np.zeros_like(g),
++        angular_points=angular_points,provenance=json.dumps(metadata,sort_keys=True))
+--- before/binary_tides/system.py
++++ after/binary_tides/system.py
+@@ -15,10 +15,10 @@
+ ------------------------
+ H = mu V**2/2 - M1 M2/r
+     + sum_n (p_n:p_n + omega_n**2 u_n:u_n)/2
+-    + sum_A V3_A + sum_A Q_phys,A:E_A/2.
+-
+-The optional cubic potential and quadratic physical quadrupole are defined
+-in nonlinear.py. Setting nonlinear=None retains the original linear model.
++    + sum_A (V3_A + V4_A) + sum_A Q_phys,A:E_A/2.
++
++The optional cubic/quartic potential and quadratic physical quadrupole are
++defined in nonlinear.py. Setting nonlinear=None retains the linear model.
+ 
+ Both mode forcing and orbital backreaction follow from this same Hamiltonian.
+ """
+@@ -106,7 +106,7 @@
+         return result
+ 
+     def intrinsic_nonlinear_energy(self, u):
+-        """Cubic internal potential by star, in code energy units."""
++        """Cubic plus quartic internal potential by star, in code energy units."""
+         if self.nonlinear is None:
+             return np.zeros(2)
+         return np.array([
+@@ -115,9 +115,9 @@
+         ])
+ 
+     def potential(self, position, u):
+-        """Common orbital, harmonic, cubic, and tidal potential.
+-
+-        V = -M1 M2/r + sum omega² u²/2 + V3 + sum E:Q_phys/2.
++        """Common orbital, harmonic, cubic, quartic, and tidal potential.
++
++        V = -M1 M2/r + sum omega² u²/2 + V3 + V4 + sum E:Q_phys/2.
+         The retained interstellar multipole order is monopole--quadrupole.
+         """
+         fields = self.tidal_components(position)
+@@ -149,10 +149,11 @@
+             fields = self.tidal_components(position)
+             for index, coefficients in enumerate(self.nonlinear):
+                 selected = self.owner == index
+-                block = np.einsum("nmp,pc,abc->namb", coefficients.kappa, u[selected], triple)
+-                block += np.einsum("nm,c,abc->namb", coefficients.beta, fields[index], triple)
+                 coords = np.flatnonzero(np.repeat(selected, 5))
+-                hessian[np.ix_(coords, coords)] += block.reshape(len(coords), len(coords))
++                tidal = np.einsum("nm,c,abc->namb", coefficients.beta, fields[index], triple)
++                block = coefficients.intrinsic_hessian(u[selected])
++                block += tidal.reshape(len(coords), len(coords))
++                hessian[np.ix_(coords, coords)] += block
+         return hessian
+ 
+     def acceleration(self, position, u):
+@@ -191,7 +192,7 @@
+         Rdot = V
+         Vdot = a_point_mass + a_tide
+         udot = p
+-        pdot = -omega**2 u - c E/2 - dV3/du - d(E:Q2/2)/du
++        pdot = -omega**2 u - c E/2 - d(V3+V4)/du - d(E:Q2/2)/du
+ 
+         time is required by the integrator interface. The equations themselves
+         are autonomous. Both stars' fields and mode forces use this same state.
+--- before/build_quartic_couplings.py
++++ after/build_quartic_couplings.py
+@@ -0,0 +1,86 @@
++"""Match fourth-order stellar energy for one complete quadrupole multiplet.
++
++Examples
++  python build_quartic_couplings.py --star MAMS0p15Msun --closure fixed-gamma \
++    --output data/nonlinear/MAMS0p15Msun-f-quartic-fixed-gamma.npz
++
++For calibrated thermodynamics supply both --dgamma-file and --d2gamma-file.
++Both derivatives are adiabatic at fixed entropy and composition, on star.r.
++The profile matcher currently retains one radial multiplet, selected with
++--radial-order (default zero, the f-mode). All five angular components remain.
++"""
++
++import argparse
++from dataclasses import replace
++import json
++from pathlib import Path
++
++import numpy as np
++
++from binary_tides import Star
++from binary_tides.matching import load_thermodynamics
++from binary_tides.quartic_matching import (match_quartic_couplings,
++                                          match_quartic_fixed_gamma_closure)
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--star",default="MAMS0p15Msun")
++    parser.add_argument("--data-dir",type=Path)
++    parser.add_argument("--thermodynamics-dir",type=Path)
++    parser.add_argument("--output",type=Path,required=True)
++    parser.add_argument("--angular-points",type=int,default=96)
++    parser.add_argument("--radial-order",type=int,default=0)
++    eos=parser.add_mutually_exclusive_group(required=True)
++    eos.add_argument("--closure",choices=["fixed-gamma"])
++    eos.add_argument("--dgamma-file",type=Path)
++    parser.add_argument("--d2gamma-file",type=Path)
++    args=parser.parse_args()
++    if args.dgamma_file is not None and args.d2gamma_file is None:
++        parser.error("A calibrated quartic EOS requires both --dgamma-file and --d2gamma-file")
++    if args.closure is not None and args.d2gamma_file is not None:
++        parser.error("--d2gamma-file cannot accompany an explicit fixed-gamma closure")
++    star=Star.load(args.star,data_dir=args.data_dir,modes="all")
++    selected=np.flatnonzero(star.n_pg==args.radial_order)
++    if len(selected)!=1:
++        parser.error("Requested radial order is not uniquely present in the stellar model")
++    star=replace(star,**{name:getattr(star,name)[selected] for name in ("omega","n_pg","N","D","xi_r","xi_h")})
++    if args.closure:
++        coefficients,components=match_quartic_fixed_gamma_closure(
++            star,args.thermodynamics_dir,angular_points=args.angular_points)
++    else:
++        p,g,metadata=load_thermodynamics(star,args.thermodynamics_dir)
++        gp=np.load(args.dgamma_file,allow_pickle=False)
++        gpp=np.load(args.d2gamma_file,allow_pickle=False)
++        metadata.update({"eos_first_derivative_source":str(args.dgamma_file),
++                         "eos_second_derivative_source":str(args.d2gamma_file),
++                         "retained_subspace":"one complete radial l=2 multiplet, direct Galerkin restriction",
++                         "omitted_modes_integrated_out":False,
++                         "quartic_gravity_angular_points":args.angular_points})
++        coefficients,components=match_quartic_couplings(
++            star,p,g,gp,gpp,angular_points=args.angular_points,
++            provenance=json.dumps(metadata,sort_keys=True))
++    args.output.parent.mkdir(parents=True,exist_ok=True)
++    coefficients.save(args.output)
++    total=float(components["quartic_K0000_total"])
++    omega=float(star.omega[0])
++    kappa=float(coefficients.kappa[0,0,0])
++    ratio=kappa*kappa/(omega*omega*total) if total>0 else None
++    report={"star":star.name,"mode_orders":star.n_pg.tolist(),
++            "stellar_fingerprint":coefficients.fingerprint,
++            "provenance":json.loads(coefficients.provenance),
++            "beta":coefficients.beta.tolist(),"kappa":coefficients.kappa.tolist(),
++            "quartic_convention":"V4=K0000*(sum_a u_a^2)^2/24 for one radial multiplet",
++            "intrinsic_polynomial_coercive":bool(total>0),
++            "isolated_kappa_squared_over_omega_squared_K0000":ratio,
++            "isolated_origin_unique_global_minimum_certified":bool(ratio is not None and ratio<18),
++            "isolated_no_extra_stationary_points_certified":bool(ratio is not None and ratio<16),
++            "boundedness_scope":"retained stellar polynomial only, fixed separation excludes orbital collision",
++            "calibration_limit":"a positive matched quartic does not validate large material strain",
++            **{k:v.tolist() for k,v in components.items()}}
++    args.output.with_suffix(".json").write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
++    print(f"Saved {args.output}; K0000={total:.12g}")
++
++
++if __name__=="__main__":
++    main()
+--- before/check_quartic_matching.py
++++ after/check_quartic_matching.py
+@@ -0,0 +1,53 @@
++"""Reproduce quadrature convergence for the delivered single-multiplet match."""
++
++import argparse
++import json
++from pathlib import Path
++
++import numpy as np
++from scipy.interpolate import PchipInterpolator
++
++from binary_tides import Star
++from binary_tides.matching import canonical_eigenfunctions,load_thermodynamics
++from binary_tides.quartic_matching import pressure_self_coupling,gravity_self_coupling
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--output",type=Path,default=Path("docs/quartic-matching-convergence.json"))
++    args=parser.parse_args()
++    star=Star.load("MAMS0p15Msun",modes="f")
++    p,g,_=load_thermodynamics(star)
++    u,v=canonical_eigenfunctions(star)
++    r=star.radius*star.r
++    profiles=[p,g,star.rho,u[0],v[0]]
++    grids=[("coarse-4",r[np.unique(np.r_[np.arange(0,len(r),4),len(r)-1])]),
++           ("coarse-2",r[np.unique(np.r_[np.arange(0,len(r),2),len(r)-1])]),
++           ("original",r),("midpoints",np.sort(np.r_[r,(r[1:]+r[:-1])/2]))]
++    radial=[]
++    for name,x in grids:
++        pp,gg,density,uu,vv=[PchipInterpolator(r,a)(x) for a in profiles]
++        kp=pressure_self_coupling(x,pp,gg,0,0,uu,vv)
++        kg=gravity_self_coupling(x,density,uu,vv,angular_points=96)
++        radial.append(dict(grid=name,n_radius=len(x),pressure=kp,gravity=kg,total=kp+kg))
++    angular=[dict(n=n,gravity=gravity_self_coupling(r,star.rho,u,v,angular_points=n))
++             for n in (32,64,96)]
++    synthetic=[]
++    for n in (41,81,161):
++        x=np.linspace(0,1,n)
++        kp=pressure_self_coupling(x,np.ones_like(x),5/3,0,0,2*x,x)
++        kg=gravity_self_coupling(x,np.ones_like(x),2*x,x,angular_points=96)
++        synthetic.append(dict(n_radius=n,pressure=kp,gravity=kg,
++            pressure_exact=375/np.pi,gravity_exact=-24/7,
++            pressure_relative_error=abs(kp/(375/np.pi)-1),
++            gravity_relative_error=abs(kg/(-24/7)-1)))
++    report=dict(star=star.name,radial_convergence=radial,angular_convergence=angular,
++        synthetic_uniform_affine_convergence=synthetic,
++        scope="Stellar grid refinement interpolates existing profiles and is not an independent stellar-structure calculation. Synthetic affine coefficients have exact analytic references.")
++    args.output.parent.mkdir(parents=True,exist_ok=True)
++    args.output.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
++    print(f"Saved {args.output}")
++
++
++if __name__=="__main__":
++    main()
+--- before/docs/nonlinear-quickstart.md
++++ after/docs/nonlinear-quickstart.md
+@@ -1,4 +1,8 @@
+ # Run the nonlinear upgrade
++
++This page documents the cubic implementation retained for comparison.
++Use `quartic-quickstart.md` for the extension through fourth-order stellar
++potential energy.
+ 
+ Use Python 3.10 or newer and install the existing requirements. Run commands
+ from the package root. No new runtime dependencies were added.
+--- before/docs/quartic-quickstart.md
++++ after/docs/quartic-quickstart.md
+@@ -0,0 +1,183 @@
++# Quartic nonlinear tides
++
++The stellar potential now includes both the cubic and quartic material-energy
++terms. Their gradients drive the modes, and the same Hamiltonian determines
++orbital backreaction, equilibrium initialization and energy diagnostics.
++The physical mass quadrupole retains its exact linear-plus-quadratic dependence
++on the material displacement.
++
++The supplied quartic coefficient file describes the complete five-component
++f-mode multiplet of `MAMS0p15Msun`. The simulation can retain general quartic
++tensors for multiple radial multiplets, but the current profile matcher matches
++one radial multiplet at a time. The existing eleven-mode archive remains a
++cubic comparison model.
++
++## Reproduce the comparisons
++
++Run these commands from the package root with the existing dependencies.
++
++```bash
++python -m pip install -r requirements.txt
++python -m examples.quartic_comparison --case all --refine
++python plot_quartic_comparison.py
++python -m unittest discover -s tests -v
++```
++
++The example saves linear, cubic and quartic trajectories on identical initial
++states and time grids under `results/quartic/`. The cubic and quartic models
++share the same cubic coupling and quadratic quadrupole. The bound binary has
++two identical stars, semimajor axis `7 R_star`, eccentricity `0.4`, and a duration
++of two initial Kepler periods. The encounter starts at `25 R_star`, has nominal
++pericenter `4 R_star`, and incoming speed `0.003 sqrt(G M_star/R_star)`.
++
++The `--refine` option reruns each quartic trajectory with a halved maximum step
++and tighter integration tolerances. `comparison-f.json` records the observable
++differences, numerical convergence, conservation errors and sampled material
++strain. Finite strain sampling is recorded as a diagnostic, not a global bound.
++
++The delivered runs give the following comparisons. Quadrupole changes are
++norms normalized to the peak reference quadrupole. Energy drift uses the
++reference scale recorded with each trajectory.
++
++| Quantity | Bound binary | Encounter |
++|---|---:|---:|
++| Quartic versus cubic quadrupole change | 0.1088% | 0.1017% |
++| Quartic refinement quadrupole change | 4.82e-12 | 9.49e-12 |
++| Relative energy drift | 5.00e-15 | 1.70e-12 |
++| Relative angular-momentum drift | 3.40e-15 | 1.94e-15 |
++| Maximum sampled material strain | 0.0606 | 0.0705 |
++| Minimum sampled material Jacobian | 0.9709 | 0.9632 |
++
++All 78 tests pass, including the 58 original checks and 20 quartic checks.
++The complete output is in `audits/quartic-test-log.txt`.
++
++The figures show the physical quadrupole and the quartic correction to the cubic
++trajectory. `quartic-potential.png` separately illustrates the polynomial along
++a tensor direction where the cubic term decreases the potential. Its large
++amplitudes extrapolate the polynomial outside the weak-strain domain.
++
++## Load a quartic model
++
++```python
++from binary_tides import Star, BinarySystem, NonlinearCouplings
++
++star = Star.load("MAMS0p15Msun", modes="f")
++couplings = NonlinearCouplings.load(
++    "data/nonlinear/MAMS0p15Msun-f-quartic-fixed-gamma.npz", star
++)
++print(couplings.boundedness_report())
++binary = BinarySystem(star, star, nonlinear=(couplings, couplings))
++initial = binary.eccentric_initial_state(7 * star.radius, 0.4)
++result = binary.run(initial, t_end=20, max_step=0.02)
++result.save("results/my_quartic_binary.npz")
++```
++
++Existing nonlinear archives still load. A version-1 archive has no quartic
++vertex. The new version-2 archive stores the fourth-order tensor and its
++normalization metadata. Every archive is checked against the background,
++eigenfunctions, normalization and retained mode ordering.
++
++For a general supplied tensor, use
++
++```python
++couplings = NonlinearCouplings.from_star(
++    star, kappa, beta, quartic=K4, provenance="Describe the stellar matching"
++)
++```
++
++Here `K4.shape == (5 * len(star.omega),) * 4`. The indices flatten `u[n,a]`
++in C order, with `a` indexing the five orthonormal STF basis tensors.
++`K4` is the fourth derivative of the potential and contains no factorial.
++Permutation symmetry and rotational invariance are checked on input.
++The code evaluates
++
++\[
++V_4=\frac1{24}K_{abcd}u_a u_b u_c u_d,
++\qquad
++\left.\ddot u_a\right|_4=-\frac16K_{abcd}u_bu_cu_d.
++\]
++
++The combined indices in this equation refer to the flattened canonical array.
++The Hessian is `K4[a,b,c,d] u[c] u[d] / 2`.
++Do not replace a multi-radial tensor with an all-`m=0` scalar fit, since mixed
++radial quartic interactions have independent angular structures.
++
++## Match coefficients from stellar profiles
++
++The fourth variation of internal energy requires both adiabatic derivatives
++`dGamma1/dlnrho` and `d2Gamma1/dlnrho2`, with entropy and composition fixed.
++These quantities are absent from the supplied stellar exports. The bundled
++example explicitly assumes each material element retains its background
++Gamma1 during compression, setting both adiabatic derivatives to zero.
++Gamma1 can still vary across the equilibrium star. This is a conditional EOS
++completion, not a calibrated nonlinear MESA-EOS prediction.
++
++```bash
++python build_quartic_couplings.py --star MAMS0p15Msun \
++  --closure fixed-gamma --angular-points 96 \
++  --output data/nonlinear/MAMS0p15Msun-f-quartic-fixed-gamma.npz
++```
++
++For calibrated thermodynamics, supply both derivatives on `star.r`.
++
++```bash
++python build_quartic_couplings.py --star MAMS0p15Msun \
++  --dgamma-file dgamma_adiabatic.npy --d2gamma-file d2gamma_adiabatic.npy \
++  --angular-points 96 --output data/nonlinear/my_quartic_match.npz
++```
++
++The matcher includes full perturbed self-gravity. It integrates the common
++orientation of a material-point pair analytically, then performs two radial
++integrals and one relative-angle integral. The input eigenfunctions and radial
++grid remain independent sources of numerical uncertainty.
++`docs/quartic-matching-convergence.json` records the matching checks.
++
++## Boundedness and scope
++
++For the shipped single multiplet, the canonical potential is
++
++\[
++V_\star=
++\frac{\omega_f^2}{2}u\cdot u
+++\frac{\kappa}{6}\operatorname{tr}(U^3)
+++\frac{K_{0000}}{24}(u\cdot u)^2,
++\qquad U_{ij}=u_a B_{a,ij}.
++\]
++
++The matched fourth derivative is `K0000 = 718519.023841771` in code units.
++Pressure contributes `749535.773371516` and self-gravity contributes
++`-31016.749529745`. Its positive sign makes the retained stellar polynomial
++grow without bound for every direction as the amplitude grows, so its minimum
++is finite. No positive coefficient has been added by hand.
++
++`boundedness_report()` uses this invariant for a single multiplet. For multiple
++multiplets it can establish a sufficient positivity condition from a matrix on
++symmetric coordinate pairs or identify a negative quartic direction. If neither
++is established it reports `inconclusive`. Positive sampled directions alone
++are not a proof. A semidefinite quartic requires analysis of its null directions
++and the lower-order terms.
++
++This statement concerns the stellar polynomial. It does not remove the
++point-mass collision singularity of the orbital potential. It also does not
++justify using a small-displacement expansion at large strain. The model is
++a direct restriction to the retained l=2 modes. Omitted l=0 and l=4 daughters
++have not been integrated out, so their induced quartic corrections are absent.
++Heating, shocks, mass loss and permanent capture are outside this model.
++
++## Implementation and checks
++
++| File | Role |
++|---|---|
++| `binary_tides/quartic_matching.py` | Pressure and self-gravity fourth variations and matched tensors |
++| `binary_tides/nonlinear.py` | Quartic energy, force, Hessian, archive validation and boundedness |
++| `binary_tides/system.py` | Common Hamiltonian and orbital backreaction |
++| `binary_tides/diagnostics.py` | Separate harmonic, cubic and quartic mode energies |
++| `build_quartic_couplings.py` | Profile matching with explicit EOS inputs |
++| `examples/quartic_comparison.py` | Paired dynamics and numerical refinement |
++| `docs/quartic-theory.md` | Derivation, normalization and limits of the truncation |
++| `tests/test_quartic.py` | Dynamics, invariance, boundedness and archive checks |
++| `tests/test_quartic_matching.py` | Independent energy and self-gravity benchmarks |
++| `audits/quartic.md` | Three-agent implementation and independent audit findings |
++
++The original cubic and linear runs, documents, videos and audit records remain
++historical outputs. New quartic results are under `results/quartic/`.
+--- before/docs/quartic-theory.md
++++ after/docs/quartic-theory.md
+@@ -0,0 +1,328 @@
++# Quartic stellar tides
++
++The new intrinsic potential includes the fourth variation of the stellar internal and self-gravitational energy.
++The delivered physical coefficient retains the complete five-component f-mode multiplet of `MAMS0p15Msun`.
++Its matched quartic is positive in every angular direction, so the intrinsic polynomial through fourth order is bounded below in that retained mode space.
++The calculation uses the same explicit material EOS closure as the cubic package.
++It does not establish global stability of the orbit or validity at large displacement.
++
++## Coordinates and the fourth variation
++
++Material labels are fixed at the unperturbed stellar position and the physical position is
++
++\[
++y^i(x,t)=x^i+\xi^i(x,t),\qquad
++\xi^i(x,t)=\sum_a u_a(t)\,\xi_a^i(x).
++\]
++
++Here the eigenfunctions are canonically normalized, with
++
++\[
++\int d^3x\,\rho_0\,\boldsymbol\xi_a\cdot\boldsymbol\xi_b=\delta_{ab}.
++\]
++
++The composite index \(a=(n,\alpha)\) labels the radial mode and one of the five real STF components.
++The existing code uses \(U_n=u_{n\alpha}\mathcal Y_\alpha\), where \(\mathcal Y_\alpha:\mathcal Y_\beta=\delta_{\alpha\beta}\).
++The canonical radial eigenfunctions are returned by `canonical_eigenfunctions` without further rescaling.
++They equal the stored radial functions multiplied by \(\operatorname{sgn}(D_n)/\sqrt{M_\star N_n}\), with the code's sign choice \(+1\) when the linear overlap vanishes.
++
++The kinetic energy is exactly quadratic in this material-coordinate, linear-mode expansion.
++The isolated stellar potential becomes
++
++\[
++V_\star=V_0+\frac12\sum_a\omega_a^2u_a^2
+++\frac1{3!}\sum_{abc}K_{abc}u_au_bu_c
+++\frac1{4!}\sum_{abcd}K_{abcd}u_au_bu_cu_d+O(u^5),
++\]
++
++\[
++K_{abcd}=\left.
++\frac{\partial^4 V_\star[\sum_eu_e\boldsymbol\xi_e]}
++{\partial u_a\partial u_b\partial u_c\partial u_d}
++\right|_{u=0}.
++\]
++
++This definition makes the four-index coefficient completely symmetric in its composite indices.
++Its contribution to the canonical equation of motion is
++
++\[
++\ddot u_a+\omega_a^2u_a
++=-\frac12\sum_{bc}K_{abc}u_bu_c
++-\frac16\sum_{bcd}K_{abcd}u_bu_cu_d
++-\frac{\partial V_{\rm tide}}{\partial u_a}.
++\]
++
++The cubic radial tensor `kappa[n,m,p]` retains its existing convention through \(K_{(n,\alpha)(m,\beta)(p,\gamma)}=\kappa_{nmp}\operatorname{tr}(\mathcal Y_\alpha\mathcal Y_\beta\mathcal Y_\gamma)\).
++The new archive field `quartic` stores the full four-index composite tensor in C-order flattening of `(n, alpha)`.
++It does not assume that different radial multiplets share a single angular contraction.
++
++## Pressure energy
++
++Mass conservation fixes \(\rho=\rho_0/J\), with \(J=\det(I+\partial\xi)\).
++The internal energy is
++
++\[
++U[\xi]=\int d^3x\,\rho_0(x)\,
++ u\!\left(\rho_0(x)/J(x),s_0(x),X_0(x)\right).
++\]
++
++The entropy \(s_0\) and composition \(X_0\) of each fluid element are fixed in all following thermodynamic derivatives.
++Write \(\Gamma_1=(\partial\ln p/\partial\ln\rho)_{s,X}\), and denote its first and second adiabatic density derivatives by \(\Gamma_1'\) and \(\Gamma_1''\).
++At a fixed material label, \(f(J)=\rho_0u(\rho_0/J,s_0,X_0)\) obeys
++
++\[
++\begin{aligned}
++f'(1)&=-p_0,\\
++f''(1)&=p_0\Gamma_1,\\
++f'''(1)&=-p_0[\Gamma_1(\Gamma_1+1)+\Gamma_1'],\\
++f''''(1)&=p_0[\Gamma_1(\Gamma_1+1)(\Gamma_1+2)
+++3(\Gamma_1+1)\Gamma_1'+\Gamma_1''].
++\end{aligned}
++\]
++
++For \(A^i{}_j=\partial_j\xi^i\), let \(t_k=\operatorname{tr}(A^k)\).
++The three-dimensional determinant is exactly
++
++\[
++J=1+t_1+\frac12(t_1^2-t_2)
+++\frac16(t_1^3-3t_1t_2+2t_3).
++\]
++
++There is no fourth-degree determinant term.
++The fourth-order internal energy receives the products of lower-order determinant terms in the Taylor series of \(f\).
++Keeping them gives
++
++\[
++\boxed{
++\begin{aligned}
++U_4[\xi]=\frac1{24}\int d^3x\,p_0\Big\{&
++[\Gamma_1(\Gamma_1^2-3\Gamma_1+3)
+++3(\Gamma_1-1)\Gamma_1'+\Gamma_1'']t_1^4\\
++&+6[\Gamma_1(\Gamma_1-2)+\Gamma_1']t_1^2t_2
+++3\Gamma_1t_2^2+8\Gamma_1t_1t_3\Big\}.
++\end{aligned}}
++\]
++
++The new required thermodynamic input is \(\Gamma_1''\), in addition to the first derivative needed by the cubic potential.
++Neither derivative is a spatial derivative along a stratified stellar profile.
++The provided closure takes
++
++\[
++p(\rho,x)=p_0(x)[\rho/\rho_0(x)]^{\Gamma_1(x)},
++\qquad \Gamma_1'=\Gamma_1''=0.
++\]
++
++The background \(\Gamma_1(x)\) can vary with material label.
++Only its change under compression of a fixed element is set to zero.
++This is an explicit nonlinear completion of the available MESA data, not a measured or tabulated nonlinear MESA EOS.
++
++`quartic_pressure_density` evaluates the boxed integrand for any displacement gradient.
++`pressure_self_coupling` integrates it for the zonal member of a single quadrupole multiplet and returns \(K_{0000}=24U_4[\xi_{20}]\).
++The angular quadrature integrates the polynomial exactly up to floating-point error.
++Radial derivatives use the existing second-order nonuniform-grid prescription.
++
++## Complete self-gravity
++
++The Newtonian gravitational energy in material coordinates is
++
++\[
++W[\xi]=-\frac G2\int d^3x\,d^3x'\,
++\frac{\rho_0(x)\rho_0(x')}{|\boldsymbol d+\Delta\boldsymbol\xi|},
++\qquad
++\boldsymbol d=\boldsymbol x-\boldsymbol x',\quad
++\Delta\boldsymbol\xi=\boldsymbol\xi(x)-\boldsymbol\xi(x').
++\]
++
++Taking four derivatives gives
++
++\[
++\boxed{
++K^{\rm gravity}_{abcd}
++=-\frac G2\int d^3x\,d^3x'\,\rho_0\rho_0'
++\Delta\xi_a^i\Delta\xi_b^j\Delta\xi_c^k\Delta\xi_d^l
++\,\partial_i\partial_j\partial_k\partial_l\frac1d.}
++\]
++
++For \(d>0\), the kernel is
++
++\[
++\partial_i\partial_j\partial_k\partial_l\frac1d
++=\frac1{d^5}\left[
++105\hat d_i\hat d_j\hat d_k\hat d_l
++-15\sum_{6}\delta_{ij}\hat d_k\hat d_l
+++3\sum_{3}\delta_{ij}\delta_{kl}
++\right].
++\]
++
++The sums include the six different choices of the delta pair and the three different pairings of four indices.
++For one combined displacement this reduces to
++
++\[
++\boxed{
++W_4[\xi]=-\frac G{16}\int d^3x\,d^3x'\,
++\frac{\rho_0\rho_0'}{d^5}
++\left[35(\hat{\boldsymbol d}\cdot\Delta\boldsymbol\xi)^4
++-30(\hat{\boldsymbol d}\cdot\Delta\boldsymbol\xi)^2|\Delta\boldsymbol\xi|^2
+++3|\Delta\boldsymbol\xi|^4\right].}
++\]
++
++For smooth displacements, \(\Delta\xi=O(d)\), so the coincidence singularity is integrable.
++A measure-zero coincident quadrature sample contributes zero in the low-level discrete helper.
++Nearby pairs are never softened.
++This pair-potential calculation contains the full perturbed self-gravity contribution.
++No Cowling approximation is made.
++
++## Exact common-orientation average for one quadrupole multiplet
++
++For one radial multiplet the only rotationally invariant homogeneous quartic polynomial of a real three-dimensional STF tensor is \([\operatorname{tr}(U^2)]^2\).
++Indeed, the Cayley-Hamilton identity gives \(\operatorname{tr}(U^4)=[\operatorname{tr}(U^2)]^2/2\).
++Consequently the rotational fourth moment of any unit STF tensor, expressed in the five-dimensional orthonormal basis, is
++
++\[
++\langle u_\alpha u_\beta u_\gamma u_\delta\rangle_{SO(3)}
++=\frac{\delta_{\alpha\beta}\delta_{\gamma\delta}
+++\delta_{\alpha\gamma}\delta_{\beta\delta}
+++\delta_{\alpha\delta}\delta_{\beta\gamma}}{35},
++\qquad u_\alpha u_\alpha=1.
++\]
++
++To evaluate a pair, fix its two radial directions and write its relative displacement as \(\Delta\xi_i=D_{i\alpha}u_\alpha\).
++Define \(C_{ij}=D_{i\alpha}D_{j\alpha}\) and \(\hat d_i=d_i/d\).
++The common-orientation average of the contracted fourth-derivative kernel is
++
++\[
++\frac{
++315(\hat d_iC_{ij}\hat d_j)^2
++-90(\hat d_iC_{ij}\hat d_j)\operatorname{tr}C
++-180\hat d_i(C^2)_{ij}\hat d_j
+++9(\operatorname{tr}C)^2+18\operatorname{tr}(C^2)
++}{35d^5}.
++\]
++
++The common angular integral contributes \(8\pi^2\).
++The remaining angular variable is the cosine \(\mu\) between the two radii.
++The implementation sets \(\mu=1-2t^2\), with \(0<t<1\), so that \(|d\mu|=4t\,dt\) cancels the integrable angular endpoint singularity when the two radii coincide.
++The two radial integrations use positive trapezoidal weights on the supplied profile.
++This reduction requires one shared radial multiplet.
++It cannot be used to replace all mixed-radial quartic invariants by one scalar.
++
++An independent analytic check uses an affine displacement with radial and horizontal functions \(2r\) and \(r\).
++For any spherical density profile, the exact gravitational fourth derivative is
++
++\[
++K^{\rm gravity}_{0000}=\frac{45}{14\pi^2}W_0.
++\]
++
++Since \(W_0<0\), gravity alone has a negative quartic coefficient in this example.
++A stabilizing total quartic therefore requires the matched pressure and gravity terms, not a sign assigned to gravity by hand.
++
++## Matching and boundedness
++
++For the single radial multiplet define \(K_{0000}\) by the zonal component just matched.
++Rotational symmetry then fixes every four-component coefficient as
++
++\[
++K_{\alpha\beta\gamma\delta}
++=\frac{K_{0000}}3
++(\delta_{\alpha\beta}\delta_{\gamma\delta}
+++\delta_{\alpha\gamma}\delta_{\beta\delta}
+++\delta_{\alpha\delta}\delta_{\beta\gamma}),
++\qquad
++V_4=\frac{K_{0000}}{24}(u_\alpha u_\alpha)^2.
++\]
++
++A strictly positive \(K_{0000}\) makes \(V_2+V_3+V_4\) coercive in this retained stellar space.
++The cubic terms cannot dominate at large amplitude.
++The same statement holds after adding a finite externally imposed quadrupolar tidal field, whose potential is at most quadratic in these mode coordinates.
++It does not extend to orbital separation approaching zero.
++
++The bound on the cubic invariant is
++
++\[
++|\operatorname{tr}(U^3)|\leq\frac{\|u\|^3}{\sqrt6}.
++\]
++
++Consequently the isolated single-multiplet polynomial obeys
++
++\[
++V_2+V_3+V_4\geq
++\frac{\omega^2}{2}\|u\|^2
++-\frac{|\kappa|}{6\sqrt6}\|u\|^3
+++\frac{K_{0000}}{24}\|u\|^4.
++\]
++
++Completing the quadratic in \(\|u\|\) after factoring out \(\|u\|^2\) proves that \(V\geq0\) if \(\kappa^2\leq18\omega^2K_{0000}\).
++The origin is the unique global minimum when that inequality is strict.
++The stronger sufficient condition \(\kappa^2<16\omega^2K_{0000}\) makes the derivative along every nonzero radial ray positive, excluding all additional stationary points.
++At equality in the latter condition, the extremal cubic ray has a double stationary root, so strict inequality matters.
++For the delivered archive, \(\kappa=-6208.936498366108\), \(\omega=7.039505725613217\), and \(\kappa^2/(\omega^2K_{0000})=1.08270921243\).
++Both strict criteria therefore hold for the isolated retained polynomial.
++
++For the delivered fixed-\(\Gamma_1\) f-mode model, the source-grid match gives
++
++| Contribution | Canonical \(K_{0000}\) |
++|---|---:|
++| Pressure | 749535.7733715158 |
++| Self-gravity | -31016.7495297448 |
++| Total | 718519.0238417710 |
++
++The canonical units have \(G=M_\odot=R_\odot=1\), and \(u\) has dimension \(M^{1/2}L\).
++Thus \(K_{abcd}\) has dimensions energy divided by \(u^4\).
++The archive records the stellar fingerprint, selected radial order, EOS closure and quadrature size.
++`docs/quartic-matching-convergence.json` records the actual discretization comparisons.
++Refining an interpolation of the existing profile checks quadrature and differentiation sensitivity.
++It does not create independent stellar-structure information.
++
++For the linear quadrupole \(Q=cU\), where `star.coupling` supplies the existing canonical coefficient \(c\), the same quartic is
++
++\[
++V_4=\frac{K_{0000}}{24c^4}(Q_{ij}Q_{ij})^2.
++\]
++
++The physical quadrupole still contains its existing quadratic displacement contribution.
++The material-coordinate mass quadrupole is exactly quadratic in \(\xi\), so no cubic quadrupole term appears merely because the intrinsic fluid potential is extended to fourth order.
++Keeping the same quadratic quadrupole in the observable, tidal force and orbital backreaction preserves the Hamiltonian energy-exchange identity.
++
++## Retained modes and omitted responses
++
++The delivered match is a direct Galerkin restriction to the complete f-mode multiplet.
++Other radial or angular modes are set to zero in the energy, not integrated out.
++Quadratic mode forcing can excite \(\ell=0\) and \(\ell=4\) modes, which affect the full stellar response at the same perturbative orders relevant to quartic theory.
++The delivered f-mode model should therefore not be described as a complete stellar response through third order in the external tidal field.
++
++For example, consider omitted stable canonical modes \(z_A\), with a potential containing
++
++\[
++\frac12\Omega_A^2z_A^2+\frac12K_{Aij}z_Au_iu_j.
++\]
++
++In a static elimination, their stationary values are \(z_A=-K_{Aij}u_iu_j/(2\Omega_A^2)\).
++Substitution produces an additional quartic term
++
++\[
++\Delta V_4=-\frac18\sum_A\frac{(K_{Aij}u_iu_j)^2}{\Omega_A^2},
++\]
++
++\[
++K^{\rm eff}_{ijkl}=K^{\rm direct}_{ijkl}
++-\sum_A\frac{
++K_{Aij}K_{Akl}+K_{Aik}K_{Ajl}+K_{Ail}K_{Ajk}}
++{\Omega_A^2}.
++\]
++
++Dynamical elimination instead contains frequency-dependent propagators and cannot generally be represented by that local coefficient near resonance.
++Neither of these omitted-mode corrections has been included in the delivered f-mode archive.
++The general solver accepts a full symmetric composite-index quartic tensor when such a calculation is supplied.
++
++## Physical validity and references
++
++Positive quartic coefficients can remove the artificial large-amplitude runaway of a cubic polynomial.
++They do not establish accuracy at large material strain, near trajectory crossing, near disruption, or outside the retained mode subspace.
++The density map must retain \(J>0\), and displacement-gradient diagnostics remain relevant after the quartic extension.
++A negative matched quartic should be reported as a failure of quartic coercivity, not replaced by its absolute value.
++
++The material energy and mode expansion follow the framework of Schenk et al., *Nonlinear mode coupling in rotating stars and the r-mode instability in neutron stars*, [arXiv:gr-qc/0101092](https://arxiv.org/abs/gr-qc/0101092).
++The formulas above are direct fourth variations with the package's real canonical-coordinate convention.
++Yu et al., *Beyond the linear tide*, [arXiv:2211.07002](https://arxiv.org/abs/2211.07002), discuss the artificial cubic-potential runaway in Appendix B and include perturbed self-gravity in four-mode coupling in Appendix D.
++Their phase-space amplitudes and coupling conventions differ from the canonical real coordinates used here.
++The sign and factorials of their tabulated coefficients must not be copied without that conversion.
+--- before/examples/quartic_comparison.py
++++ after/examples/quartic_comparison.py
+@@ -0,0 +1,138 @@
++"""Compare linear, cubic and quartic tides with identical initial states.
++
++Run from the package root with ``python -m examples.quartic_comparison``.
++The supplied quartic match contains one complete l=2 f-mode multiplet per
++star and assumes a fixed-Gamma1 EOS for each material element.
++"""
++
++import argparse
++import json
++from pathlib import Path
++
++import numpy as np
++
++from binary_tides import BinarySystem, NonlinearCouplings, Star
++from binary_tides.validity import deformation_metrics
++
++
++def _difference(reference, candidate, star):
++    if not np.array_equal(reference.t, candidate.t):
++        raise RuntimeError("The runs have different stopping times")
++    q0 = reference.diagnostics["quadrupoles"]
++    dq = candidate.diagnostics["quadrupoles"] - q0
++    scale = np.max(np.linalg.norm(q0, axis=(-2, -1)))
++    return {
++        "max_quadrupole_difference_over_peak_reference": float(
++            np.max(np.linalg.norm(dq, axis=(-2, -1))) / max(scale, 1e-30)),
++        "max_position_difference_over_Rstar": float(
++            np.max(np.linalg.norm(candidate.y[:3] - reference.y[:3], axis=0))
++            / star.radius),
++    }
++
++
++def _strain(result, system, star):
++    count = len(result.t)
++    u = result.y[system.u_slice].T.reshape(count, system.n_modes, 5)
++    selected = np.unique(np.r_[
++        np.linspace(0, count - 1, 41, dtype=int),
++        np.argmin(result.diagnostics["separation"]),
++        np.argmax(np.linalg.norm(u[:, 0], axis=-1)),
++    ])
++    # Both stars are identical and have identical zero-mode initial data.
++    metrics = deformation_metrics(star, u[selected, :len(star.omega)],
++                                  radial_samples=128, angular_order=8)
++    result.metadata["max_material_strain_sampled"] = float(
++        np.max(metrics["max_strain_sampled"]))
++    result.metadata["minimum_material_jacobian_sampled"] = float(
++        np.min(metrics["min_jacobian_sampled"]))
++    result.metadata["validity_sampling"] = {
++        "times": int(len(selected)),
++        "radial_points": int(metrics["radial_sample_count"]),
++        "directions": int(metrics["angular_sample_count"]),
++        "meaning": "Finite sampling of star 1, not a continuous global bound",
++    }
++
++
++def run(case="all", output=None, periods=2.0, samples=801,
++        coefficients=None, refine=False):
++    root = Path(__file__).resolve().parents[1]
++    output = Path(output) if output else root / "results/quartic"
++    output.mkdir(parents=True, exist_ok=True)
++    path = Path(coefficients) if coefficients else (
++        root / "data/nonlinear/MAMS0p15Msun-f-quartic-fixed-gamma.npz")
++    star = Star.load("MAMS0p15Msun", modes="f")
++    quartic = NonlinearCouplings.load(path, star)
++    if not np.any(quartic.quartic):
++        raise ValueError("Supply a matched archive containing nonzero quartic terms")
++    cubic = NonlinearCouplings.from_star(
++        star, quartic.kappa, quartic.beta,
++        provenance="Same cubic and quadratic-quadrupole coefficients as the quartic run")
++    systems = {
++        "linear": BinarySystem(star, star),
++        "cubic": BinarySystem(star, star, nonlinear=(cubic, cubic)),
++        "quartic": BinarySystem(star, star, nonlinear=(quartic, quartic)),
++    }
++    dynamical_time = np.sqrt(star.radius**3 / star.mass)
++    summary = {
++        "star": star.name, "modes": "One complete l=2 f-mode multiplet per star",
++        "coefficient_file": path.name,
++        "coefficient_provenance": json.loads(quartic.provenance),
++        "boundedness": quartic.boundedness_report(),
++        "comparison": "Identical orbital and zero-mode initial states",
++        "interpretation": "Restricted l=2 model with explicit material EOS closure",
++    }
++    cases = ("binary", "encounter") if case == "all" else (case,)
++    for name in cases:
++        linear = systems["linear"]
++        if name == "binary":
++            a = 7 * star.radius
++            initial = linear.eccentric_initial_state(a, 0.4, mode_initialization="zero")
++            end = periods * 2 * np.pi * np.sqrt(a**3 / linear.total_mass)
++        else:
++            initial = linear.encounter_initial_state(
++                4 * star.radius, 0.003 * np.sqrt(star.mass / star.radius),
++                25 * star.radius)
++            end = 2.1 * np.sqrt((25 * star.radius)**3 / linear.total_mass)
++        results = {}
++        for model, system in systems.items():
++            result = system.run(
++                initial.copy(), end, samples=samples, rtol=2e-10, atol=2e-13,
++                max_step=0.15 * dynamical_time, label=f"{name}_{model}_f")
++            _strain(result, system, star)
++            result.save(output / f"{name}_{model}_f.npz")
++            results[model] = result
++            print(name, model, "energy drift",
++                  result.metadata["energy_error_over_reference_scale"], flush=True)
++        summary[name] = {model: value.metadata for model, value in results.items()}
++        summary[name]["cubic_vs_linear"] = _difference(
++            results["linear"], results["cubic"], star)
++        summary[name]["quartic_vs_cubic"] = _difference(
++            results["cubic"], results["quartic"], star)
++        if refine:
++            refined = systems["quartic"].run(
++                initial.copy(), end, samples=samples, rtol=2e-12, atol=2e-15,
++                max_step=0.075 * dynamical_time, label=f"{name}_quartic_refined_f")
++            refined.save(output / f"{name}_quartic_refined_f.npz")
++            summary[name]["quartic_numerical_refinement"] = {
++                **_difference(results["quartic"], refined, star),
++                "metadata": refined.metadata,
++            }
++    with (output / "comparison-f.json").open("w") as handle:
++        json.dump(summary, handle, indent=2, allow_nan=False)
++        handle.write("\n")
++    return summary
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--case", choices=["all", "binary", "encounter"], default="all")
++    parser.add_argument("--periods", type=float, default=2.0)
++    parser.add_argument("--samples", type=int, default=801)
++    parser.add_argument("--output", type=Path)
++    parser.add_argument("--coefficients", type=Path)
++    parser.add_argument("--refine", action="store_true")
++    run(**vars(parser.parse_args()))
++
++
++if __name__ == "__main__":
++    main()
+--- before/examples/tidal_capture.py
++++ after/examples/tidal_capture.py
+@@ -109,12 +109,14 @@
+     binding_margin = abs(outgoing_interaction) + numerical_margin
+     reached_outgoing_radius = metadata["termination"] == "outbound_radius"
+ 
+-    # |E_int,A| <= sqrt(6 E_modes,A lambda_A M_B**2 / r**6).
++    # The initial expression is the linear interaction bound. The nonlinear
++    # branch below uses harmonic energy, which remains nonnegative.
++    energy_name = "E_modes" if binary.nonlinear is None else "E_modes_harmonic"
+     interaction_bound = float(
+         sum(
+             np.sqrt(
+                 6
+-                * diagnostics["E_modes"][-1, star_index]
++                * diagnostics[energy_name][-1, star_index]
+                 * star.lambda_static
+                 * binary.mass[1 - star_index] ** 2
+                 / diagnostics["separation"][-1] ** 6
+@@ -130,11 +132,12 @@
+         "not necessarily attainable by phases and not a bound on future energy exchange."
+     )
+     if binary.nonlinear is not None:
+-        # At fixed harmonic mode energies, the cubic internal energy can vary
+-        # with phase. Bound it as well as the full quadrupole interaction.
++        # At fixed harmonic mode energies the intrinsic nonlinear energy can
++        # vary with phase. Bound it and the full quadrupole interaction.
+         harmonic = diagnostics["E_modes_harmonic"][-1]
+         interaction_bound = 0.0
+         cubic_bound = 0.0
++        quartic_bound = 0.0
+         for index, (star, coefficients) in enumerate(zip(binary.stars, binary.nonlinear)):
+             twice_energy = 2 * harmonic[index]
+             weighted_beta = np.abs(coefficients.beta) / np.outer(star.omega, star.omega)
+@@ -144,12 +147,21 @@
+             interaction_bound += 0.5 * field_norm * (q1_bound + q2_bound)
+             denom = np.einsum("n,m,p->nmp", star.omega, star.omega, star.omega)
+             cubic_bound += np.linalg.norm(coefficients.kappa / denom) * twice_energy**1.5 / 6
++            if coefficients.has_quartic:
++                omega = np.repeat(star.omega, 5)
++                weighted_quartic = coefficients.quartic / (
++                    omega[:, None, None, None] * omega[None, :, None, None]
++                    * omega[None, None, :, None] * omega[None, None, None, :])
++                # Cauchy-Schwarz and sum_i (omega_i u_i)^2 <= 2 E_harmonic.
++                quartic_bound += np.linalg.norm(weighted_quartic) * twice_energy**2 / 24
+         upper_endpoint_energy = float(outgoing_energy + outgoing_interaction
+             + diagnostics["E_modes_cubic"][-1].sum() + cubic_bound
++            + diagnostics.get("E_modes_quartic", np.zeros_like(diagnostics["E_modes"]))[-1].sum()
++            + quartic_bound
+             + interaction_bound + numerical_margin)
+         phase_note = (
+             "Bound only at fixed outgoing harmonic energies and separation, including "
+-            "bounds on cubic internal energy and the quadratic quadrupole. "
++            "bounds on cubic and quartic internal energy and the quadratic quadrupole. "
+             "Harmonic energies are not conserved by nonlinear evolution."
+         )
+     metadata.update(
+--- before/plot_quartic_comparison.py
++++ after/plot_quartic_comparison.py
+@@ -0,0 +1,99 @@
++"""Plot the saved quartic comparisons and the isolated stellar potential."""
++
++import argparse
++from pathlib import Path
++
++import matplotlib
++matplotlib.use("Agg")
++import matplotlib.pyplot as plt
++import numpy as np
++
++from binary_tides import NonlinearCouplings, Star
++from binary_tides.validity import deformation_metrics
++
++
++def plot(directory):
++    root = Path(__file__).resolve().parent
++    directory = Path(directory)
++    star = Star.load("MAMS0p15Msun", modes="f")
++    matched = NonlinearCouplings.load(
++        root / "data/nonlinear/MAMS0p15Msun-f-quartic-fixed-gamma.npz", star)
++    plt.rcParams.update({"font.size": 11, "axes.spines.top": False,
++                         "axes.spines.right": False, "savefig.dpi": 180})
++    colors = {"linear": "#788390", "cubic": "#bf6550", "quartic": "#1a7a82"}
++    fig, axes = plt.subplots(2, 2, figsize=(11, 7), constrained_layout=True)
++    for col, case in enumerate(("binary", "encounter")):
++        data = {}
++        for model in colors:
++            with np.load(directory / f"{case}_{model}_f.npz", allow_pickle=False) as saved:
++                data[model] = {key: saved[key] for key in ("t", "diag_quadrupoles")}
++        tdyn = np.sqrt(star.radius**3 / star.mass)
++        scale = star.mass * star.radius**2
++        for model, saved in data.items():
++            axes[0, col].plot(saved["t"] / tdyn,
++                np.linalg.norm(saved["diag_quadrupoles"][:, 0], axis=(-2, -1)) / scale,
++                color=colors[model], label=model.capitalize(), lw=1.5)
++        reference = data["cubic"]["diag_quadrupoles"][:, 0]
++        difference = data["quartic"]["diag_quadrupoles"][:, 0] - reference
++        peak = np.linalg.norm(reference, axis=(-2, -1)).max()
++        axes[1, col].plot(data["quartic"]["t"] / tdyn,
++            100 * np.linalg.norm(difference, axis=(-2, -1)) / peak,
++            color=colors["quartic"], lw=1.5)
++        axes[0, col].set_title("Bound binary" if case == "binary" else "First encounter")
++        axes[1, col].set_xlabel(r"$t / \sqrt{R_\star^3/(GM_\star)}$")
++        axes[0, col].legend(frameon=False)
++        for ax in axes[:, col]:
++            ax.grid(alpha=0.15)
++    axes[0, 0].set_ylabel(r"$\|Q_1\|/(M_\star R_\star^2)$")
++    axes[1, 0].set_ylabel("Quadrupole difference norm / peak cubic (%)")
++    fig.suptitle(r"Matched f-mode tides with a fixed material $\Gamma_1$ closure")
++    fig.savefig(directory / "quartic-comparison.png")
++    plt.close(fig)
++
++    # A fixed tensor direction makes the cubic instability visible.
++    unit = np.zeros((1, 5))
++    unit[0, 0] = 1
++    cubic = float(matched.cubic_energy(unit))
++    if cubic == 0:
++        return
++    adverse = -np.sign(cubic) * unit
++    # V2+V3 has a local maximum at amplitude_barrier along this direction.
++    amplitude_barrier = star.omega[0]**2 / (3 * abs(cubic))
++    energy_scale = 0.5 * star.omega[0]**2 * amplitude_barrier**2
++    sample = np.linspace(0, 3.0, 501)
++    u = sample[:, None, None] * amplitude_barrier * adverse[None]
++    v2 = 0.5 * star.omega[0]**2 * np.sum(u*u, axis=(-2, -1))
++    v3 = matched.cubic_energy(u)
++    v4 = matched.quartic_energy(u)
++    strain_at_barrier = float(deformation_metrics(
++        star, amplitude_barrier * adverse, radial_samples=None,
++        angular_order=10)["max_strain_sampled"])
++    weak_limit = 0.1 / strain_at_barrier
++    fig, ax = plt.subplots(figsize=(8, 5), constrained_layout=True)
++    ax.plot(sample, v2 / energy_scale, color=colors["linear"], label=r"$V_2$")
++    ax.plot(sample, (v2 + v3) / energy_scale, color=colors["cubic"], label=r"$V_2+V_3$")
++    ax.plot(sample, (v2 + v3 + v4) / energy_scale, color=colors["quartic"],
++            label=r"$V_2+V_3+V_4$")
++    ax.axhline(0, color="#777777", lw=0.7)
++    ax.axvline(1, color=colors["cubic"], ls=":", lw=1)
++    ax.axvspan(0, min(weak_limit, 3), color="#78ac9d", alpha=0.2,
++               label="Sampled strain below 0.1 along this ray")
++    ax.set(xlabel="Amplitude / cubic barrier amplitude",
++           ylabel="Potential / harmonic energy at cubic barrier",
++           title="Polynomial boundedness and the separate weak-strain domain")
++    # Show the cubic runaway without flattening it under the quartic growth.
++    ax.set_ylim(-10, 12)
++    ax.text(0.04, 0.05,
++        "Large amplitudes extrapolate the polynomial.\nThey are not validated stellar configurations.",
++        transform=ax.transAxes, fontsize=10)
++    ax.legend(frameon=False, fontsize=10, loc="upper left")
++    ax.grid(alpha=0.15)
++    fig.savefig(directory / "quartic-potential.png")
++    plt.close(fig)
++
++
++if __name__ == "__main__":
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--directory", type=Path,
++                        default=Path(__file__).resolve().parent / "results/quartic")
++    plot(parser.parse_args().directory)
+--- before/run_examples.py
++++ after/run_examples.py
+@@ -28,9 +28,9 @@
+     parser.add_argument("--max-step-dyn", type=float, default=0.12)
+     parser.add_argument("--output", type=Path, default=Path(__file__).parent / "results")
+     parser.add_argument("--nonlinear-couplings1", type=Path,
+-                        help="Fingerprint-checked canonical coupling archive for star 1")
++                        help="Cubic or quartic canonical coupling archive for star 1")
+     parser.add_argument("--nonlinear-couplings2", type=Path,
+-                        help="Fingerprint-checked canonical coupling archive for star 2")
++                        help="Cubic or quartic canonical coupling archive for star 2")
+     args = parser.parse_args()
+     if (args.nonlinear_couplings1 is None) != (args.nonlinear_couplings2 is None):
+         parser.error("Supply nonlinear coupling archives for both stars")
+--- before/tests/test_quartic.py
++++ after/tests/test_quartic.py
+@@ -0,0 +1,297 @@
++"""Independent Hamiltonian checks of the quartic extension.
++
++The coefficients in these tests are synthetic and are not stellar matches.
++The two-multiplet fixture retains three distinct mixed radial invariants.
++"""
++
++from dataclasses import replace
++from itertools import permutations
++from pathlib import Path
++import sys
++import tempfile
++from types import SimpleNamespace
++import unittest
++
++import numpy as np
++from numpy.testing import assert_allclose
++from scipy.integrate import solve_ivp
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
++from binary_tides import BASIS, BinarySystem, Star
++from binary_tides.nonlinear import NonlinearCouplings, CONVENTION
++
++
++def first_modes(star, count):
++    return replace(star, **{
++        name: getattr(star, name)[:count].copy()
++        for name in ("omega", "n_pg", "N", "D", "xi_r", "xi_h")
++    })
++
++
++def symmetric_derivative_tensor(raw):
++    """Differentiate a homogeneous quartic polynomial by summing 24 orders."""
++    return sum(raw.transpose(order) for order in permutations(range(4)))
++
++
++def isotropic_quartic(dimension, strength):
++    """Return the fourth derivative of strength * (x.x)^2."""
++    eye = np.eye(dimension)
++    return symmetric_derivative_tensor(strength * np.einsum("ij,kl->ijkl", eye, eye))
++
++
++def mixed_quartic(strengths):
++    """Fourth derivative from independent Cartesian trace definitions."""
++    p0 = np.diag([1.0] * 5 + [0.0] * 5)
++    p1 = np.eye(10) - p0
++    mixed = np.block([[np.zeros((5, 5)), np.eye(5) / 2],
++                      [np.eye(5) / 2, np.zeros((5, 5))]])
++    raw = strengths[0] * np.einsum("ij,kl->ijkl", p0, p0)
++    raw += strengths[1] * np.einsum("ij,kl->ijkl", p1, p1)
++    raw += strengths[2] * np.einsum("ij,kl->ijkl", p0, p1)
++    raw += strengths[3] * np.einsum("ij,kl->ijkl", mixed, mixed)
++    matrices = np.concatenate((BASIS, BASIS))
++    trace = np.einsum("aij,bjk,ckl,dli->abcd", matrices, matrices, matrices, matrices)
++    trace[5:, :, :, :] = 0
++    trace[:, 5:, :, :] = 0
++    trace[:, :, :5, :] = 0
++    trace[:, :, :, :5] = 0
++    raw += strengths[4] * trace
++    return symmetric_derivative_tensor(raw)
++
++
++def rotate(u, matrix):
++    tensors = np.einsum("na,aij->nij", u, BASIS)
++    return np.einsum("nij,aij->na", matrix @ tensors @ matrix.T, BASIS)
++
++
++class QuarticHamiltonianTests(unittest.TestCase):
++    @classmethod
++    def setUpClass(cls):
++        cls.star = first_modes(Star.load("MAMS0p15Msun"), 2)
++        cls.companion = Star.load("MAMS0p3Msun", modes="none")
++        cls.strengths = np.array([1.4, 0.9, 0.5, -0.15, 0.24]) * 2e4
++        raw = np.arange(8).reshape(2, 2, 2) - 2
++        cls.kappa = sum(raw.transpose(p) for p in permutations(range(3))) * 9
++        cls.couplings = NonlinearCouplings.from_star(
++            cls.star, cls.kappa, quartic=mixed_quartic(cls.strengths),
++            provenance="Synthetic quartic invariant fixture for verification only",
++        )
++        cls.system = BinarySystem(cls.star, cls.companion, nonlinear=(
++            cls.couplings, NonlinearCouplings.zeros(cls.companion),
++        ))
++
++    def state(self):
++        system = self.system
++        state = system.initial_state([1.1, -0.7, 0.6], [0.04, 0.37, -0.08])
++        rng = np.random.default_rng(24401)
++        state[system.u_slice] = rng.normal(scale=0.002, size=system.n_coords)
++        state[system.p_slice] = rng.normal(scale=0.003, size=system.n_coords)
++        return state
++
++    def direct_quartic(self, u):
++        a, b = np.einsum("na,aij->nij", u, BASIS)
++        g = self.strengths
++        return (g[0] * np.trace(a @ a)**2 + g[1] * np.trace(b @ b)**2
++                + g[2] * np.trace(a @ a) * np.trace(b @ b)
++                + g[3] * np.trace(a @ b)**2 + g[4] * np.trace(a @ a @ b @ b))
++
++    def direct_potential(self, position, u):
++        system = self.system
++        radius = np.linalg.norm(position)
++        direction = position / radius
++        matrices = np.einsum("na,aij->nij", u, BASIS)
++        field = self.companion.mass * (np.eye(3) - 3*np.outer(direction, direction)) / radius**3
++        q = np.einsum("n,nij->ij", self.star.coupling, matrices)
++        cubic = 0.0
++        for a in range(2):
++            for b in range(2):
++                q += self.couplings.beta[a, b] * (
++                    (matrices[a] @ matrices[b] + matrices[b] @ matrices[a]) / 2
++                    - np.eye(3)*np.trace(matrices[a] @ matrices[b])/3)
++                for c in range(2):
++                    cubic += self.kappa[a, b, c]*np.trace(matrices[a] @ matrices[b] @ matrices[c])/6
++        return (-np.prod(system.mass)/radius + np.sum(system.omega[:, None]**2*u*u)/2
++                + cubic + self.direct_quartic(u) + np.sum(field*q)/2)
++
++    def test_dense_tensor_retains_all_three_mixed_radial_invariants(self):
++        rng = np.random.default_rng(713)
++        for _ in range(7):
++            u = rng.normal(size=(2, 5))
++            assert_allclose(self.couplings.quartic_energy(u), self.direct_quartic(u), rtol=3e-15)
++        q = np.einsum("a,aij->ij", rng.normal(size=5), BASIS)
++        assert_allclose(np.trace(q @ q @ q @ q), np.trace(q @ q)**2/2, rtol=3e-15)
++
++    def test_quartic_force_and_hessian_match_cartesian_energy_differences(self):
++        _, _, u, _ = self.system.unpack(self.state())
++        step = 2e-6
++        derivative = np.zeros_like(u)
++        hessian = np.empty((u.size, u.size))
++        for index in range(u.size):
++            delta = np.zeros_like(u)
++            delta.ravel()[index] = step
++            derivative.ravel()[index] = (self.direct_quartic(u+delta)-self.direct_quartic(u-delta))/(2*step)
++            hessian[:, index] = (
++                self.couplings.quartic_gradient(u+delta)-self.couplings.quartic_gradient(u-delta)
++            ).ravel()/(2*step)
++        assert_allclose(self.couplings.quartic_gradient(u), derivative, rtol=3e-6, atol=3e-10)
++        assert_allclose(self.couplings.quartic_hessian(u), hessian, rtol=3e-6, atol=3e-8)
++        assert_allclose(np.sum(u*self.couplings.quartic_gradient(u)), 4*self.direct_quartic(u), rtol=3e-15)
++
++    def test_full_potential_and_orbital_modal_forces_are_common_hamiltonian(self):
++        system = self.system
++        position, _, u, _ = system.unpack(self.state())
++        assert_allclose(system.potential(position, u), self.direct_potential(position, u), rtol=3e-15)
++        step = 2e-6
++        expected_modal = np.zeros_like(u)
++        for index in range(u.size):
++            delta = np.zeros_like(u)
++            delta.ravel()[index] = step
++            expected_modal.ravel()[index] = -(
++                self.direct_potential(position, u+delta)-self.direct_potential(position, u-delta)
++            )/(2*step)
++        expected_orbital = np.array([
++            -(self.direct_potential(position+step*axis, u)-self.direct_potential(position-step*axis, u))/(2*step)
++            for axis in np.eye(3)
++        ])
++        assert_allclose(system.mode_acceleration(position, u), expected_modal, rtol=3e-6, atol=4e-10)
++        assert_allclose(system.mu*system.acceleration(position, u), expected_orbital, rtol=3e-9, atol=5e-12)
++
++    def test_stiffness_includes_quartic_hessian_and_static_initialization(self):
++        system = self.system
++        position, velocity, u, _ = system.unpack(self.state())
++        numerical = np.empty((u.size, u.size))
++        step = 1e-6
++        for index in range(u.size):
++            delta = np.zeros_like(u)
++            delta.ravel()[index] = step
++            numerical[:, index] = -(
++                system.mode_acceleration(position, u+delta)-system.mode_acceleration(position, u-delta)
++            ).ravel()/(2*step)
++        assert_allclose(system.mode_stiffness(position, u), numerical, rtol=2e-6, atol=5e-8)
++        initial = system.initial_state(position, velocity, mode_initialization="adiabatic")
++        assert_allclose(system.mode_acceleration(position, system.unpack(initial)[2]), 0, atol=2e-13)
++
++    def test_rotation_covariance_and_internal_torque(self):
++        system = self.system
++        position, velocity, u, p = system.unpack(self.state())
++        axis = np.array([1., 2., -3.])/np.sqrt(14)
++        skew = np.array([[0., -axis[2], axis[1]], [axis[2], 0., -axis[0]], [-axis[1], axis[0], 0.]])
++        angle = 0.62
++        rotation = np.eye(3)+np.sin(angle)*skew+(1-np.cos(angle))*(skew@skew)
++        assert_allclose(self.couplings.quartic_gradient(rotate(u, rotation)),
++                        rotate(self.couplings.quartic_gradient(u), rotation), rtol=8e-14, atol=2e-15)
++        assert_allclose(system.mode_acceleration(rotation@position, rotate(u, rotation)),
++                        rotate(system.mode_acceleration(position, u), rotation), rtol=8e-14, atol=2e-15)
++        matrices = np.einsum("na,aij->nij", u, BASIS)
++        infinitesimal = np.einsum("nij,aij->na", skew@matrices-matrices@skew, BASIS)
++        assert_allclose(np.sum(self.couplings.quartic_gradient(u)*infinitesimal), 0, atol=2e-17)
++
++    def test_quartic_trajectory_conserves_hamiltonian_and_angular_momentum(self):
++        system = self.system
++        state = self.state()
++        result = solve_ivp(system.rhs, (0, 0.8), state, method="DOP853", rtol=2e-11, atol=2e-13,
++                           t_eval=np.linspace(0, 0.8, 33))
++        self.assertTrue(result.success)
++        diagnostics = system.diagnostics(result.t, result.y)
++        energy = diagnostics["E_total"]
++        angular = diagnostics["J_total"]
++        self.assertLess(np.max(np.abs(energy-energy[0])), 3e-11)
++        self.assertLess(np.max(np.linalg.norm(angular-angular[0], axis=1)), 3e-11)
++        position, velocity, u, p = system.unpack(state)
++        expected = system.mu*np.dot(velocity, velocity)/2+np.sum(p*p)/2+self.direct_potential(position, u)
++        assert_allclose(energy[0], expected, rtol=3e-15)
++
++    def test_v2_archive_roundtrip_and_original_v1_compatibility(self):
++        with tempfile.TemporaryDirectory() as directory:
++            path = Path(directory)/"quartic.npz"
++            self.couplings.save(path)
++            restored = NonlinearCouplings.load(path, self.star)
++            assert_allclose(restored.quartic, self.couplings.quartic, rtol=0, atol=0)
++            legacy = Path(directory)/"legacy.npz"
++            np.savez(legacy, archive_version=np.array(1, dtype=np.int64), convention=np.asarray(CONVENTION),
++                     fingerprint=np.asarray(self.couplings.fingerprint), provenance=np.asarray("Legacy fixture"),
++                     kappa=self.couplings.kappa, beta=self.couplings.beta)
++            old = NonlinearCouplings.load(legacy, self.star)
++            u = self.system.unpack(self.state())[2]
++            self.assertEqual(old.quartic_energy(u), 0)
++            assert_allclose(old.intrinsic_energy(u), self.couplings.cubic_energy(u), rtol=0, atol=0)
++
++    def test_capture_phase_bound_includes_quartic_internal_energy(self):
++        from examples.tidal_capture import _record_capture_diagnostics
++        system = self.system
++        state = self.state()
++        diagnostics = system.diagnostics(np.array([0.]), state[:, None])
++        result = SimpleNamespace(diagnostics=diagnostics, metadata={
++            "max_abs_energy_error": 0.0, "termination": "outbound_radius",
++            "E_orb_initial": float(diagnostics["E_orb"][0]),
++        })
++        _record_capture_diagnostics(system, result, 3.0, 0.01, 12.0)
++        bound = result.metadata["endpoint_orbital_energy_upper_bound"]
++        self.assertTrue(np.isfinite(bound))
++        self.assertIn("quartic", result.metadata["endpoint_phase_bound_note"])
++        harmonic = diagnostics["E_modes_harmonic"][0].sum()
++        total = diagnostics["E_total"][0]
++        position = state[:3]
++        rng = np.random.default_rng(3197)
++        for _ in range(32):
++            # Draw arbitrary phases and mode populations at the SAME total
++            # harmonic energy, retaining both coordinate and momentum parts.
++            z = rng.normal(size=2*system.n_coords)
++            z *= np.sqrt(2*harmonic)/np.linalg.norm(z)
++            u = z[:system.n_coords].reshape(system.n_modes, 5)/system.omega[:, None]
++            nonlinear_and_interaction = (self.direct_potential(position, u)
++                + np.prod(system.mass)/np.linalg.norm(position)
++                - np.sum(system.omega[:, None]**2*u*u)/2)
++            possible_orbital = total-harmonic-nonlinear_and_interaction
++            self.assertLessEqual(possible_orbital, bound+1e-14)
++
++    def test_positive_certificate_and_negative_ray_are_not_confused(self):
++        star = Star.load("MAMS0p15Msun", modes="f")
++        positive = NonlinearCouplings.from_star(star, np.ones((1, 1, 1))*20,
++                    beta=np.zeros((1, 1)), quartic=isotropic_quartic(5, 3))
++        report = positive.boundedness_report(random_samples=0)
++        self.assertEqual(report["status"], "strictly_positive_quartic")
++        self.assertGreater(report["quartic_invariant_coefficient"], 0)
++        self.assertEqual(report["method"], "single_multiplet_invariant")
++        pair_positive = NonlinearCouplings.from_star(self.star, np.zeros((2, 2, 2)),
++                    beta=np.zeros((2, 2)), quartic=isotropic_quartic(10, 3))
++        pair_report = pair_positive.boundedness_report(random_samples=0)
++        self.assertEqual(pair_report["status"], "strictly_positive_quartic")
++        self.assertGreater(pair_report["quartic_pair_min_eigenvalue"], 0)
++        negative = NonlinearCouplings.from_star(star, np.zeros((1, 1, 1)),
++                    beta=np.zeros((1, 1)), quartic=isotropic_quartic(5, -3))
++        report = negative.boundedness_report(random_samples=0)
++        self.assertEqual(report["status"], "unbounded_quartic")
++        direction = np.asarray(report["negative_direction"]).reshape(1, 5)
++        self.assertLess(negative.quartic_energy(direction), 0)
++        cubic = NonlinearCouplings.from_star(star, np.ones((1, 1, 1)))
++        self.assertEqual(cubic.boundedness_report()["status"], "unbounded_cubic")
++
++    def test_indefinite_pair_matrix_is_not_a_false_unboundedness_claim(self):
++        # tr(A A B B)=||A B||_F^2 >=0, although its fully symmetric pair
++        # matrix need not be positive. A negative matrix eigenvalue alone is
++        # therefore not a directional unboundedness witness.
++        tensor = mixed_quartic([0, 0, 0, 0, 1])
++        coefficients = NonlinearCouplings.from_star(self.star, np.zeros((2, 2, 2)),
++                        beta=np.zeros((2, 2)), quartic=tensor)
++        report = coefficients.boundedness_report(random_samples=64)
++        self.assertEqual(report["status"], "inconclusive")
++        self.assertLess(report["quartic_pair_min_eigenvalue"], 0)
++
++    def test_invalid_quartic_inputs_are_rejected(self):
++        valid = mixed_quartic(self.strengths)
++        for invalid in (valid[:-1], valid.astype(complex), valid*np.nan):
++            with self.assertRaises(ValueError):
++                NonlinearCouplings.from_star(self.star, self.kappa, quartic=invalid)
++        asymmetric = valid.copy()
++        asymmetric[0, 1, 2, 3] += 1
++        with self.assertRaises(ValueError):
++            NonlinearCouplings.from_star(self.star, self.kappa, quartic=asymmetric)
++        anisotropic = np.zeros_like(valid)
++        anisotropic[0, 0, 0, 0] = 1
++        with self.assertRaisesRegex(ValueError, "rotational"):
++            NonlinearCouplings.from_star(self.star, self.kappa, quartic=anisotropic)
++
++
++if __name__ == "__main__":
++    unittest.main()
+--- before/tests/test_quartic_matching.py
++++ after/tests/test_quartic_matching.py
+@@ -0,0 +1,175 @@
++"""Fourth variations checked against exact material and Newtonian energies."""
++
++from decimal import Decimal, localcontext
++from pathlib import Path
++import sys
++import unittest
++
++import numpy as np
++from numpy.testing import assert_allclose
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
++from binary_tides.quartic_matching import (
++    quartic_pressure_density, quartic_gravity_pair_kernel,
++    pressure_self_coupling, gravity_self_coupling, isotropic_quartic_tensor,
++)
++
++
++def determinant(matrix):
++    return (matrix[0][0]*(matrix[1][1]*matrix[2][2]-matrix[1][2]*matrix[2][1])
++            - matrix[0][1]*(matrix[1][0]*matrix[2][2]-matrix[1][2]*matrix[2][0])
++            + matrix[0][2]*(matrix[1][0]*matrix[2][1]-matrix[1][1]*matrix[2][0]))
++
++
++def integrate(values, radius):
++    return np.sum((values[:-1]+values[1:])*np.diff(radius)/2)
++
++
++class QuarticMatchingTests(unittest.TestCase):
++    def test_pressure_density_from_exact_determinant_energy_with_variable_eos(self):
++        # This mixture has nonzero first AND second adiabatic Gamma derivatives.
++        # Exact U(J)=sum p_i/(gamma_i-1) J^(1-gamma_i) is differentiated,
++        # rather than any formula for f'''' or the determinant invariants.
++        matrix = np.array([[0.7, 0.3, -0.2], [-0.4, 0.2, 0.1], [0.15, -0.25, 0.4]])
++        with localcontext() as context:
++            context.prec = 90
++            D = Decimal
++            pressure_parts = (D("1.4"), D("0.6"))
++            powers = (D(2), D(5)/3)
++            pressure = sum(pressure_parts)
++            gamma = sum(p*g for p, g in zip(pressure_parts, powers))/pressure
++            moment2 = sum(p*g*g for p, g in zip(pressure_parts, powers))/pressure
++            moment3 = sum(p*g*g*g for p, g in zip(pressure_parts, powers))/pressure
++            first = moment2-gamma*gamma
++            second = moment3-3*gamma*moment2+2*gamma**3
++            self.assertNotEqual(second, 0)
++            A = [[D(str(value)) for value in row] for row in matrix]
++            h = D("1e-10")
++
++            def energy(q):
++                J = determinant([[D(i == j)+q*A[i][j] for j in range(3)] for i in range(3)])
++                return sum(p/(g-1)*J**(1-g) for p, g in zip(pressure_parts, powers))
++
++            fourth = (energy(2*h)-4*energy(h)+6*energy(0)-4*energy(-h)+energy(-2*h))/h**4
++            expected = float(fourth/24)
++        actual = quartic_pressure_density(matrix, float(pressure), float(gamma), float(first), float(second))
++        assert_allclose(actual, expected, rtol=6e-14, atol=1e-15)
++        incomplete = quartic_pressure_density(matrix, float(pressure), float(gamma), float(first), 0)
++        self.assertGreater(abs(actual-incomplete), 1e-5)
++
++    def test_gravity_kernel_from_exact_pair_energy_fourth_derivative(self):
++        separation = np.array([1.1, -0.7, 0.4])
++        displacement = np.array([-0.2, 0.3, 0.13])
++        with localcontext() as context:
++            context.prec = 90
++            D = Decimal
++            d = [D(str(v)) for v in separation]
++            v = [D(str(v)) for v in displacement]
++            h = D("1e-10")
++
++            def potential(q):
++                return 1/sum((a+q*b)**2 for a, b in zip(d, v)).sqrt()
++
++            fourth = (potential(2*h)-4*potential(h)+6*potential(0)-4*potential(-h)+potential(-2*h))/h**4
++        assert_allclose(quartic_gravity_pair_kernel(separation, displacement), float(fourth), rtol=3e-14)
++        assert_allclose(quartic_gravity_pair_kernel(separation, 1.7*separation),
++                        24*1.7**4/np.linalg.norm(separation), rtol=2e-14)
++        self.assertEqual(quartic_gravity_pair_kernel(np.zeros(3), np.zeros(3)), 0)
++        with self.assertRaises(ValueError):
++            quartic_gravity_pair_kernel(np.zeros(3), np.ones(3))
++
++    def test_discrete_homology_recovers_full_binding_energy(self):
++        # Every pair scales by 1+q, so W(q)=W0/(1+q) for any mass cloud.
++        rng = np.random.default_rng(309)
++        positions = rng.normal(size=(11, 3))
++        masses = rng.uniform(0.2, 1.0, size=11)
++        difference = positions[:, None]-positions[None, :]
++        distance = np.linalg.norm(difference, axis=-1)
++        inverse = np.divide(1, distance, out=np.zeros_like(distance), where=distance > 0)
++        mass_product = masses[:, None]*masses[None, :]
++        binding = -np.sum(mass_product*inverse)/2
++        fourth = -np.sum(mass_product*quartic_gravity_pair_kernel(difference, difference))/2
++        assert_allclose(fourth, 24*binding, rtol=3e-15)
++
++    def test_affine_pressure_match_and_canonical_fourth_derivative_factor(self):
++        radius = np.linspace(0, 1, 67)**1.3
++        pressure = 1-radius**2
++        gamma = 1.5+0.2*radius
++        actual = pressure_self_coupling(radius, pressure, gamma, 0.13, -0.2,
++                                        2*radius, radius)
++        # The affine field has tr(A)=0, tr(A²)=15/(2pi), independent of angle.
++        expected = 675/(4*np.pi**2)*4*np.pi*integrate(pressure*gamma*radius**2, radius)
++        assert_allclose(actual, expected, rtol=3e-14)
++        for factor in (-1.8, 0.4):
++            changed = pressure_self_coupling(radius, pressure, gamma, 0.13, -0.2,
++                                             factor*2*radius, factor*radius)
++            assert_allclose(changed, factor**4*actual, rtol=3e-14)
++
++    def test_full_affine_gravity_matches_exact_deformed_sphere_and_converges(self):
++        # For xi=grad(r²Y20), the exact affine ellipsoid energy has
++        # K0000=45 W0/(14pi²). This holds for every spherical density.
++        density = 0.7
++        binding = -16*np.pi**2*density**2/15
++        exact = 45*binding/(14*np.pi**2)
++        errors = []
++        for size in (33, 65, 129):
++            radius = np.linspace(0, 1, size)
++            value = gravity_self_coupling(radius, np.full(size, density), 2*radius, radius,
++                                          angular_points=64)
++            errors.append(abs(value-exact))
++        self.assertLess(errors[-1]/abs(exact), 5e-4)
++        self.assertLess(errors[1], errors[0]/2.8)
++        self.assertLess(errors[2], errors[1]/2.8)
++        self.assertLess(value, 0)
++
++    def test_gravity_normalization_density_and_length_scalings(self):
++        radius = np.linspace(0, 1, 35)
++        density = (1-radius**2)**2
++        radial, horizontal = 2*radius+0.1*radius**3, radius-0.12*radius**3
++        original = gravity_self_coupling(radius, density, radial, horizontal, angular_points=32)
++        scaled = gravity_self_coupling(radius, 1.7*density, -1.3*radial, -1.3*horizontal, angular_points=32)
++        assert_allclose(scaled, 1.7**2*1.3**4*original, rtol=5e-13)
++        length = 2.2
++        changed = gravity_self_coupling(length*radius, density, length*radial, length*horizontal, angular_points=32)
++        assert_allclose(changed, length**5*original, rtol=5e-13)
++
++    def test_complete_single_multiplet_angular_tensor(self):
++        rng = np.random.default_rng(9)
++        K0000 = 3.2
++        tensor = isotropic_quartic_tensor(K0000)
++        for _ in range(5):
++            direction = rng.normal(size=5)
++            actual = np.einsum("abcd,a,b,c,d", tensor, direction, direction, direction, direction)
++            assert_allclose(actual, K0000*np.dot(direction, direction)**2, rtol=2e-15)
++
++    def test_eos_inputs_and_multi_radial_scope_are_explicit(self):
++        for bad in (None, np.nan, 1j):
++            with self.assertRaises(ValueError):
++                quartic_pressure_density(np.eye(3), 1, 1.7, 0, bad)
++        radius = np.linspace(0, 1, 9)
++        radial = np.stack((radius, 2*radius))
++        with self.assertRaisesRegex(ValueError, "one complete"):
++            gravity_self_coupling(radius, 1-radius, radial, radial/2)
++        with self.assertRaisesRegex(ValueError, "one complete"):
++            pressure_self_coupling(radius, 1-radius, 1.7, 0, 0, radial, radial/2)
++
++    def test_density_interface_allows_continuous_displacement_but_rejects_horizontal_jump(self):
++        # A density jump is represented by two one-sided values at one radius.
++        # The pair-energy Taylor expansion still needs the displacement to
++        # agree there, so that relative displacement vanishes with separation.
++        inner = np.linspace(0, 0.4, 17)
++        outer = np.linspace(0.4, 1, 21)
++        radius = np.concatenate((inner, outer))
++        density = np.concatenate((np.ones(len(inner)), np.full(len(outer), 0.3)))
++        radial, horizontal = 2*radius, radius.copy()
++        value = gravity_self_coupling(radius, density, radial, horizontal, angular_points=24)
++        self.assertTrue(np.isfinite(value))
++        self.assertLess(value, 0)
++        discontinuous = horizontal.copy()
++        discontinuous[len(inner):] += 0.1
++        with self.assertRaisesRegex(ValueError, "continuous displacement"):
++            gravity_self_coupling(radius, density, radial, discontinuous, angular_points=24)
++
++
++if __name__ == "__main__":
++    unittest.main()

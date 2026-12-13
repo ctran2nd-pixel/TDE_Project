@@ -1,0 +1,15 @@
+{
+  "case": "8M_40R",
+  "degree": 2,
+  "locator": "scout omega_int full-operator Rayleigh functional, approximate only",
+  "raw_scout_omega": 1.9869030746974445,
+  "scout_omega_int": 2.8840796990746895,
+  "window": [
+    2.8263981050931957,
+    2.9417612930561834
+  ],
+  "estimated_g_count": 68.42428518790454,
+  "n_freq_each": 700,
+  "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh",
+  "note": "Additional full-physics calibration because raw pressure-isolated omega can be displaced substantially. No accepted catalog yet."
+}

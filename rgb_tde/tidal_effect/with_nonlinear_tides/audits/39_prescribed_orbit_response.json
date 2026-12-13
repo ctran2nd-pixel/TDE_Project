@@ -1,0 +1,98 @@
+{
+  "units": "G=M_sun=R_sun=1",
+  "interval_note": "Modal ODE and Fourier quadrature use identical [0, saved point-mass outward R=R0 time]. Coupled energies are separately evaluated at their own outward R=R0 time.",
+  "point_mass_duration": 68.1899653957948,
+  "coupled_duration": 68.61651923754205,
+  "reintegrated_point_mass_outbound_radius_error": -2.149391775674303e-13,
+  "reintegrated_point_mass_max_saved_position_error": 2.3675078436758887e-13,
+  "initial_position_difference": 0.0,
+  "initial_velocity_difference": 0.0,
+  "prescribed_f_energy_one_star_ode": 3.795718069497163e-05,
+  "prescribed_all_modes_energy_one_star_ode": 3.7957212967231445e-05,
+  "coupled_f_energy_one_star": 3.845445592050542e-05,
+  "coupled_all_modes_energy_one_star": 3.845448807577809e-05,
+  "coupled_f_energy_fractional_change_vs_prescribed": 0.01310095261104749,
+  "coupled_all_modes_energy_fractional_change_vs_prescribed": 0.013100938390180117,
+  "quadrature_convergence": [
+    {
+      "samples": 32769,
+      "f_mode_energy_one_star": 3.795718069497412e-05,
+      "f_mode_energy_relative_error_vs_ode": 6.572520305780927e-14,
+      "f_mode_phase_space_relative_error_vs_ode": 1.7713610230246762e-13,
+      "all_modes_energy_one_star": 3.795721296723393e-05,
+      "all_modes_energy_relative_error_vs_ode": 6.550315845288424e-14
+    },
+    {
+      "samples": 65537,
+      "f_mode_energy_one_star": 3.795718069497205e-05,
+      "f_mode_energy_relative_error_vs_ode": 1.1102230246251565e-14,
+      "f_mode_phase_space_relative_error_vs_ode": 1.7772197446900968e-13,
+      "all_modes_energy_one_star": 3.7957212967231865e-05,
+      "all_modes_energy_relative_error_vs_ode": 1.1102230246251565e-14
+    },
+    {
+      "samples": 131073,
+      "f_mode_energy_one_star": 3.795718069497174e-05,
+      "f_mode_energy_relative_error_vs_ode": 2.886579864025407e-15,
+      "f_mode_phase_space_relative_error_vs_ode": 1.7499144746333334e-13,
+      "all_modes_energy_one_star": 3.795721296723155e-05,
+      "all_modes_energy_relative_error_vs_ode": 2.886579864025407e-15
+    }
+  ],
+  "prescribed_mode_energies_one_star": [
+    3.795718069497163e-05,
+    3.227213376812677e-11,
+    1.2560501365902712e-16,
+    4.1578696928642117e-19,
+    4.528554153023351e-21,
+    3.9958732207924933e-22,
+    1.479837939501918e-20,
+    7.390149957468726e-21,
+    1.3995912066820308e-22,
+    2.2751807830646213e-21,
+    2.1417342974518905e-22
+  ],
+  "coupled_mode_energies_one_star": [
+    3.845445592050542e-05,
+    3.215520266314273e-11,
+    6.960752255768846e-17,
+    3.7725287084494337e-19,
+    5.097018997801681e-21,
+    3.66680021260818e-22,
+    1.651127557845706e-20,
+    7.027629386541587e-21,
+    1.5082860847675687e-22,
+    2.352517079704595e-21,
+    2.3110046126429073e-22
+  ],
+  "ode_f_u": [
+    -7.914146363830533e-05,
+    0.000296852030794638,
+    -0.0008218297103771471,
+    0.0,
+    0.0
+  ],
+  "ode_f_p": [
+    -0.00018463007147859274,
+    0.005779535714338539,
+    0.0020810198974401156,
+    0.0,
+    0.0
+  ],
+  "finest_fourier_f_u": [
+    -7.914146363830024e-05,
+    0.00029685203079449153,
+    -0.0008218297103772016,
+    0.0,
+    0.0
+  ],
+  "finest_fourier_f_p": [
+    -0.00018463007147869061,
+    0.005779535714338903,
+    0.00208101989743913,
+    -0.0,
+    -0.0
+  ],
+  "ode_orbit_nfev": 102287,
+  "ode_modes_nfev": 136406
+}

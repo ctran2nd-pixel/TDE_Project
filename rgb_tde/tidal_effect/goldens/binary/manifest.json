@@ -1,0 +1,2953 @@
+{
+  "format_version": 1,
+  "created_utc": "2026-10-12T05:23:15+00:00",
+  "date": "2026-10-12",
+  "script": "scripts/capture_binary_goldens.py",
+  "purpose": "golden masters of the frozen binary_tides package for the bintides rewrite",
+  "environment": {
+    "python": "3.9.13",
+    "numpy": "1.24.4",
+    "scipy": "1.9.1",
+    "platform": "Linux-4.18.0-553.16.1.el8_10.x86_64-x86_64-with-glibc2.28"
+  },
+  "loading": "np.load(path) with allow_pickle left False works for every file (strings are unicode arrays; the trajectory metadata is a JSON string: json.loads(str(z['meta_json'])))",
+  "layout_notes": {
+    "unit__*.npz": "axis 0 = sample index for EVERY array (y is (S, size)); old per-state API stacked on axis 0",
+    "traj__*.npz": "y is (size, N) (time last); every diag_* has TIME FIRST ((N,), (N,2), (N,3), (N,2,3,3)). t / y / diag_* are thinned to sample_indices of the full grid t_full; meta_json is the old metadata dict (json string); *_control files are the point-mass controls",
+    "state_vector": "y = (R[3], V[3], u[n_modes,5].ravel(), p[n_modes,5].ravel()); body-1 modes precede body-2 modes",
+    "new_package": "bintides puts time on the LAST axis everywhere (R,V:(3,N); u,p:(n,5,N); quadrupoles:(2,3,3,N); E_modes:(2,N))",
+    "non_deterministic": "metadata 'integration_seconds' is wall-clock time (it includes the diagnostics); never compare it"
+  },
+  "old_units": {
+    "G_SI": 6.6743e-11,
+    "MSUN_SI": 1.988409870698051e+30,
+    "RSUN_SI": 695700000.0,
+    "TIME_SI": 1592.858465636675,
+    "VELOCITY_SI": 436761.9691319684,
+    "ENERGY_SI": 3.79311090499386e+41,
+    "ANGULAR_MOMENTUM_SI": 6.041888816118261e+44
+  },
+  "old_code": {
+    "root": "Binary-tides-readable",
+    "n_files_hashed_tree": 257,
+    "tree_sha256": "f2d0ee66b2cd43016e8bc827903fb1525f859c6caf33154fa7ec5cea452cd782",
+    "sha256": {
+      "binary_tides/__init__.py": "d15cb2c31c7437a820bea6cbaf2718c0cfef539ecb03727b7b3a13151a97d3af",
+      "binary_tides/diagnostics.py": "9d935d2a26995f8d79254e333f876e35a5b9636bdf227ba84cd040c378916dc7",
+      "binary_tides/initial_conditions.py": "c01b4284e38143617cc8c7c5961002906dd8ee2e354af0040eba94bbea5dbd35",
+      "binary_tides/integrate.py": "ce55d03019968e05fae65db65c438f57384d4cfd488da2832776054106ef1f4b",
+      "binary_tides/result.py": "941091c107b6291a6b938ba6e23e38068a85007648f6f5b23e6e25aedc9e4c95",
+      "binary_tides/star.py": "b4043798539b987aa67a5920d9054f811a218328e08439731b314bd3a1c68d3c",
+      "binary_tides/system.py": "9b4d50ff7209b01dcebb57f07622cdf7a0233d087521d094e3394c03d83ed42a",
+      "binary_tides/tensors.py": "f4894cf535ba4ac06a25622431536103c3ae6c992cd021ef9eb6ce42cd570f2c",
+      "binary_tides/units.py": "29cc0284693bcb570257f10a6ac68b58556eaad0b28efa28986056bac407a248",
+      "examples/__init__.py": "5678520c274f5556183ca49879f8d7397bc21599f41620cf8fb6993ecd0b9fc4",
+      "examples/bound_binary.py": "f56460638fcd1769772f9f2b9df4cdbe1ac6ac8d9013d22ede4954494b219495",
+      "examples/minimal_binary.py": "6bba9d1d06bd1004f78ee037cf8cdf9019a95e0673238681f8fa7857699ca457",
+      "examples/tidal_capture.py": "d21778e332e44c6559567f05c01087cf14d317e90cb89701f3bc8b3b63f48a51",
+      "visualization/__init__.py": "0efc5a7f48408167c11a164274ebc51374a0fd52e5f25ce9f86ea368b71f6a47",
+      "visualization/density.py": "c90f61dcdbd0a48936edec6e645f126f1f709d7dc0c8f0942f890d692bd1d8e8",
+      "visualization/movie.py": "5b802b970f081091bfef170171912046d7ba06c87ce9532b8164b1c76f200d31",
+      "visualization/style.py": "b0086cf8a79c0ec8b9c6b46b302fb3dc8767fb63c3610009eebfe87b7e17da24",
+      "visualization/video.py": "c9a139ca7e3c22982af9a4461e1c8ddfdf77cb0b606f27e5a0b5ec024a663bf4",
+      "run_examples.py": "94e58d6180617b2346f8d5864f009f756a988bc44e67636f04d4a68f7789891c",
+      "make_figures.py": "78c1d081c8083255e6f0cd120521bd2532fd7fa40c1a0816a38bb63815997772",
+      "make_report.py": "abb0b9b7de3aecad02c4277f322eb9310b9d15b10ffd007d580782f09eb5d44d",
+      "render_density_movies.py": "5bb0a91f409bb7fc5ced62f9a443fbb1dde0d3787c873d0b054b3d941de1eb40",
+      "build_stellar_models.py": "d034526c36a2b0a423b500ba5b6f16691b95e71dadb7046457d60d0ea7c2cf53"
+    }
+  },
+  "stars": {
+    "file": "stars.npz",
+    "bytes": 83037,
+    "sha256": "b19a256f9a6480dd8d364e0b962b53ac731771c5513444e30ec3849c15a97fcf",
+    "n_models": 25,
+    "models": [
+      "MAMS0p15Msun",
+      "MAMS0p3Msun",
+      "MAMS0p4Msun",
+      "MAMS0p5Msun",
+      "MAMS0p7Msun",
+      "MAMS0p85Msun",
+      "MAMS1Msun",
+      "MAMS1p1Msun",
+      "MAMS1p2Msun",
+      "MAMS1p4Msun",
+      "MAMS1p6Msun",
+      "MAMS1p8Msun",
+      "MAMS2Msun",
+      "MAMS2p5Msun",
+      "MAMS3Msun",
+      "MAMS3p5Msun",
+      "MAMS4Msun",
+      "MAMS4p5Msun",
+      "MAMS5Msun",
+      "MAMS5p5Msun",
+      "MAMS6Msun",
+      "MAMS6p5Msun",
+      "MAMS7Msun",
+      "MAMS7p5Msun",
+      "MAMS8Msun"
+    ],
+    "n_modes_total": 794,
+    "data_sha256": {
+      "MAMS0p15Msun": "cce786ca8648d1c3c3d14eae0d9254b77e0600c853728e0c7fb68d707ea084ff",
+      "MAMS0p3Msun": "5971511ef3d3d1c9df1945fd27c30bdf6bfeea94b4ca1f0528da30a782046d92",
+      "MAMS0p5Msun": "e72a08fb280de64b836ecd788ac6b3683deaf25a6f0279816556f6ec743d7487",
+      "MAMS1Msun": "38311307123ee8b758bc3d99c7a8bf777d0cdac90edd7466ff929aa39d61e4d7"
+    },
+    "note": "old data/*.npz only; masses are M_sun-normalised exactly as the old loader returns them (e.g. MAMS0p15Msun mass = 0.14999999999999997). n_pg ordering is the file's: g (negative), f (0), p."
+  },
+  "unit_cases": [
+    {
+      "id": "equal_0p15",
+      "file": "unit__equal_0p15.npz",
+      "bytes": 154086,
+      "sha256": "65b28d8a71f44063fabfc4546d6cf530bc29bb4c497ba06f5136bbf55cf9df8a",
+      "body1": {
+        "model": "MAMS0p15Msun",
+        "modes": "all",
+        "n_modes": 11
+      },
+      "body2": {
+        "model": "MAMS0p15Msun",
+        "modes": "all",
+        "n_modes": 11
+      },
+      "seed": 20261012,
+      "n_states": 20,
+      "state_size": 226,
+      "contact_radius": 0.3702524542089673,
+      "masses": [
+        0.14999999999999997,
+        0.14999999999999997
+      ],
+      "ecc_cases": [
+        {
+          "a_over_contact_or_6R1": 3.0,
+          "e": 0.0,
+          "a": 1.1107573626269018
+        },
+        {
+          "a_over_contact_or_6R1": 4.0,
+          "e": 0.15,
+          "a": 1.4810098168358692
+        },
+        {
+          "a_over_contact_or_6R1": 6.0,
+          "e": 0.4,
+          "a": 2.2215147252538037
+        },
+        {
+          "a_over_contact_or_6R1": 10.0,
+          "e": 0.7,
+          "a": 3.702524542089673
+        },
+        {
+          "a_over_contact_or_6R1": 2.0,
+          "e": 0.2,
+          "a": 0.7405049084179346
+        },
+        {
+          "a_over_contact_or_6R1": "6R1",
+          "e": 0.4,
+          "a": 1.1107573626269018
+        }
+      ],
+      "encounter_cases": [
+        {
+          "name": "example",
+          "rp": 0.5553786813134509,
+          "v_inf": 0.01800286604709563,
+          "R0": 11.10757362626902
+        },
+        {
+          "name": "fast_close",
+          "rp": 0.7405049084179346,
+          "v_inf": 0.22503582558869537,
+          "R0": 2.9620196336717384
+        },
+        {
+          "name": "parabolic",
+          "rp": 1.8512622710448365,
+          "v_inf": 0.0,
+          "R0": 7.405049084179346
+        },
+        {
+          "name": "grazing",
+          "rp": 0.44430294505076073,
+          "v_inf": 0.45007165117739073,
+          "R0": 1.1107573626269018
+        }
+      ],
+      "circular": {
+        "resonance_separation": 0.2893114604842596,
+        "resonance_note": "r_res solves 2 Omega_K = min omega over coupled (c>0) modes; the old code raises 'Requested circular branch crosses a mode resonance' for r <= r_res. None if no coupled mode. If r_res <= contact the cap cannot be reached by a valid separation.",
+        "cases": [
+          {
+            "separation": 0.3706227066631762,
+            "ok": true,
+            "Omega": 2.5452293593196837,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.373954978751057,
+            "ok": true,
+            "Omega": 2.5030562993046517,
+            "residual_over_kepler2": -1.548235142977151e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.40727769962986404,
+            "ok": true,
+            "Omega": 2.158739478984924,
+            "residual_over_kepler2": -2.00009606445358e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.5553786813134509,
+            "ok": true,
+            "Omega": 1.328719483841377,
+            "residual_over_kepler2": -2.5358092477576373e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.9256311355224183,
+            "ok": true,
+            "Omega": 0.6152172537759287,
+            "residual_over_kepler2": -2.788216186770551e-15,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 1.4810098168358692,
+            "ok": true,
+            "Omega": 0.3039033018386216,
+            "residual_over_kepler2": -1.5027017764489705e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.702524542089673,
+            "ok": true,
+            "Omega": 0.07688008018869512,
+            "residual_over_kepler2": 4.4024466106903435e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 37.02524542089673,
+            "ok": true,
+            "Omega": 0.002431160933910291,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3702.524542089673,
+            "ok": true,
+            "Omega": 2.431160933903623e-06,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.3702524542089673,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          },
+          {
+            "separation": 0.33322720878807055,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          }
+        ]
+      },
+      "description": "equal_0p15: body 1 = MAMS0p15Msun modes=all, body 2 = MAMS0p15Msun modes=all. 20 random states (axis 0 = sample): primitives, general initial_state (zero/adiabatic), diagnostics; eccentric/encounter/circular initialisers over a grid of parameters."
+    },
+    {
+      "id": "unequal_0p15_0p3",
+      "file": "unit__unequal_0p15_0p3.npz",
+      "bytes": 308058,
+      "sha256": "c9e13c8232e732b8b79de95a2000c4a097210247fdefd855085ce42a4b483a28",
+      "body1": {
+        "model": "MAMS0p15Msun",
+        "modes": "all",
+        "n_modes": 11
+      },
+      "body2": {
+        "model": "MAMS0p3Msun",
+        "modes": "all",
+        "n_modes": 31
+      },
+      "seed": 20261113,
+      "n_states": 20,
+      "state_size": 426,
+      "contact_radius": 0.5050413438076706,
+      "masses": [
+        0.14999999999999997,
+        0.29999999999999993
+      ],
+      "ecc_cases": [
+        {
+          "a_over_contact_or_6R1": 3.0,
+          "e": 0.0,
+          "a": 1.5151240314230119
+        },
+        {
+          "a_over_contact_or_6R1": 4.0,
+          "e": 0.15,
+          "a": 2.0201653752306825
+        },
+        {
+          "a_over_contact_or_6R1": 6.0,
+          "e": 0.4,
+          "a": 3.0302480628460238
+        },
+        {
+          "a_over_contact_or_6R1": 10.0,
+          "e": 0.7,
+          "a": 5.050413438076706
+        },
+        {
+          "a_over_contact_or_6R1": 2.0,
+          "e": 0.2,
+          "a": 1.0100826876153413
+        },
+        {
+          "a_over_contact_or_6R1": "6R1",
+          "e": 0.4,
+          "a": 1.1107573626269018
+        }
+      ],
+      "encounter_cases": [
+        {
+          "name": "example",
+          "rp": 0.5553786813134509,
+          "v_inf": 0.01800286604709563,
+          "R0": 11.10757362626902
+        },
+        {
+          "name": "fast_close",
+          "rp": 1.0100826876153413,
+          "v_inf": 0.23598413113684108,
+          "R0": 4.040330750461365
+        },
+        {
+          "name": "parabolic",
+          "rp": 2.525206719038353,
+          "v_inf": 0.0,
+          "R0": 10.100826876153413
+        },
+        {
+          "name": "grazing",
+          "rp": 0.6060496125692048,
+          "v_inf": 0.47196826227368216,
+          "R0": 1.5151240314230119
+        }
+      ],
+      "circular": {
+        "resonance_separation": 2.625838705416266,
+        "resonance_note": "r_res solves 2 Omega_K = min omega over coupled (c>0) modes; the old code raises 'Requested circular branch crosses a mode resonance' for r <= r_res. None if no coupled mode. If r_res <= contact the cap cannot be reached by a valid separation.",
+        "cases": [
+          {
+            "separation": 0.5055463851514782,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 0.5100917572457473,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 0.5555454781884377,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 0.7575620157115059,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 1.2626033595191766,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 2.0201653752306825,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 5.050413438076706,
+            "ok": true,
+            "Omega": 0.05910387521531101,
+            "residual_over_kepler2": 1.2414766235033083e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 50.50413438076706,
+            "ok": true,
+            "Omega": 0.0018690282213983612,
+            "residual_over_kepler2": 1.2123795151399496e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 5050.413438076706,
+            "ok": true,
+            "Omega": 1.8690282213941545e-06,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 2.62321286671085,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 2.6261012892868076,
+            "ok": true,
+            "Omega": 0.15763102042218405,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 2.628464544121682,
+            "ok": true,
+            "Omega": 0.1574184549806092,
+            "residual_over_kepler2": 2.29613783654365e-14,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 2.652097092470429,
+            "ok": true,
+            "Omega": 0.15531899913617941,
+            "residual_over_kepler2": 1.1793150702291671e-14,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 2.7571306406870795,
+            "ok": true,
+            "Omega": 0.14652855301462084,
+            "residual_over_kepler2": -4.23370957757287e-14,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.1510064464995193,
+            "ok": true,
+            "Omega": 0.11993152473735696,
+            "residual_over_kepler2": 2.520646264866121e-14,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.5050413438076706,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          },
+          {
+            "separation": 0.45453720942690357,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          }
+        ]
+      },
+      "description": "unequal_0p15_0p3: body 1 = MAMS0p15Msun modes=all, body 2 = MAMS0p3Msun modes=all. 20 random states (axis 0 = sample): primitives, general initial_state (zero/adiabatic), diagnostics; eccentric/encounter/circular initialisers over a grid of parameters."
+    },
+    {
+      "id": "f1Msun_g0p5",
+      "file": "unit__f1Msun_g0p5.npz",
+      "bytes": 169593,
+      "sha256": "d12a2e17226fb17046a134ed913ccc684073a4ac62df1f28fe44f408ad6e37b2",
+      "body1": {
+        "model": "MAMS1Msun",
+        "modes": "f",
+        "n_modes": 1
+      },
+      "body2": {
+        "model": "MAMS0p5Msun",
+        "modes": "g",
+        "n_modes": 20
+      },
+      "seed": 20261214,
+      "n_states": 20,
+      "state_size": 216,
+      "contact_radius": 1.5390459419183409,
+      "masses": [
+        0.9999999999999997,
+        0.49999999999999983
+      ],
+      "ecc_cases": [
+        {
+          "a_over_contact_or_6R1": 3.0,
+          "e": 0.0,
+          "a": 4.617137825755023
+        },
+        {
+          "a_over_contact_or_6R1": 4.0,
+          "e": 0.15,
+          "a": 6.1561837676733635
+        },
+        {
+          "a_over_contact_or_6R1": 6.0,
+          "e": 0.4,
+          "a": 9.234275651510046
+        },
+        {
+          "a_over_contact_or_6R1": 10.0,
+          "e": 0.7,
+          "a": 15.390459419183408
+        },
+        {
+          "a_over_contact_or_6R1": 2.0,
+          "e": 0.2,
+          "a": 3.0780918838366818
+        },
+        {
+          "a_over_contact_or_6R1": "6R1",
+          "e": 0.4,
+          "a": 6.214730236814322
+        }
+      ],
+      "encounter_cases": [
+        {
+          "name": "example",
+          "rp": 3.107365118407161,
+          "v_inf": 0.01965144453307798,
+          "R0": 62.14730236814323
+        },
+        {
+          "name": "fast_close",
+          "rp": 3.0780918838366818,
+          "v_inf": 0.2468083485905325,
+          "R0": 12.312367535346727
+        },
+        {
+          "name": "parabolic",
+          "rp": 7.695229709591704,
+          "v_inf": 0.0,
+          "R0": 30.780918838366816
+        },
+        {
+          "name": "grazing",
+          "rp": 1.8468551303020089,
+          "v_inf": 0.493616697181065,
+          "R0": 4.617137825755023
+        }
+      ],
+      "circular": {
+        "resonance_separation": 3.0335919351377827,
+        "resonance_note": "r_res solves 2 Omega_K = min omega over coupled (c>0) modes; the old code raises 'Requested circular branch crosses a mode resonance' for r <= r_res. None if no coupled mode. If r_res <= contact the cap cannot be reached by a valid separation.",
+        "cases": [
+          {
+            "separation": 1.540584987860259,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 1.5544364013375243,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 1.692950536110175,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 2.3085689128775115,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 3.847614854795852,
+            "ok": true,
+            "Omega": 0.16227986988344714,
+            "residual_over_kepler2": -1.3174792101968442e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 6.1561837676733635,
+            "ok": true,
+            "Omega": 0.08018236727121517,
+            "residual_over_kepler2": 8.499321880821882e-15,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 15.390459419183408,
+            "ok": true,
+            "Omega": 0.02028468460871007,
+            "residual_over_kepler2": -1.3174792101968442e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 153.9045941918341,
+            "ok": true,
+            "Omega": 0.0006414580406428473,
+            "residual_over_kepler2": -1.3766628465924059e-14,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 15390.45941918341,
+            "ok": true,
+            "Omega": 6.4145804064276e-07,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.030558343202645,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Requested circular branch crosses a mode resonance"
+          },
+          {
+            "separation": 3.0338952943312965,
+            "ok": true,
+            "Omega": 0.23177497004085673,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.0366255270729203,
+            "ok": true,
+            "Omega": 0.23146212047164105,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.0639278544891604,
+            "ok": true,
+            "Omega": 0.22837471246060834,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.185271531894672,
+            "ok": true,
+            "Omega": 0.2154480309791006,
+            "residual_over_kepler2": 2.989980556793518e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.6403103221653392,
+            "ok": true,
+            "Omega": 0.1763382339893297,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 1.5390459419183409,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          },
+          {
+            "separation": 1.3851413477265069,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          }
+        ]
+      },
+      "description": "f1Msun_g0p5: body 1 = MAMS1Msun modes=f, body 2 = MAMS0p5Msun modes=g. 20 random states (axis 0 = sample): primitives, general initial_state (zero/adiabatic), diagnostics; eccentric/encounter/circular initialisers over a grid of parameters."
+    },
+    {
+      "id": "0p15_pointmass",
+      "file": "unit__0p15_pointmass.npz",
+      "bytes": 99340,
+      "sha256": "3f499a442011fdec02bee5a29ee800eaad9cad299b2af86b9bb7a164a8115926",
+      "body1": {
+        "model": "MAMS0p15Msun",
+        "modes": "all",
+        "n_modes": 11
+      },
+      "body2": {
+        "model": "MAMS0p15Msun",
+        "modes": "none",
+        "n_modes": 0
+      },
+      "seed": 20261315,
+      "n_states": 20,
+      "state_size": 116,
+      "contact_radius": 0.3702524542089673,
+      "masses": [
+        0.14999999999999997,
+        0.14999999999999997
+      ],
+      "ecc_cases": [
+        {
+          "a_over_contact_or_6R1": 3.0,
+          "e": 0.0,
+          "a": 1.1107573626269018
+        },
+        {
+          "a_over_contact_or_6R1": 4.0,
+          "e": 0.15,
+          "a": 1.4810098168358692
+        },
+        {
+          "a_over_contact_or_6R1": 6.0,
+          "e": 0.4,
+          "a": 2.2215147252538037
+        },
+        {
+          "a_over_contact_or_6R1": 10.0,
+          "e": 0.7,
+          "a": 3.702524542089673
+        },
+        {
+          "a_over_contact_or_6R1": 2.0,
+          "e": 0.2,
+          "a": 0.7405049084179346
+        },
+        {
+          "a_over_contact_or_6R1": "6R1",
+          "e": 0.4,
+          "a": 1.1107573626269018
+        }
+      ],
+      "encounter_cases": [
+        {
+          "name": "example",
+          "rp": 0.5553786813134509,
+          "v_inf": 0.01800286604709563,
+          "R0": 11.10757362626902
+        },
+        {
+          "name": "fast_close",
+          "rp": 0.7405049084179346,
+          "v_inf": 0.22503582558869537,
+          "R0": 2.9620196336717384
+        },
+        {
+          "name": "parabolic",
+          "rp": 1.8512622710448365,
+          "v_inf": 0.0,
+          "R0": 7.405049084179346
+        },
+        {
+          "name": "grazing",
+          "rp": 0.44430294505076073,
+          "v_inf": 0.45007165117739073,
+          "R0": 1.1107573626269018
+        }
+      ],
+      "circular": {
+        "resonance_separation": 0.2893114604842596,
+        "resonance_note": "r_res solves 2 Omega_K = min omega over coupled (c>0) modes; the old code raises 'Requested circular branch crosses a mode resonance' for r <= r_res. None if no coupled mode. If r_res <= contact the cap cannot be reached by a valid separation.",
+        "cases": [
+          {
+            "separation": 0.3706227066631762,
+            "ok": true,
+            "Omega": 2.484581660911634,
+            "residual_over_kepler2": -1.5072143913863476e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.373954978751057,
+            "ok": true,
+            "Omega": 2.4477133136342064,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.40727769962986404,
+            "ok": true,
+            "Omega": 2.1328697233168032,
+            "residual_over_kepler2": -2.00009606445358e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.5553786813134509,
+            "ok": true,
+            "Omega": 1.3260392571203379,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.9256311355224183,
+            "ok": true,
+            "Omega": 0.6151288690173926,
+            "residual_over_kepler2": -4.4024466106903435e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 1.4810098168358692,
+            "ok": true,
+            "Omega": 0.30389920931522335,
+            "residual_over_kepler2": -1.5027017764489705e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3.702524542089673,
+            "ok": true,
+            "Omega": 0.07688006964213588,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 37.02524542089673,
+            "ok": true,
+            "Omega": 0.002431160933906957,
+            "residual_over_kepler2": -1.4330880894174295e-16,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 3702.524542089673,
+            "ok": true,
+            "Omega": 2.431160933903623e-06,
+            "residual_over_kepler2": 0.0,
+            "error_type": null,
+            "error_message": null
+          },
+          {
+            "separation": 0.3702524542089673,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          },
+          {
+            "separation": 0.33322720878807055,
+            "ok": false,
+            "Omega": null,
+            "residual_over_kepler2": null,
+            "error_type": "ValueError",
+            "error_message": "Circular orbit must be outside contact"
+          }
+        ]
+      },
+      "description": "0p15_pointmass: body 1 = MAMS0p15Msun modes=all, body 2 = MAMS0p15Msun modes=none. 20 random states (axis 0 = sample): primitives, general initial_state (zero/adiabatic), diagnostics; eccentric/encounter/circular initialisers over a grid of parameters."
+    }
+  ],
+  "unit_synthetic_circular": {
+    "file": "unit__circular_synthetic.npz",
+    "bytes": 12605,
+    "sha256": "021f752265099e0aed5a6f57a8c5e111f73da04f668523a230fc2fe5d2695fdd",
+    "cases": [
+      {
+        "name": "two_roots",
+        "alpha": 0.81,
+        "epsilon": 0.002,
+        "kind": "plain",
+        "analytic_Omega": 1.4422817783061987,
+        "scalars_order": [
+          "mass",
+          "radius",
+          "U",
+          "gamma"
+        ],
+        "ok": true,
+        "Omega": 1.4422817783061987
+      },
+      {
+        "name": "near_pole",
+        "alpha": 0.9990007495003124,
+        "epsilon": 1e-09,
+        "kind": "plain",
+        "analytic_Omega": 1.4142156924025984,
+        "scalars_order": [
+          "mass",
+          "radius",
+          "U",
+          "gamma"
+        ],
+        "ok": true,
+        "Omega": 1.4142156924026643
+      },
+      {
+        "name": "no_root",
+        "alpha": 0.81,
+        "epsilon": 0.02,
+        "kind": "plain",
+        "analytic_Omega": null,
+        "scalars_order": [
+          "mass",
+          "radius",
+          "U",
+          "gamma"
+        ],
+        "ok": false,
+        "error_type": "ValueError",
+        "error_message": "No weak-tide circular root on the selected branch"
+      },
+      {
+        "name": "uncoupled_low_mode",
+        "alpha": 0.81,
+        "epsilon": 0.002,
+        "kind": "mixed",
+        "analytic_Omega": 1.4422817783061987,
+        "scalars_order": [
+          "mass",
+          "radius",
+          "U",
+          "gamma"
+        ],
+        "ok": true,
+        "Omega": 1.4422817783061987
+      },
+      {
+        "name": "all_uncoupled",
+        "alpha": 0.81,
+        "epsilon": 0.002,
+        "kind": "uncoupled",
+        "analytic_Omega": 1.4142135623730951,
+        "scalars_order": [
+          "mass",
+          "radius",
+          "U",
+          "gamma"
+        ],
+        "ok": true,
+        "Omega": 1.4142135623730951
+      }
+    ],
+    "description": "Synthetic one-mode stars (masses 1, radii 0.1, separation 1, two copies of the same Star) reproducing the old tests/test_initialization.py: the Kepler-connected root with a second root hiding it (two_roots), a root a hair below the pole (near_pole), a genuine absence of roots (no_root, must raise), an uncoupled low-frequency mode that must not block the solution (uncoupled_low_mode), and a system with zero overlaps everywhere (all_uncoupled: Omega = sqrt(2) exactly, u = p = 0). Keys: <case>__{omega,n_pg,N,D,r,rho,xi_r,xi_h,scalars,separation,state,Omega}; scalars = [mass, radius, U, gamma]. analytic_Omega is the closed form of the old test."
+  },
+  "unit_sampling": {
+    "n_states": 20,
+    "separation_range_contact_radii": [
+      2.0,
+      12.0
+    ],
+    "log_uniform_separation": true,
+    "speed_range_circular_speed": [
+      0.2,
+      1.4
+    ],
+    "surface_bound_range_stellar_radii": [
+      0.01,
+      0.08
+    ],
+    "mode_amplitudes": "per body and mode n: u_na ~ N(0, s_n) with s_n proportional to w_n = max(c_n/omega_n^2, 1e-3 max w) (equilibrium-response weighting), p_na = omega_n * s_n * N(0,1); then each body's (u, p) is rescaled so its rigorous surface-displacement bound equals a uniform draw from surface_bound_range_stellar_radii (equal amplitudes in all modes would put the surface of a p-mode-rich star several radii out; a mass-weighted rms criterion alone would put the surface of the f-only 1 Msun body at 0.65 R). R and V directions are isotropic, so all five STF components are excited",
+    "ecc_cases": [
+      [
+        3.0,
+        0.0
+      ],
+      [
+        4.0,
+        0.15
+      ],
+      [
+        6.0,
+        0.4
+      ],
+      [
+        10.0,
+        0.7
+      ],
+      [
+        2.0,
+        0.2
+      ],
+      [
+        "6R1",
+        0.4
+      ]
+    ],
+    "ecc_note": "a = tag x contact radius; '6R1' means a = 6 R_1 (example default)",
+    "circular_separations_contact": [
+      1.001,
+      1.01,
+      1.1,
+      1.5,
+      2.5,
+      4.0,
+      10.0,
+      100.0,
+      10000.0
+    ],
+    "circular_resonance_factors": [
+      0.999,
+      1.0001,
+      1.001,
+      1.01,
+      1.05,
+      1.2
+    ]
+  },
+  "exceptions": [
+    {
+      "label": "Star.load(modes='bogus')",
+      "raised": true,
+      "type": "ValueError",
+      "message": "modes must be all, f, g, p, or none"
+    },
+    {
+      "label": "Star.load(missing model)",
+      "raised": true,
+      "type": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '<OLD_ROOT>/data/NO_SUCH_MODEL.npz'"
+    },
+    {
+      "label": "BinarySystem(Star mass=0.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar mass must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star mass=-1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar mass must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star mass=nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar mass must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star mass=inf)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar mass must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star radius=0.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar radius must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star radius=-1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar radius must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star radius=nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar radius must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star U=0.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Binding coefficient must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star U=-1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Binding coefficient must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star U=nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Binding coefficient must be finite and positive"
+    },
+    {
+      "label": "BinarySystem(Star omega truncated to first entry)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode frequencies, orders, norms and overlaps must be matching 1D arrays"
+    },
+    {
+      "label": "BinarySystem(Star n_pg truncated to first entry)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode frequencies, orders, norms and overlaps must be matching 1D arrays"
+    },
+    {
+      "label": "BinarySystem(Star N truncated to first entry)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode frequencies, orders, norms and overlaps must be matching 1D arrays"
+    },
+    {
+      "label": "BinarySystem(Star D truncated to first entry)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode frequencies, orders, norms and overlaps must be matching 1D arrays"
+    },
+    {
+      "label": "BinarySystem(Star xi_r truncated to first entry)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Radial profiles and eigenfunctions have inconsistent shapes"
+    },
+    {
+      "label": "BinarySystem(Star xi_h truncated to first entry)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Radial profiles and eigenfunctions have inconsistent shapes"
+    },
+    {
+      "label": "BinarySystem(Star rho truncated to first entry)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Density and radial grid must have matching shapes"
+    },
+    {
+      "label": "BinarySystem(Star r empty)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "The internal radial grid must be a nonempty 1D array"
+    },
+    {
+      "label": "BinarySystem(Star r 2-D)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "The internal radial grid must be a nonempty 1D array"
+    },
+    {
+      "label": "BinarySystem(Star omega complex)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Only real adiabatic stellar data are supported"
+    },
+    {
+      "label": "BinarySystem(Star omega nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar profiles must be finite"
+    },
+    {
+      "label": "BinarySystem(Star xi_r inf)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Stellar profiles must be finite"
+    },
+    {
+      "label": "BinarySystem(Star n_pg non-integer)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode orders must be distinct integers"
+    },
+    {
+      "label": "BinarySystem(Star n_pg duplicate)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode orders must be distinct integers"
+    },
+    {
+      "label": "BinarySystem(Star r decreasing)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Radial grid must be nondecreasing and density nonnegative"
+    },
+    {
+      "label": "BinarySystem(Star rho negative)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Radial grid must be nondecreasing and density nonnegative"
+    },
+    {
+      "label": "BinarySystem(Star omega <= 0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode frequencies and norms must be positive"
+    },
+    {
+      "label": "BinarySystem(Star N <= 0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Mode frequencies and norms must be positive"
+    },
+    {
+      "label": "initial_state(scalar position)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Position and velocity must each have three components"
+    },
+    {
+      "label": "initial_state(2-vector velocity)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Position and velocity must each have three components"
+    },
+    {
+      "label": "initial_state(velocity nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Initial position and velocity must be finite"
+    },
+    {
+      "label": "initial_state(R = contact)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Initial stellar surfaces overlap or touch"
+    },
+    {
+      "label": "initial_state(R < contact)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Initial stellar surfaces overlap or touch"
+    },
+    {
+      "label": "initial_state(mode_initialization='bogus')",
+      "raised": true,
+      "type": "ValueError",
+      "message": "mode_initialization must be zero or adiabatic"
+    },
+    {
+      "label": "initial_state(R < contact, mode_initialization='bogus')",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Initial stellar surfaces overlap or touch"
+    },
+    {
+      "label": "eccentric_initial_state(a=-1.0, e=0.4)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require a>0 and 0<=e<1"
+    },
+    {
+      "label": "eccentric_initial_state(a=0.0, e=0.4)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require a>0 and 0<=e<1"
+    },
+    {
+      "label": "eccentric_initial_state(a=nan, e=0.4)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require a>0 and 0<=e<1"
+    },
+    {
+      "label": "eccentric_initial_state(a=inf, e=0.4)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require a>0 and 0<=e<1"
+    },
+    {
+      "label": "eccentric_initial_state(a=1.1107573626269018, e=-0.1)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require a>0 and 0<=e<1"
+    },
+    {
+      "label": "eccentric_initial_state(a=1.1107573626269018, e=1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require a>0 and 0<=e<1"
+    },
+    {
+      "label": "eccentric_initial_state(a=1.1107573626269018, e=nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require a>0 and 0<=e<1"
+    },
+    {
+      "label": "eccentric_initial_state(a=0.18512622710448365, e=0.4)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Initial stellar surfaces overlap or touch"
+    },
+    {
+      "label": "eccentric_initial_state(mode_initialization='bogus')",
+      "raised": true,
+      "type": "ValueError",
+      "message": "mode_initialization must be zero or adiabatic"
+    },
+    {
+      "label": "encounter_initial_state(rp=0.3702524542089673, vinf=0.1, R0=3.702524542089673)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+    },
+    {
+      "label": "encounter_initial_state(rp=0.18512622710448365, vinf=0.1, R0=3.702524542089673)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+    },
+    {
+      "label": "encounter_initial_state(rp=0.5553786813134509, vinf=-0.1, R0=11.10757362626902)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+    },
+    {
+      "label": "encounter_initial_state(rp=nan, vinf=0.1, R0=11.10757362626902)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+    },
+    {
+      "label": "encounter_initial_state(rp=0.5553786813134509, vinf=inf, R0=11.10757362626902)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+    },
+    {
+      "label": "encounter_initial_state(rp=0.5553786813134509, vinf=0.1, R0=0.5553786813134509)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+    },
+    {
+      "label": "encounter_initial_state(rp=0.5553786813134509, vinf=0.1, R0=0.3702524542089673)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require vinf>=0, rp>surface contact, and R0>rp"
+    },
+    {
+      "label": "circular_initial_state(nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Circular orbit must be outside contact"
+    },
+    {
+      "label": "circular_initial_state(inf)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Circular orbit must be outside contact"
+    },
+    {
+      "label": "circular_initial_state(0.3702524542089673)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Circular orbit must be outside contact"
+    },
+    {
+      "label": "circular_initial_state(0.18512622710448365)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Circular orbit must be outside contact"
+    },
+    {
+      "label": "circular_initial_state(resonance cap, pair f1Msun_g0p5, r=2.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Requested circular branch crosses a mode resonance"
+    },
+    {
+      "label": "run(t_end=0.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(t_end=-1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(t_end=nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(t_end=inf)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(samples=1)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(samples=0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(samples=2.5)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(samples=np.int64(5)) accepted",
+      "raised": false
+    },
+    {
+      "label": "run(y0 wrong shape)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(y0 with nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Invalid time span, sample count, or initial state shape"
+    },
+    {
+      "label": "run(y0 inside contact)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Initial state must start outside surface contact"
+    },
+    {
+      "label": "run(rtol=0.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(rtol=1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(rtol=-0.001)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(atol=0.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(atol=1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(max_step=0.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(max_step=-1.0)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(max_step=nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Require positive tolerances below one and positive max_step"
+    },
+    {
+      "label": "run(outbound_radius=0.3702524542089673)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Outbound radius must be outside contact"
+    },
+    {
+      "label": "run(outbound_radius=0.18512622710448365)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Outbound radius must be outside contact"
+    },
+    {
+      "label": "run(outbound_radius=nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Outbound radius must be outside contact"
+    },
+    {
+      "label": "run(outbound_radius=inf)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Outbound radius must be outside contact"
+    },
+    {
+      "label": "Simulation.save(...) files written after failure (nan)",
+      "npz_exists": false,
+      "json_exists": false
+    },
+    {
+      "label": "Simulation.save(metadata contains nan)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Out of range float values are not JSON compliant: nan"
+    },
+    {
+      "label": "Simulation.save(...) files written after failure (inf)",
+      "npz_exists": false,
+      "json_exists": false
+    },
+    {
+      "label": "Simulation.save(metadata contains inf)",
+      "raised": true,
+      "type": "ValueError",
+      "message": "Out of range float values are not JSON compliant: inf"
+    },
+    {
+      "label": "Simulation.save('result.npz') returns",
+      "returns": "result.npz",
+      "json": "result.json"
+    },
+    {
+      "label": "Simulation.save('extensionless') returns",
+      "returns": "extensionless.npz",
+      "json": "extensionless.json"
+    },
+    {
+      "label": "Simulation.save('custom.data') returns",
+      "returns": "custom.data.npz",
+      "json": "custom.data.json"
+    }
+  ],
+  "trajectories": [
+    {
+      "id": "bound_default",
+      "example": "bound_binary",
+      "kwargs": {},
+      "description": "examples/bound_binary.py with default arguments: 2 x MAMS0p15Msun, all 11 modes, a=6 R1, e=0.4, 8 Kepler periods, adiabatic mode start, samples 4801 (coupled) / 2401 (control), rtol 1e-10, atol 2e-13, max_step 0.12 t_dyn(1). Identical to `run_examples.py --case binary`.",
+      "wall_seconds_both_runs": 9.308486243709922,
+      "files": {
+        "coupled": {
+          "file": "traj__bound_default.npz",
+          "bytes": 729705,
+          "sha256": "b0d7f6b825565adb6021312094fa720c86d2c8cbec52c26428d04b622334c276",
+          "stride": 5,
+          "n_full": 4801,
+          "n_stored": 961,
+          "state_size": 226,
+          "meta_summary": {
+            "termination": "time_limit",
+            "nfev": 65312,
+            "accepted_steps": 4354,
+            "duration_seconds": 171125.69184850398,
+            "minimum_sampled_separation_rsun": 0.6655783247800869,
+            "max_abs_energy_error": 2.0816681711721685e-16,
+            "relative_angular_momentum_error": 9.268190534218922e-15,
+            "E_orb_initial": -0.01012822455967714,
+            "E_orb_final": -0.010134198394354227,
+            "mean_apsidal_advance_degrees": 0.719850294235529,
+            "n_pericenters": 8
+          }
+        },
+        "control": {
+          "file": "traj__bound_default__control.npz",
+          "bytes": 29033,
+          "sha256": "0bfe7575781050e473082dc5914fe14cf4378b5a4564f7d8eae80c7dd8d043eb",
+          "stride": 10,
+          "n_full": 2401,
+          "n_stored": 241,
+          "state_size": 6,
+          "meta_summary": {
+            "termination": "time_limit",
+            "nfev": 65312,
+            "accepted_steps": 4354,
+            "duration_seconds": 171125.69184850398,
+            "minimum_sampled_separation_rsun": 0.6664544175761365,
+            "max_abs_energy_error": 1.1622647289044608e-16,
+            "relative_angular_momentum_error": 4.196916751258509e-15,
+            "E_orb_initial": -0.01012822455967714,
+            "E_orb_final": -0.010128224559677209,
+            "n_pericenters": 8
+          }
+        }
+      },
+      "control_label": "binary_point_mass"
+    },
+    {
+      "id": "capture_default",
+      "example": "tidal_capture",
+      "kwargs": {},
+      "description": "examples/tidal_capture.py with default arguments: 2 x MAMS0p15Msun, all modes, rp=3 R1, v_inf=0.02 sqrt(M1/R1) (=7.863 km/s), R0=60 R1, zero modes at the start, outbound event at 60 R1, samples 3601 / 2401. First-pass capture = True. Identical to `run_examples.py --case capture`.",
+      "wall_seconds_both_runs": 7.717261536046863,
+      "files": {
+        "coupled": {
+          "file": "traj__capture_default.npz",
+          "bytes": 543962,
+          "sha256": "343bde69947fec587134c665598d4d895a41702957dc737ed8e694152ef3ae87",
+          "stride": 5,
+          "n_full": 3601,
+          "n_stored": 721,
+          "state_size": 226,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41717,
+            "accepted_steps": 2781,
+            "duration_seconds": 109296.40355004062,
+            "minimum_sampled_separation_rsun": 0.5546391795132731,
+            "max_abs_energy_error": 3.136732410272125e-16,
+            "relative_angular_momentum_error": 6.890679925661519e-15,
+            "E_orb_initial": 1.2153869471612753e-05,
+            "E_orb_final": -6.476418381787252e-05,
+            "first_pass_capture": true,
+            "endpoint_phase_robust_binding": true,
+            "n_pericenters": 1
+          }
+        },
+        "control": {
+          "file": "traj__capture_default__control.npz",
+          "bytes": 33863,
+          "sha256": "df46e84a1fe2592cde74d88fbe2038d2d819653b951d3647d5c5be8065c512dd",
+          "stride": 10,
+          "n_full": 2401,
+          "n_stored": 241,
+          "state_size": 6,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41462,
+            "accepted_steps": 2764,
+            "duration_seconds": 108616.96365216367,
+            "minimum_sampled_separation_rsun": 0.5553786813134485,
+            "max_abs_energy_error": 5.4643789493269423e-17,
+            "relative_angular_momentum_error": 5.929189703476191e-15,
+            "E_orb_initial": 1.2153869471612753e-05,
+            "E_orb_final": 1.2153869471648315e-05,
+            "n_pericenters": 1
+          }
+        }
+      },
+      "control_label": "capture_point_mass"
+    },
+    {
+      "id": "bound_unequal",
+      "example": "bound_binary",
+      "kwargs": {
+        "star1": "MAMS0p15Msun",
+        "star2": "MAMS0p3Msun",
+        "semimajor_axis_radii": 12.0,
+        "eccentricity": 0.2,
+        "periods": 2.0
+      },
+      "description": "Unequal masses (0.15 + 0.3 Msun; 11 + 31 modes), a=12 R1, e=0.2, 2 Kepler periods; the other settings are the run_examples.py CLI defaults. Equivalent CLI: `--case binary --star1 MAMS0p15Msun --star2 MAMS0p3Msun --a-rstar 12 --eccentricity 0.2 --periods 2`.",
+      "wall_seconds_both_runs": 6.215983126312494,
+      "files": {
+        "coupled": {
+          "file": "traj__bound_unequal.npz",
+          "bytes": 1130798,
+          "sha256": "bf08db75fe37568002cf1519865979ea301d87529bc7c94817339dc091636e6d",
+          "stride": 10,
+          "n_full": 4801,
+          "n_stored": 481,
+          "state_size": 426,
+          "meta_summary": {
+            "termination": "time_limit",
+            "nfev": 37712,
+            "accepted_steps": 2514,
+            "duration_seconds": 98799.46425399471,
+            "minimum_sampled_separation_rsun": 1.7770977168459663,
+            "max_abs_energy_error": 1.1449174941446927e-16,
+            "relative_angular_momentum_error": 5.5248230610730275e-15,
+            "E_orb_initial": -0.01012822455967714,
+            "E_orb_final": -0.010128225479905259,
+            "mean_apsidal_advance_degrees": 0.03268065788751717,
+            "n_pericenters": 2
+          }
+        },
+        "control": {
+          "file": "traj__bound_unequal__control.npz",
+          "bytes": 30417,
+          "sha256": "3c834aa7d3206389cdd53b817818724210ffffc1fbcf7524321bea4034430508",
+          "stride": 10,
+          "n_full": 2401,
+          "n_stored": 241,
+          "state_size": 6,
+          "meta_summary": {
+            "termination": "time_limit",
+            "nfev": 37712,
+            "accepted_steps": 2514,
+            "duration_seconds": 98799.46425399471,
+            "minimum_sampled_separation_rsun": 1.7772117802030456,
+            "max_abs_energy_error": 8.847089727481716e-17,
+            "relative_angular_momentum_error": 3.9665396746661454e-15,
+            "E_orb_initial": -0.01012822455967714,
+            "E_orb_final": -0.010128224559677074,
+            "n_pericenters": 2
+          }
+        }
+      },
+      "control_label": "binary_point_mass"
+    },
+    {
+      "id": "capture_rp3p5",
+      "example": "tidal_capture",
+      "kwargs": {
+        "pericenter_radii": 3.5
+      },
+      "description": "Default encounter with rp=3.5 R1: weaker excitation, outgoing orbit still unbound (first_pass_capture False, audit 41).",
+      "wall_seconds_both_runs": 7.838129788637161,
+      "files": {
+        "coupled": {
+          "file": "traj__capture_rp3p5.npz",
+          "bytes": 286268,
+          "sha256": "ddcd1ebd14d0168a0be00d6b191d02ac67b822db1572b3cb46850d465ad8619c",
+          "stride": 10,
+          "n_full": 3601,
+          "n_stored": 361,
+          "state_size": 226,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41927,
+            "accepted_steps": 2795,
+            "duration_seconds": 109845.42245122464,
+            "minimum_sampled_separation_rsun": 0.6475453209552503,
+            "max_abs_energy_error": 2.9652929417478546e-17,
+            "relative_angular_momentum_error": 6.082655632913735e-15,
+            "E_orb_initial": 1.2153869471612753e-05,
+            "E_orb_final": 4.77438105307617e-06,
+            "first_pass_capture": false,
+            "endpoint_phase_robust_binding": false,
+            "n_pericenters": 1
+          }
+        },
+        "control": {
+          "file": "traj__capture_rp3p5__control.npz",
+          "bytes": 33914,
+          "sha256": "19c4903dfb130f0334a5ba133a93099e799b0d5a7613ef4bd91ae96d22ef50e4",
+          "stride": 10,
+          "n_full": 2401,
+          "n_stored": 241,
+          "state_size": 6,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41897,
+            "accepted_steps": 2793,
+            "duration_seconds": 109775.75157535076,
+            "minimum_sampled_separation_rsun": 0.647941794865694,
+            "max_abs_energy_error": 3.729655473350135e-17,
+            "relative_angular_momentum_error": 8.901447267678638e-15,
+            "E_orb_initial": 1.2153869471612753e-05,
+            "E_orb_final": 1.2153869471619259e-05,
+            "n_pericenters": 1
+          }
+        }
+      },
+      "control_label": "capture_point_mass"
+    },
+    {
+      "id": "capture_v20",
+      "example": "tidal_capture",
+      "kwargs": {
+        "v_infinity_kms": 20.0
+      },
+      "description": "Default encounter at v_inf = 20 km/s: unbound after the passage (audit 40).",
+      "wall_seconds_both_runs": 8.033259188756347,
+      "files": {
+        "coupled": {
+          "file": "traj__capture_v20.npz",
+          "bytes": 286632,
+          "sha256": "dbd36a60e6fc2a49916d3f52e94e29a1b340a6232c046a13b4b914e9d14d83a8",
+          "stride": 10,
+          "n_full": 3601,
+          "n_stored": 361,
+          "state_size": 226,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41282,
+            "accepted_steps": 2752,
+            "duration_seconds": 108168.50370976451,
+            "minimum_sampled_separation_rsun": 0.554646455201609,
+            "max_abs_energy_error": 2.3780619400753933e-16,
+            "relative_angular_momentum_error": 6.7249179339264715e-15,
+            "E_orb_initial": 7.86324175789401e-05,
+            "E_orb_final": 1.3407740774564955e-06,
+            "first_pass_capture": false,
+            "endpoint_phase_robust_binding": false,
+            "n_pericenters": 1
+          }
+        },
+        "control": {
+          "file": "traj__capture_v20__control.npz",
+          "bytes": 33739,
+          "sha256": "552a70a7d6e1ca866b878f87f335584073950187c9fae6a0ae38d301efd8c36e",
+          "stride": 10,
+          "n_full": 2401,
+          "n_stored": 241,
+          "state_size": 6,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41027,
+            "accepted_steps": 2735,
+            "duration_seconds": 107510.03289315986,
+            "minimum_sampled_separation_rsun": 0.5553786813134534,
+            "max_abs_energy_error": 4.0332320816460765e-17,
+            "relative_angular_momentum_error": 2.882107685968488e-15,
+            "E_orb_initial": 7.86324175789401e-05,
+            "E_orb_final": 7.863241757891971e-05,
+            "n_pericenters": 1
+          }
+        }
+      },
+      "control_label": "capture_point_mass"
+    },
+    {
+      "id": "capture_fonly",
+      "example": "tidal_capture",
+      "kwargs": {
+        "modes": "f"
+      },
+      "description": "Default encounter keeping only the f mode of each star (1 mode per star, audit 16).",
+      "wall_seconds_both_runs": 7.104509107768536,
+      "files": {
+        "coupled": {
+          "file": "traj__capture_fonly.npz",
+          "bytes": 106347,
+          "sha256": "c8b6786aaaae127ffd32afe8a0d8b88e2953311f4f36eafca5f9932d6cd52a54",
+          "stride": 10,
+          "n_full": 3601,
+          "n_stored": 361,
+          "state_size": 26,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41717,
+            "accepted_steps": 2781,
+            "duration_seconds": 109296.35056919791,
+            "minimum_sampled_separation_rsun": 0.5546411954217965,
+            "max_abs_energy_error": 3.264397216082293e-16,
+            "relative_angular_momentum_error": 3.5254641480128704e-15,
+            "E_orb_initial": 1.2153869471612753e-05,
+            "E_orb_final": -6.476042180377515e-05,
+            "first_pass_capture": true,
+            "endpoint_phase_robust_binding": true,
+            "n_pericenters": 1
+          }
+        },
+        "control": {
+          "file": "traj__capture_fonly__control.npz",
+          "bytes": 33867,
+          "sha256": "9a6d675203c0eb0f59325182bd909abc79ebc50cf326c65c1ee0ad32812e5e29",
+          "stride": 10,
+          "n_full": 2401,
+          "n_stored": 241,
+          "state_size": 6,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 41462,
+            "accepted_steps": 2764,
+            "duration_seconds": 108616.96365216367,
+            "minimum_sampled_separation_rsun": 0.5553786813134485,
+            "max_abs_energy_error": 5.4643789493269423e-17,
+            "relative_angular_momentum_error": 5.929189703476191e-15,
+            "E_orb_initial": 1.2153869471612753e-05,
+            "E_orb_final": 1.2153869471648315e-05,
+            "n_pericenters": 1
+          }
+        }
+      },
+      "control_label": "capture_point_mass"
+    },
+    {
+      "id": "capture_unequal",
+      "example": "tidal_capture",
+      "kwargs": {
+        "star1": "MAMS0p15Msun",
+        "star2": "MAMS0p3Msun",
+        "pericenter_radii": 4.0,
+        "start_radius_radii": 40.0
+      },
+      "description": "Unequal masses (0.15 + 0.3 Msun, 11 + 31 modes): rp=4 R1, R0=40 R1, default speed. Exercises the companion-mass and reduced-mass bookkeeping in a scattering run.",
+      "wall_seconds_both_runs": 3.364899104461074,
+      "files": {
+        "coupled": {
+          "file": "traj__capture_unequal.npz",
+          "bytes": 854517,
+          "sha256": "7ba035a21df2a5ea2e7b5e608982f99d493f4f56c345b26e6ae23c5d61eefdb3",
+          "stride": 10,
+          "n_full": 3601,
+          "n_stored": 361,
+          "state_size": 426,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 19682,
+            "accepted_steps": 1312,
+            "duration_seconds": 51559.575392091865,
+            "minimum_sampled_separation_rsun": 0.7396186721246816,
+            "max_abs_energy_error": 1.2652639352905837e-16,
+            "relative_angular_momentum_error": 5.6090725705368725e-15,
+            "E_orb_initial": 1.620515929548396e-05,
+            "E_orb_final": -0.0001465963945144191,
+            "first_pass_capture": true,
+            "endpoint_phase_robust_binding": true,
+            "n_pericenters": 1
+          }
+        },
+        "control": {
+          "file": "traj__capture_unequal__control.npz",
+          "bytes": 33728,
+          "sha256": "41ff1de167a9846db01280e3facbc0be9d0c6d7109484b3b75c828718492e2e0",
+          "stride": 10,
+          "n_full": 2401,
+          "n_stored": 241,
+          "state_size": 6,
+          "meta_summary": {
+            "termination": "outbound_radius",
+            "nfev": 19592,
+            "accepted_steps": 1306,
+            "duration_seconds": 51309.261116954054,
+            "minimum_sampled_separation_rsun": 0.7405049084179347,
+            "max_abs_energy_error": 5.637851296924623e-17,
+            "relative_angular_momentum_error": 2.039662752922499e-15,
+            "E_orb_initial": 1.620515929548396e-05,
+            "E_orb_final": 1.6205159295446664e-05,
+            "n_pericenters": 1
+          }
+        }
+      },
+      "control_label": "capture_point_mass"
+    },
+    {
+      "id": "circular_equal",
+      "example": null,
+      "description": "Periodic circular orbit from circular_initial_state at 2.5 contact radii, 3 orbital periods 2 pi / Omega; 2 x MAMS0p15Msun, all modes. y(t=P) returns to y0 to ~1e-9 and the radius stays constant.",
+      "construction": {
+        "pair": [
+          [
+            "MAMS0p15Msun",
+            "all"
+          ],
+          [
+            "MAMS0p15Msun",
+            "all"
+          ]
+        ],
+        "separation": 0.9256311355224183,
+        "Omega": 0.6152172537759287,
+        "period": 10.212953665743607,
+        "periods": 3.0,
+        "samples": 601,
+        "rtol": 1e-10,
+        "atol": 2e-13,
+        "label": "circular_equal",
+        "max_step": 0.02467956734713579,
+        "max_step_note": "0.12 sqrt(R1^3/M1)"
+      },
+      "files": {
+        "coupled": {
+          "file": "traj__circular_equal.npz",
+          "bytes": 73400,
+          "sha256": "5524a02e970ca11113802a189e1107c463088069248d2ead4d925be9e7d2c7b5",
+          "stride": 5,
+          "n_full": 601,
+          "n_stored": 121,
+          "state_size": 226,
+          "meta_summary": {
+            "termination": "time_limit",
+            "nfev": 18647,
+            "accepted_steps": 1243,
+            "duration_seconds": 48803.369116904454,
+            "minimum_sampled_separation_rsun": 0.9256311355224127,
+            "max_abs_energy_error": 7.632783294297951e-17,
+            "relative_angular_momentum_error": 2.9838123864759858e-15,
+            "E_orb_initial": -0.012146881696940892,
+            "E_orb_final": -0.012146881696940852,
+            "n_pericenters": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "circular_f1Msun_g0p5",
+      "example": null,
+      "description": "Periodic circular orbit at r = 6 R_sun (outside this pair's resonance cap r_res~3.03 R_sun) for MAMS1Msun f-only + MAMS0p5Msun g-only (21 modes); 3 periods.",
+      "construction": {
+        "pair": [
+          [
+            "MAMS1Msun",
+            "f"
+          ],
+          [
+            "MAMS0p5Msun",
+            "g"
+          ]
+        ],
+        "separation": 6.0,
+        "Omega": 0.0833334659404975,
+        "period": 75.39810370621045,
+        "periods": 3.0,
+        "samples": 601,
+        "rtol": 1e-10,
+        "atol": 2e-13,
+        "label": "circular_f1Msun_g0p5",
+        "max_step": 0.1264992041954672,
+        "max_step_note": "0.12 sqrt(R1^3/M1)"
+      },
+      "files": {
+        "coupled": {
+          "file": "traj__circular_f1Msun_g0p5.npz",
+          "bytes": 104178,
+          "sha256": "efcde35bffc5372e32ad5e03d511cb1c71149550006cf55bf8fbd7cea2a3c0e5",
+          "stride": 5,
+          "n_full": 601,
+          "n_stored": 121,
+          "state_size": 216,
+          "meta_summary": {
+            "termination": "time_limit",
+            "nfev": 26852,
+            "accepted_steps": 1790,
+            "duration_seconds": 360295.5233441678,
+            "minimum_sampled_separation_rsun": 5.999999999999936,
+            "max_abs_energy_error": 4.0245584642661925e-16,
+            "relative_angular_momentum_error": 4.8849735241185256e-15,
+            "E_orb_initial": -0.04166653405939696,
+            "E_orb_final": -0.04166653405939727,
+            "n_pericenters": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "contact_infall",
+      "example": null,
+      "description": "Radial free fall of 2 x MAMS0p15Msun (all modes, zero initial modes) from 3 contact radii at the Newtonian escape speed; terminates on the contact event (R = R1 + R2). t_end = 1.5 x the point-mass fall time.",
+      "construction": {
+        "R0": 1.1107573626269018,
+        "V0": -0.7349639287176714,
+        "t_end": 1.22045718636323,
+        "samples": 201,
+        "rtol": 1e-10,
+        "atol": 2e-13,
+        "max_step": null,
+        "point_mass_contact_time": 0.8136381242421534
+      },
+      "files": {
+        "coupled": {
+          "file": "traj__contact_infall.npz",
+          "bytes": 58527,
+          "sha256": "1f2e199799299ea082477922579e5c67d4edd1d5a746c05793cd849648bfe3a7",
+          "stride": 2,
+          "n_full": 201,
+          "n_stored": 101,
+          "state_size": 226,
+          "meta_summary": {
+            "termination": "contact",
+            "nfev": 659,
+            "accepted_steps": 35,
+            "duration_seconds": 1295.618436947237,
+            "minimum_sampled_separation_rsun": 0.37025245420896735,
+            "max_abs_energy_error": 1.2109217572891726e-12,
+            "relative_angular_momentum_error": 0.0,
+            "E_orb_initial": 0.0,
+            "E_orb_final": 0.000290786112270805,
+            "n_pericenters": 0
+          }
+        }
+      }
+    }
+  ],
+  "reference_checks": {
+    "tolerance_of_old_test": {
+      "rtol": 2e-10,
+      "atol": 2e-12
+    },
+    "note": "(a) rerun vs tests/reference/*.npz at its 65 sample_indices, with the tolerance of the old tests/test_saved_examples.py (allclose, rtol 2e-10, atol 2e-12); 'max_scaled' <= 1 passes. (b) rerun vs the full-resolution results/*.npz shipped with the old code. (c) metadata json vs results/*.json, key by key.",
+    "tests_reference": {
+      "binary": {
+        "n_reference_samples": 65,
+        "arrays": {
+          "t": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "y": {
+            "max_abs": 6.639203076197475e-13,
+            "max_scaled": 0.06038128996020365,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_separation": {
+            "max_abs": 1.9773072068574038e-13,
+            "max_scaled": 0.0010478780659231727,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_radial_velocity": {
+            "max_abs": 2.281577704543736e-13,
+            "max_scaled": 0.07148030279418356,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_orb": {
+            "max_abs": 1.5785983631388945e-16,
+            "max_scaled": 3.9208757715133125e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_modes": {
+            "max_abs": 1.3250983426846275e-17,
+            "max_scaled": 6.610415165582096e-06,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_interaction": {
+            "max_abs": 1.3593184737537012e-17,
+            "max_scaled": 6.7645262486882716e-06,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_total": {
+            "max_abs": 1.5265566588595902e-16,
+            "max_scaled": 3.792060746217992e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_J_orb": {
+            "max_abs": 3.0531133177191805e-16,
+            "max_scaled": 3.072799143286276e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_J_modes": {
+            "max_abs": 6.976163353586418e-18,
+            "max_scaled": 3.4847060525420683e-06,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_J_total": {
+            "max_abs": 3.0531133177191805e-16,
+            "max_scaled": 3.072781930160018e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_eccentricity": {
+            "max_abs": 2.942091015256665e-15,
+            "max_scaled": 3.590377159406016e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_quadrupoles": {
+            "max_abs": 4.806424931723483e-17,
+            "max_scaled": 2.4028905340099192e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_rms_displacement_fraction": {
+            "max_abs": 5.516854334475241e-15,
+            "max_scaled": 0.002109274579573016,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_surface_displacement_sampled": {
+            "max_abs": 1.7513768213461844e-14,
+            "max_scaled": 0.004441661128013822,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_surface_displacement_upper_bound": {
+            "max_abs": 2.2223542450738876e-14,
+            "max_scaled": 0.004836747880332759,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_surface_enclosure_gap": {
+            "max_abs": 2.007283228522283e-13,
+            "max_scaled": 0.0017587587306734207,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_mode_binding_fraction": {
+            "max_abs": 1.2782743613604097e-16,
+            "max_scaled": 6.25378932179573e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          }
+        },
+        "worst_scaled": 0.07148030279418356,
+        "all_within_old_test_tolerance": true,
+        "all_bitwise_equal": false
+      },
+      "binary_point_mass": {
+        "n_reference_samples": 65,
+        "arrays": {
+          "t": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "y": {
+            "max_abs": 9.541499534915232e-14,
+            "max_scaled": 0.047707497671959774,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_separation": {
+            "max_abs": 3.197442310920451e-14,
+            "max_scaled": 0.00016925101414171873,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_radial_velocity": {
+            "max_abs": 3.497237681334425e-14,
+            "max_scaled": 0.01748618840635058,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_orb": {
+            "max_abs": 8.673617379884035e-17,
+            "max_scaled": 2.1545907723177637e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_modes": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_E_interaction": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_E_total": {
+            "max_abs": 8.673617379884035e-17,
+            "max_scaled": 2.1545907723177637e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_J_orb": {
+            "max_abs": 1.8041124150158794e-16,
+            "max_scaled": 1.815734874680479e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_J_modes": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_J_total": {
+            "max_abs": 1.8041124150158794e-16,
+            "max_scaled": 1.815734874680479e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_eccentricity": {
+            "max_abs": 2.55351295663786e-15,
+            "max_scaled": 3.1140401910218224e-05,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_quadrupoles": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_rms_displacement_fraction": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_surface_displacement_sampled": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_surface_displacement_upper_bound": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_surface_enclosure_gap": {
+            "max_abs": 3.197442310920451e-14,
+            "max_scaled": 0.0002783611620411941,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_mode_binding_fraction": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          }
+        },
+        "worst_scaled": 0.047707497671959774,
+        "all_within_old_test_tolerance": true,
+        "all_bitwise_equal": false
+      },
+      "capture": {
+        "n_reference_samples": 65,
+        "arrays": {
+          "t": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "y": {
+            "max_abs": 3.469446951953614e-18,
+            "max_scaled": 4.832149039455276e-07,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_separation": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_radial_velocity": {
+            "max_abs": 5.551115123125783e-17,
+            "max_scaled": 6.175641612127286e-07,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_orb": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_E_modes": {
+            "max_abs": 3.2311742677852644e-27,
+            "max_scaled": 1.6155871306165376e-15,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_interaction": {
+            "max_abs": 2.710505431213761e-20,
+            "max_scaled": 1.3377047693120385e-08,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_E_total": {
+            "max_abs": 2.710505431213761e-20,
+            "max_scaled": 1.3536075586485223e-08,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_J_orb": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_J_modes": {
+            "max_abs": 1.0587911840678754e-22,
+            "max_scaled": 5.2937660704892984e-11,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_J_total": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_eccentricity": {
+            "max_abs": 2.220446049250313e-16,
+            "max_scaled": 1.09857768579192e-06,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_quadrupoles": {
+            "max_abs": 1.6940658945086007e-21,
+            "max_scaled": 8.460829894032111e-10,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_rms_displacement_fraction": {
+            "max_abs": 8.673617379884035e-19,
+            "max_scaled": 3.109254694401034e-07,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_surface_displacement_sampled": {
+            "max_abs": 1.3877787807814457e-17,
+            "max_scaled": 1.3610308684944376e-06,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_surface_displacement_upper_bound": {
+            "max_abs": 1.3877787807814457e-17,
+            "max_scaled": 1.1491945448977046e-06,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          },
+          "diag_surface_enclosure_gap": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_mode_binding_fraction": {
+            "max_abs": 2.5849394142282115e-26,
+            "max_scaled": 1.2924696818331706e-14,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": false
+          }
+        },
+        "worst_scaled": 1.3610308684944376e-06,
+        "all_within_old_test_tolerance": true,
+        "all_bitwise_equal": false
+      },
+      "capture_point_mass": {
+        "n_reference_samples": 65,
+        "arrays": {
+          "t": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "y": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_separation": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_radial_velocity": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_E_orb": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_E_modes": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_E_interaction": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_E_total": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_J_orb": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_J_modes": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_J_total": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_eccentricity": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_quadrupoles": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_rms_displacement_fraction": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_surface_displacement_sampled": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_surface_displacement_upper_bound": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_surface_enclosure_gap": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          },
+          "diag_mode_binding_fraction": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "within_old_test_tolerance": true,
+            "bitwise_equal": true
+          }
+        },
+        "worst_scaled": 0.0,
+        "all_within_old_test_tolerance": true,
+        "all_bitwise_equal": true
+      }
+    },
+    "results_dir": {
+      "binary": {
+        "all_bitwise_equal": false,
+        "max_abs_over_arrays": 6.647113415247929e-13,
+        "not_bitwise_equal": [
+          "diag_E_interaction",
+          "diag_E_modes",
+          "diag_E_orb",
+          "diag_E_total",
+          "diag_J_modes",
+          "diag_J_orb",
+          "diag_J_total",
+          "diag_eccentricity",
+          "diag_mode_binding_fraction",
+          "diag_quadrupoles",
+          "diag_radial_velocity",
+          "diag_rms_displacement_fraction",
+          "diag_separation",
+          "diag_surface_displacement_sampled",
+          "diag_surface_displacement_upper_bound",
+          "diag_surface_enclosure_gap",
+          "y"
+        ],
+        "max_abs_per_array_not_equal": {
+          "diag_E_interaction": 3.111660235033398e-17,
+          "diag_E_modes": 1.506193986807597e-17,
+          "diag_E_orb": 1.6653345369377348e-16,
+          "diag_E_total": 1.6653345369377348e-16,
+          "diag_J_modes": 8.141680689008335e-18,
+          "diag_J_orb": 3.191891195797325e-16,
+          "diag_J_total": 3.191891195797325e-16,
+          "diag_eccentricity": 3.552713678800501e-15,
+          "diag_mode_binding_fraction": 1.452830911130576e-16,
+          "diag_quadrupoles": 5.34376145763793e-17,
+          "diag_radial_velocity": 2.284838984678572e-13,
+          "diag_rms_displacement_fraction": 5.954004650421396e-15,
+          "diag_separation": 1.978417429882029e-13,
+          "diag_surface_displacement_sampled": 2.5288798832789894e-14,
+          "diag_surface_displacement_upper_bound": 3.0704605524789486e-14,
+          "diag_surface_enclosure_gap": 2.02171612784241e-13,
+          "y": 6.647113415247929e-13
+        }
+      },
+      "binary_point_mass": {
+        "all_bitwise_equal": false,
+        "max_abs_over_arrays": 9.555550795070644e-14,
+        "not_bitwise_equal": [
+          "diag_E_orb",
+          "diag_E_total",
+          "diag_J_orb",
+          "diag_J_total",
+          "diag_eccentricity",
+          "diag_radial_velocity",
+          "diag_separation",
+          "diag_surface_enclosure_gap",
+          "y"
+        ],
+        "max_abs_per_array_not_equal": {
+          "diag_E_orb": 9.367506770274758e-17,
+          "diag_E_total": 9.367506770274758e-17,
+          "diag_J_orb": 1.942890293094024e-16,
+          "diag_J_total": 1.942890293094024e-16,
+          "diag_eccentricity": 2.9976021664879227e-15,
+          "diag_radial_velocity": 3.505529200253932e-14,
+          "diag_separation": 3.197442310920451e-14,
+          "diag_surface_enclosure_gap": 3.197442310920451e-14,
+          "y": 9.555550795070644e-14
+        }
+      },
+      "capture": {
+        "all_bitwise_equal": false,
+        "max_abs_over_arrays": 8.881784197001252e-16,
+        "not_bitwise_equal": [
+          "diag_E_interaction",
+          "diag_E_modes",
+          "diag_E_total",
+          "diag_J_modes",
+          "diag_J_orb",
+          "diag_J_total",
+          "diag_eccentricity",
+          "diag_mode_binding_fraction",
+          "diag_quadrupoles",
+          "diag_radial_velocity",
+          "diag_rms_displacement_fraction",
+          "diag_surface_displacement_sampled",
+          "diag_surface_displacement_upper_bound",
+          "diag_surface_enclosure_gap",
+          "y"
+        ],
+        "max_abs_per_array_not_equal": {
+          "diag_E_interaction": 2.710505431213761e-20,
+          "diag_E_modes": 1.6940658945086007e-21,
+          "diag_E_total": 2.710505431213761e-20,
+          "diag_J_modes": 1.6940658945086007e-21,
+          "diag_J_orb": 1.3877787807814457e-17,
+          "diag_J_total": 1.3877787807814457e-17,
+          "diag_eccentricity": 2.220446049250313e-16,
+          "diag_mode_binding_fraction": 1.3552527156068805e-20,
+          "diag_quadrupoles": 6.776263578034403e-21,
+          "diag_radial_velocity": 5.551115123125783e-17,
+          "diag_rms_displacement_fraction": 1.734723475976807e-18,
+          "diag_surface_displacement_sampled": 2.7755575615628914e-17,
+          "diag_surface_displacement_upper_bound": 2.7755575615628914e-17,
+          "diag_surface_enclosure_gap": 8.881784197001252e-16,
+          "y": 6.938893903907228e-18
+        }
+      },
+      "capture_point_mass": {
+        "all_bitwise_equal": false,
+        "max_abs_over_arrays": 2.220446049250313e-16,
+        "not_bitwise_equal": [
+          "diag_E_orb",
+          "diag_E_total",
+          "diag_eccentricity",
+          "diag_radial_velocity",
+          "y"
+        ],
+        "max_abs_per_array_not_equal": {
+          "diag_E_orb": 3.469446951953614e-18,
+          "diag_E_total": 3.469446951953614e-18,
+          "diag_eccentricity": 2.220446049250313e-16,
+          "diag_radial_velocity": 5.551115123125783e-17,
+          "y": 5.551115123125783e-17
+        }
+      }
+    },
+    "metadata": {
+      "binary": {
+        "n_keys": 43,
+        "keys_not_exactly_equal": {
+          "E_interaction_final": {
+            "rerun": 5.712768900317718e-07,
+            "results_json": 5.712768900298707e-07
+          },
+          "E_modes_final": {
+            "rerun": "list[2]",
+            "results_json": "list[2]",
+            "max_abs_diff": 7.464054331204895e-18
+          },
+          "E_orb_final": {
+            "rerun": -0.010134198394354227,
+            "results_json": -0.010134198394354128
+          },
+          "energy_error_over_exchange_scale": {
+            "rerun": 4.264736169744487e-12,
+            "results_json": 1.9902102125485573e-12
+          },
+          "energy_error_over_reference_scale": {
+            "rerun": 2.0553139979338358e-14,
+            "results_json": 9.591465323691233e-15
+          },
+          "energy_exchange_scale": {
+            "rerun": 4.8811182880203525e-05,
+            "results_json": 4.881118288017581e-05
+          },
+          "integration_seconds": {
+            "rerun": 5.496201002970338,
+            "results_json": 2.5387756929994794
+          },
+          "max_abs_energy_error": {
+            "rerun": 2.0816681711721685e-16,
+            "results_json": 9.71445146547012e-17
+          },
+          "max_mode_binding_fraction": {
+            "rerun": "list[2]",
+            "results_json": "list[2]",
+            "max_abs_diff": 1.3365502281315056e-16
+          },
+          "max_rms_displacement_fraction": {
+            "rerun": "list[2]",
+            "results_json": "list[2]",
+            "max_abs_diff": 2.7842311789427754e-15
+          },
+          "max_sampled_surface_displacement": {
+            "rerun": "list[2]",
+            "results_json": "list[2]",
+            "max_abs_diff": 3.712308238590367e-15
+          },
+          "max_surface_displacement_bound": {
+            "rerun": "list[2]",
+            "results_json": "list[2]",
+            "max_abs_diff": 1.2087553180606392e-14
+          },
+          "mean_apsidal_advance_degrees": {
+            "rerun": 0.719850294235529,
+            "results_json": 0.7198502942356563
+          },
+          "minimum_surface_enclosure_gap_rsun": {
+            "rerun": 0.2768396772859696,
+            "results_json": 0.2768396772859789
+          },
+          "pericenter_angles": {
+            "rerun": "list[8]",
+            "results_json": "list[8]",
+            "max_abs_diff": 2.1316282072803006e-14
+          },
+          "pericenter_radii_rsun": {
+            "rerun": "list[8]",
+            "results_json": "list[8]",
+            "max_abs_diff": 9.769962616701378e-15
+          },
+          "pericenter_times": {
+            "rerun": "list[8]",
+            "results_json": "list[8]",
+            "max_abs_diff": 8.526512829121202e-13
+          },
+          "relative_angular_momentum_error": {
+            "rerun": 9.268190534218922e-15,
+            "results_json": 3.672301909784855e-15
+          }
+        }
+      },
+      "binary_point_mass": {
+        "n_keys": 36,
+        "keys_not_exactly_equal": {
+          "E_orb_final": {
+            "rerun": -0.010128224559677209,
+            "results_json": -0.010128224559677178
+          },
+          "energy_error_over_reference_scale": {
+            "rerun": 1.1475503155130583e-14,
+            "results_json": 1.1304226988636097e-14
+          },
+          "energy_exchange_scale": {
+            "rerun": 1.1622647289044608e-16,
+            "results_json": 1.1449174941446927e-16
+          },
+          "integration_seconds": {
+            "rerun": 3.5869036186486483,
+            "results_json": 2.2362948070003767
+          },
+          "max_abs_energy_error": {
+            "rerun": 1.1622647289044608e-16,
+            "results_json": 1.1449174941446927e-16
+          },
+          "pericenter_angles": {
+            "rerun": "list[8]",
+            "results_json": "list[8]",
+            "max_abs_diff": 6.283185307179565
+          },
+          "pericenter_radii_rsun": {
+            "rerun": "list[8]",
+            "results_json": "list[8]",
+            "max_abs_diff": 5.440092820663267e-15
+          },
+          "pericenter_times": {
+            "rerun": "list[8]",
+            "results_json": "list[8]",
+            "max_abs_diff": 1.2789769243681803e-13
+          }
+        }
+      },
+      "capture": {
+        "n_keys": 55,
+        "keys_not_exactly_equal": {
+          "integration_seconds": {
+            "rerun": 4.953279156237841,
+            "results_json": 1.7363834960051463
+          }
+        }
+      },
+      "capture_point_mass": {
+        "n_keys": 36,
+        "keys_not_exactly_equal": {
+          "integration_seconds": {
+            "rerun": 2.604300210252404,
+            "results_json": 1.3780203880014597
+          },
+          "pericenter_angles": {
+            "rerun": "list[1]",
+            "results_json": "list[1]",
+            "max_abs_diff": 4.440892098500626e-16
+          }
+        }
+      }
+    }
+  },
+  "figure_contours": {
+    "file": "figure_contours.npz",
+    "bytes": 60469,
+    "sha256": "ef58f38b1da72e7db1fc14ebc41bb25bb2bf738538a06b54b77ef7ae9d39a3ff",
+    "samples": [
+      {
+        "case": "bound_default",
+        "index": 0,
+        "key": "bound_default__i0",
+        "t": 0.0
+      },
+      {
+        "case": "bound_default",
+        "index": 300,
+        "key": "bound_default__i300",
+        "t": 6.714567534571568
+      },
+      {
+        "case": "bound_default",
+        "index": 2400,
+        "key": "bound_default__i2400",
+        "t": 53.716540276572545
+      },
+      {
+        "case": "bound_default",
+        "index": 4800,
+        "key": "bound_default__i4800",
+        "t": 107.43308055314507
+      },
+      {
+        "case": "capture_default",
+        "index": 0,
+        "key": "capture_default__i0",
+        "t": 0.0
+      },
+      {
+        "case": "capture_default",
+        "index": 1789,
+        "key": "capture_default__i1789",
+        "t": 34.09859803221187
+      },
+      {
+        "case": "capture_default",
+        "index": 1800,
+        "key": "capture_default__i1800",
+        "t": 34.308259618771025
+      },
+      {
+        "case": "capture_default",
+        "index": 3600,
+        "key": "capture_default__i3600",
+        "t": 68.61651923754205
+      },
+      {
+        "case": "bound_unequal",
+        "index": 0,
+        "key": "bound_unequal__i0",
+        "t": 0.0
+      },
+      {
+        "case": "bound_unequal",
+        "index": 1200,
+        "key": "bound_unequal__i1200",
+        "t": 15.506629494307264
+      },
+      {
+        "case": "bound_unequal",
+        "index": 2400,
+        "key": "bound_unequal__i2400",
+        "t": 31.013258988614528
+      },
+      {
+        "case": "bound_unequal",
+        "index": 4800,
+        "key": "bound_unequal__i4800",
+        "t": 62.026517977229055
+      }
+    ],
+    "description": "old make_figures.mode_surface(): equatorial deformed-surface contours (2 bodies x 181 angles x xyz) in units of R_star = R1, centred on the barycentric stellar positions; indices refer to the FULL sample grid of the example run (not the thinned trajectory files)."
+  },
+  "density": {
+    "file": "density__0p15.npz",
+    "bytes": 511186,
+    "sha256": "df5777e22d6f4580b76e68d95bd5426d672dbe2f668857a805fb0d249bf69a4a",
+    "model": "MAMS0p15Msun",
+    "n_modes": 11,
+    "image_size": 96,
+    "seed": 20261013,
+    "description": "Old visualization/density.py DensityRenderer(size=96) for MAMS0p15Msun with the adiabatic (equilibrium-tide) mode state of body 1 at 3.2 R1 in a random direction (u from initial_state(..., 'adiabatic'), converted to physical STF tensors q[n,3,3] as in visualization/movie.py:q_tensors). profiles = (9, 4097): xi_r tensor (xx,xy,yy), xi_h tensor (xx,xy,yy), div tensor (xx,xy,yy) on the equatorial plane; displacement_xy = xi/R at points_xy via renderer.displacement; contour_* = x = r + xi on the circles r = 1 and 0.5; max_divergence / minimum_density_factor / max_inverse_residual are the renderer's checks after one render(); the RGBA images are the colour-mapped result at 96 x 96 (presentation only). rho_unit_g_cm3 is the inline Msun/Rsun^3 -> g cm^-3 factor (old density.py:35).",
+    "layout": "profiles (9, 4097); displacement_xy (2, 200); points_xy (2, 200); radial_grid / xr / xh / div / logrho are the renderer's internal 4097-point radial arrays thinned by 8 (513 points; xr, xh, div are (k, 513)); q (k,3,3); q5 = STF components (k,5)"
+  },
+  "old_tree_unchanged_after_capture": true,
+  "seconds": 58.78337568975985,
+  "total_npz_bytes": 5801269
+}

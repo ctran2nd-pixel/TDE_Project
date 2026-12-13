@@ -1,0 +1,30 @@
+{
+  "binary": [
+    {
+      "frame": 0,
+      "pixels_identical": true
+    },
+    {
+      "frame": 600,
+      "pixels_identical": true
+    },
+    {
+      "frame": 1199,
+      "pixels_identical": true
+    }
+  ],
+  "capture": [
+    {
+      "frame": 0,
+      "pixels_identical": true
+    },
+    {
+      "frame": 480,
+      "pixels_identical": true
+    },
+    {
+      "frame": 959,
+      "pixels_identical": true
+    }
+  ]
+}

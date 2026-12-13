@@ -1,0 +1,18 @@
+{
+  "state": "submitted",
+  "time_utc": "2026-11-17T08:17:08.282981+00:00",
+  "sbatch_output": "17696205",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=gyre_l2_baseline",
+    "--partition=typhon",
+    "--ntasks=1",
+    "--cpus-per-task=8",
+    "--mem=24G",
+    "--time=02:00:00",
+    "--output=/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh/tasks/l2_baseline/slurm-%j.out",
+    "--error=/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh/tasks/l2_baseline/slurm-%j.err",
+    "--wrap=/home/zihanz/anaconda3/bin/python3.9 /home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh/frozen/mode_campaign.py run-task /home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh l2_baseline"
+  ]
+}

@@ -1,0 +1,405 @@
+ reading user weak rate file /Users/mchau/mesa/data/rates_data/rate_tables/S13_r_be7_wk_li7.h5
+ version_number r24.08.1
+
+
+ The terminal output contains the following information
+
+      'step' is the number of steps since the start of the run,
+      'lg_dt' is log10 timestep in years,
+      'age_yr' is the simulated years since the start run,
+      'lg_Tcntr' is log10 center temperature (K),
+      'lg_Dcntr' is log10 center density (g/cm^3),
+      'lg_Tmax' is log10 max temperature (K),
+      'Teff' is the surface temperature (K),
+      'lg_R' is log10 surface radius (Rsun),
+      'lg_L' is log10 surface luminosity (Lsun),
+      'lg_LH' is log10 total PP and CNO hydrogen burning power (Lsun),
+      'lg_L3a' is log10 total triple-alpha helium burning power (Lsun),
+      'lg_gsurf' is log10 surface gravity,
+      'lg_LNuc' is log10 nuclear power (Lsun),
+      'lg_LNeu' is log10 total neutrino power (Lsun),
+      'lg_Lphoto' is log10 total photodisintegration (Lsun),
+      'Mass' is the total stellar baryonic mass (Msun),
+      'lg_Mdot' is log10 magnitude of rate of change of mass (Msun/year),
+      'lg_Dsurf' is log10 surface density (g/cm^3),
+      'H_env' is the amount of mass where H is dominant,
+      'He_core' is the largest mass where He is dominant.
+      'CO_core' is the largest mass where CO is dominant.
+      'H_cntr' is the center H1 mass fraction,
+      'He_cntr' is the center He4 mass fraction,
+      'C_cntr' is the center C12 mass fraction,
+      'N_cntr' is the center N14 mass fraction,
+      'O_cntr' is the center O16 mass fraction,
+      'Ne_cntr' is the center Ne20 mass fraction,
+      'gam_cntr' is the center plasma interaction parameter,
+      'eta_cntr' is the center electron degeneracy parameter,
+      'zones' is the number of zones in the current model,
+      'iters' is the number of solver iterations for the current step,
+      'retry' is the number of step retries required during the run,
+      'dt_limit' is an indication of what limited the timestep.
+
+ All this and more are saved in the LOGS directory during the run.
+load saved model ../final.mod
+
+                    WARNING -- inlist initial_z ignored    2.0000000000000000D-02
+                          using saved initial_z instead    1.4200000000000001D-02
+
+                             set_initial_number_retries           0
+ net name co_burn_extras.net
+ kap_option gs98
+ kap_CO_option gs98_co
+ kap_lowT_option lowT_fa05_gs98
+                                        OMP_NUM_THREADS          10
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           0
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho         304    1670
+                           1st model retry log10(dt/yr)    5.0060500434721007D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           1
+
+ retry:  adjust_correction failed in eval_equations -- give up in solver    1670
+                           1st model retry log10(dt/yr)    4.7050200478081203D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           2
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    4.4039900521441391D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           3
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    4.1029600564801578D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           4
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    3.8019300608161766D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           5
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    3.5009000651521953D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           6
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    3.1998700694882141D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           7
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    2.8988400738242328D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           8
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    2.5978100781602516D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries           9
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    2.2967800824962707D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          10
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    1.9957500868322895D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          11
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    1.6947200911683082D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          12
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    1.3936900955043270D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          13
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    1.0926600998403460D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          14
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    7.9163010417636470D-01
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          15
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    4.9060010851238356D-01
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          16
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)    1.8957011284840239D-01
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          17
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -1.1145988281557878D-01
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          18
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -4.1248987847955998D-01
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          19
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -7.1351987414354112D-01
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          20
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -1.0145498698075224D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          21
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -1.3155798654715034D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          22
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -1.6166098611354847D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          23
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -1.9176398567994659D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          24
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -2.2186698524634467D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          25
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -2.5196998481274280D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          26
+
+ retry:  logRho < hydro_mtx_min_allowed_logRho           2    1670
+                           1st model retry log10(dt/yr)   -2.8207298437914092D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          27
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -3.1217598394553905D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          28
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -3.4227898351193717D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          29
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -3.7238198307833530D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          30
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -4.0248498264473342D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          31
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -4.3258798221113155D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          32
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -4.6269098177752959D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          33
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -4.9279398134392771D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          34
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -5.2289698091032584D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          35
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -5.5299998047672396D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          36
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -5.8310298004312209D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          37
+
+ retry:  logRho > hydro_mtx_max_allowed_logRho           1    1670
+                           1st model retry log10(dt/yr)   -6.1320597960952021D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          38
+
+ retry:  adjust_correction failed in eval_equations -- give up in solver    1670
+                           1st model retry log10(dt/yr)   -6.4330897917591834D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          39
+
+ retry:  logT < hydro_mtx_min_allowed_logT         332    1670
+                           1st model retry log10(dt/yr)   -6.7341197874231646D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          40
+
+ retry:  logT > hydro_mtx_max_allowed_logT          44    1670
+                           1st model retry log10(dt/yr)   -7.0351497830871459D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          41
+
+ retry: eos evaluted at too low a density    1670
+                           1st model retry log10(dt/yr)   -7.3361797787511271D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          42
+
+ retry:  logT < hydro_mtx_min_allowed_logT           3    1670
+                           1st model retry log10(dt/yr)   -7.6372097744151084D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          43
+
+ retry: get_T_tau -- L <= 0    1670
+                           1st model retry log10(dt/yr)   -7.9382397700790897D+00
+ hydro_solver_step returned ierr          -1
+ s% model_number        1670
+ nz         743
+ s% num_retries          44
+
+ retry: get_T_tau -- L <= 0    1670
+                           1st model retry log10(dt/yr)   -8.2392697657430709D+00
+
+stop because model_number >= max_model_number
+     1670        1
+
+       1670   7.904580  4.110E+04  -0.831603  -0.831582   0.604186   0.000121   0.000000   0.000000   0.000000  57.669366    743     45
+-8.2393E+00   7.770401  -1.818714 -10.114699   0.202081 -99.000000   0.604065   0.000000   0.633508   0.000000  12.608098      7
+ 4.4632E+08   6.543667  -0.227361  -5.155792 -99.000000  -5.371370   0.581607   0.347865   0.001373   0.002333  0.000E+00         retry
+
+save LOGS/profile1.data LOGS/profile1.data.GYRE for model 1670
+save profile.data profile.data.GYRE for model 1670
+                                         solver retries          45
+
+                                  max increase dt limit           1
+
+save photos/x670 for model 1670
+termination code: max_model_number
+
+                 runtime (minutes), retries, steps        0.08        45      1670
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+       1670   7.904580  4.110E+04  -0.831603  -0.831582   0.604186   0.000121   0.000000   0.000000   0.000000  57.669366    743     45
+-8.2393E+00   7.770401  -1.818714 -10.114699   0.202081 -99.000000   0.604065   0.000000   0.633508   0.000000  12.608098      7
+ 4.4632E+08   6.543667  -0.227361  -5.155792 -99.000000  -5.371370   0.581607   0.347865   0.001373   0.002333  0.000E+00  max increase
+

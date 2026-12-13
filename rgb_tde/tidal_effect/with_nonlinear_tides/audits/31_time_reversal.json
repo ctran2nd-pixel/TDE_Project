@@ -1,0 +1,80 @@
+{
+  "seed": 313131,
+  "stars": [
+    "MAMS0p15Msun",
+    "MAMS0p3Msun"
+  ],
+  "mode_counts": [
+    11,
+    31
+  ],
+  "state_dimension": 426,
+  "initial_R": [
+    2.2586135524035877,
+    0.9034454209614352,
+    -0.6775840657210763
+  ],
+  "initial_V": [
+    0.08472488432403136,
+    -0.025881362509798226,
+    0.3265691747793207
+  ],
+  "free_excitation_energy": 3.653642135737585e-08,
+  "one_leg_duration_code_units": 3.7585386087967914,
+  "one_leg_duration_seconds": 5986.82004144426,
+  "duration_over_local_circular_period": 0.1,
+  "shortest_mode_period_code_units": 0.07585565950093957,
+  "rhs_reversal_parity_max_abs": 0.0,
+  "H_reversal_even_absolute_difference": 0.0,
+  "J_reversal_odd_residual_norm": 0.0,
+  "cases": [
+    {
+      "rtol": 1e-09,
+      "atol": 1e-14,
+      "forward_steps": 524,
+      "backward_steps": 524,
+      "position_error_over_initial_radius": 1.1200454392951849e-15,
+      "velocity_error_over_initial_speed": 1.8224739547000336e-15,
+      "mode_displacement_energy_norm_relative_error": 1.0969629038458456e-08,
+      "mode_momentum_energy_norm_relative_error": 1.7719382410574244e-08,
+      "combined_mode_energy_norm_relative_error": 2.084008815368973e-08,
+      "max_retraced_position_error_over_initial_radius": 1.311620805165551e-15,
+      "max_retraced_mode_energy_norm_relative_error": 2.5258515314925936e-08,
+      "minimum_forward_separation_over_contact": 4.486764014378785,
+      "max_forward_surface_displacement_bound": [
+        0.013624631630694566,
+        0.009650875110259824
+      ],
+      "forward_energy_drift_over_exchange": 9.748155634532937e-09,
+      "backward_energy_drift_over_exchange": 9.614006699913358e-09,
+      "forward_relative_J_drift": 2.3018411075280386e-15,
+      "backward_relative_J_drift": 1.0189101321171599e-15,
+      "forward_termination": "time_limit",
+      "backward_termination": "time_limit"
+    },
+    {
+      "rtol": 1e-12,
+      "atol": 1e-17,
+      "forward_steps": 1241,
+      "backward_steps": 1241,
+      "position_error_over_initial_radius": 2.125864340074893e-15,
+      "velocity_error_over_initial_speed": 5.121957636141162e-15,
+      "mode_displacement_energy_norm_relative_error": 4.5250277336104744e-12,
+      "mode_momentum_energy_norm_relative_error": 7.289551071383269e-12,
+      "combined_mode_energy_norm_relative_error": 8.57982696866603e-12,
+      "max_retraced_position_error_over_initial_radius": 2.2162340656299202e-15,
+      "max_retraced_mode_energy_norm_relative_error": 1.0078442339221213e-11,
+      "minimum_forward_separation_over_contact": 4.4867640143787675,
+      "max_forward_surface_displacement_bound": [
+        0.013624632720214167,
+        0.009650875114130254
+      ],
+      "forward_energy_drift_over_exchange": 3.1748580351430596e-09,
+      "backward_energy_drift_over_exchange": 1.1179077568536416e-09,
+      "forward_relative_J_drift": 8.310939967542855e-15,
+      "backward_relative_J_drift": 2.3388441202906136e-15,
+      "forward_termination": "time_limit",
+      "backward_termination": "time_limit"
+    }
+  ]
+}

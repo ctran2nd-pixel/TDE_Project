@@ -1,0 +1,222 @@
+{
+  "gradient_finite_difference_max_error": 1.732451959668424e-10,
+  "angular_directions": 384,
+  "scope": "First star of the equal-star examples. Selected saved times only. Finite angular sampling, not a rigorous maximum.",
+  "cases": {
+    "binary": {
+      "minimum_saved_separation": {
+        "max_sampled_abs_principal_strain": 0.07547810306471739,
+        "radius_of_sampled_max_over_Rstar": 0.9980318155538822,
+        "massweighted_rms_strain_frobenius": 0.03040923924679668,
+        "massweighted_rms_displacement_gradient_frobenius": 0.030409239265223167,
+        "max_sampled_abs_divergence": 0.062455733427753554,
+        "max_sampled_at_last_radial_grid_point": 0.03588361844131564,
+        "max_sampled_below_radius_fraction": {
+          "0.9": 0.05167169642734941,
+          "0.99": 0.06323638950755674,
+          "0.999": 0.07547810306471739,
+          "0.9999": 0.07547810306471739
+        },
+        "approx_mass_and_angle_fraction_above_strain": {
+          "0.1": 0.0,
+          "0.3": 0.0,
+          "1.0": 0.0
+        },
+        "mass_fraction_outside_radius_fraction": {
+          "0.9": 0.01525313712785298,
+          "0.99": 3.2569000535949126e-05,
+          "0.999": 1.9542354472983573e-08,
+          "0.9999": 1.5695739379383283e-10
+        },
+        "index": 300,
+        "time_seconds": 10695.355740531499,
+        "separation_over_Rstar": 3.595267592227439,
+        "endpoint_order_1_max": 0.07547810306471739,
+        "every_other_grid_point_max": 0.07546686086477483
+      },
+      "maximum_sampled_surface_displacement": {
+        "max_sampled_abs_principal_strain": 0.1033633796548723,
+        "radius_of_sampled_max_over_Rstar": 0.9980318155538822,
+        "massweighted_rms_strain_frobenius": 0.03993222148504269,
+        "massweighted_rms_displacement_gradient_frobenius": 0.03993222150937844,
+        "max_sampled_abs_divergence": 0.08767266978810215,
+        "max_sampled_at_last_radial_grid_point": 0.04846941864764284,
+        "max_sampled_below_radius_fraction": {
+          "0.9": 0.06953808292192591,
+          "0.99": 0.08615251390265596,
+          "0.999": 0.1033633796548723,
+          "0.9999": 0.1033633796548723
+        },
+        "approx_mass_and_angle_fraction_above_strain": {
+          "0.1": 8.296839018115124e-09,
+          "0.3": 0.0,
+          "1.0": 0.0
+        },
+        "mass_fraction_outside_radius_fraction": {
+          "0.9": 0.01525313712785298,
+          "0.99": 3.2569000535949126e-05,
+          "0.999": 1.9542354472983573e-08,
+          "0.9999": 1.5695739379383283e-10
+        },
+        "index": 4503,
+        "time_seconds": 160537.2896653778,
+        "separation_over_Rstar": 3.59793675788775,
+        "endpoint_order_1_max": 0.1033633796548723,
+        "every_other_grid_point_max": 0.10334822222693055
+      },
+      "maximum_mode_energy": {
+        "max_sampled_abs_principal_strain": 0.10346758945711051,
+        "radius_of_sampled_max_over_Rstar": 0.9980318155538822,
+        "massweighted_rms_strain_frobenius": 0.04017137930022822,
+        "massweighted_rms_displacement_gradient_frobenius": 0.04017137932471265,
+        "max_sampled_abs_divergence": 0.08753364166894212,
+        "max_sampled_at_last_radial_grid_point": 0.048906311093926624,
+        "max_sampled_below_radius_fraction": {
+          "0.9": 0.06972037448116869,
+          "0.99": 0.08631775472337497,
+          "0.999": 0.10346758945711051,
+          "0.9999": 0.10346758945711051
+        },
+        "approx_mass_and_angle_fraction_above_strain": {
+          "0.1": 1.2204547626205587e-08,
+          "0.3": 0.0,
+          "1.0": 0.0
+        },
+        "mass_fraction_outside_radius_fraction": {
+          "0.9": 0.01525313712785298,
+          "0.99": 3.2569000535949126e-05,
+          "0.999": 1.9542354472983573e-08,
+          "0.9999": 1.5695739379383283e-10
+        },
+        "index": 4505,
+        "time_seconds": 160608.59203698134,
+        "separation_over_Rstar": 3.6022937917448488,
+        "endpoint_order_1_max": 0.10346758945711051,
+        "every_other_grid_point_max": 0.10345241345317455
+      }
+    },
+    "capture": {
+      "minimum_saved_separation": {
+        "max_sampled_abs_principal_strain": 0.1559148039686727,
+        "radius_of_sampled_max_over_Rstar": 0.9980318155538822,
+        "massweighted_rms_strain_frobenius": 0.06094266918089159,
+        "massweighted_rms_displacement_gradient_frobenius": 0.06094266921790347,
+        "max_sampled_abs_divergence": 0.13107300405313224,
+        "max_sampled_at_last_radial_grid_point": 0.07290019747881149,
+        "max_sampled_below_radius_fraction": {
+          "0.9": 0.10572075035834377,
+          "0.99": 0.13024896140695746,
+          "0.999": 0.1559148039686727,
+          "0.9999": 0.1559148039686727
+        },
+        "approx_mass_and_angle_fraction_above_strain": {
+          "0.1": 0.0015975054672404778,
+          "0.3": 0.0,
+          "1.0": 0.0
+        },
+        "mass_fraction_outside_radius_fraction": {
+          "0.9": 0.01525313712785298,
+          "0.99": 3.2569000535949126e-05,
+          "0.999": 1.9542354472983573e-08,
+          "0.9999": 1.5695739379383283e-10
+        },
+        "index": 1789,
+        "time_seconds": 54314.24054195074,
+        "separation_over_Rstar": 2.996005418509607,
+        "endpoint_order_1_max": 0.1559148039686727,
+        "every_other_grid_point_max": 0.1558924459752744
+      },
+      "maximum_sampled_surface_displacement": {
+        "max_sampled_abs_principal_strain": 0.1883637855992811,
+        "radius_of_sampled_max_over_Rstar": 0.9980318155538822,
+        "massweighted_rms_strain_frobenius": 0.07114446645043863,
+        "massweighted_rms_displacement_gradient_frobenius": 0.07114446649395612,
+        "max_sampled_abs_divergence": 0.16175515240412097,
+        "max_sampled_at_last_radial_grid_point": 0.08777855635567768,
+        "max_sampled_below_radius_fraction": {
+          "0.9": 0.12555183215723698,
+          "0.99": 0.1566649311764365,
+          "0.999": 0.1883637855992811,
+          "0.9999": 0.1883637855992811
+        },
+        "approx_mass_and_angle_fraction_above_strain": {
+          "0.1": 0.010906467799232761,
+          "0.3": 0.0,
+          "1.0": 0.0
+        },
+        "mass_fraction_outside_radius_fraction": {
+          "0.9": 0.01525313712785298,
+          "0.99": 3.2569000535949126e-05,
+          "0.999": 1.9542354472983573e-08,
+          "0.9999": 1.5695739379383283e-10
+        },
+        "index": 1804,
+        "time_seconds": 54769.642223409246,
+        "separation_over_Rstar": 3.201415516281541,
+        "endpoint_order_1_max": 0.1883637855992811,
+        "every_other_grid_point_max": 0.1883363611666608,
+        "angular_refinement_1536_directions": {
+          "max_sampled_abs_principal_strain": 0.18933655837607294,
+          "radius_of_sampled_max_over_Rstar": 0.9980318155538822,
+          "massweighted_rms_strain_frobenius": 0.07114444829677675,
+          "massweighted_rms_displacement_gradient_frobenius": 0.07114444834029367,
+          "max_sampled_abs_divergence": 0.16295991838280804,
+          "max_sampled_at_last_radial_grid_point": 0.08774145863809699,
+          "max_sampled_below_radius_fraction": {
+            "0.9": 0.12599324341317117,
+            "0.99": 0.15732025993037493,
+            "0.999": 0.18933655837607294,
+            "0.9999": 0.18933655837607294
+          },
+          "approx_mass_and_angle_fraction_above_strain": {
+            "0.1": 0.010936253871014,
+            "0.3": 0.0,
+            "1.0": 0.0
+          },
+          "mass_fraction_outside_radius_fraction": {
+            "0.9": 0.01525313712785298,
+            "0.99": 3.2569000535949126e-05,
+            "0.999": 1.9542354472983573e-08,
+            "0.9999": 1.5695739379383283e-10
+          }
+        }
+      },
+      "maximum_mode_energy": {
+        "max_sampled_abs_principal_strain": 0.1881574046855249,
+        "radius_of_sampled_max_over_Rstar": 0.9980318155538822,
+        "massweighted_rms_strain_frobenius": 0.07078220253796189,
+        "massweighted_rms_displacement_gradient_frobenius": 0.07078220258129128,
+        "max_sampled_abs_divergence": 0.1621938818020647,
+        "max_sampled_at_last_radial_grid_point": 0.08726134252602677,
+        "max_sampled_below_radius_fraction": {
+          "0.9": 0.1250412290163696,
+          "0.99": 0.15629962922567042,
+          "0.999": 0.1881574046855249,
+          "0.9999": 0.1881574046855249
+        },
+        "approx_mass_and_angle_fraction_above_strain": {
+          "0.1": 0.010222682193062155,
+          "0.3": 0.0,
+          "1.0": 0.0
+        },
+        "mass_fraction_outside_radius_fraction": {
+          "0.9": 0.01525313712785298,
+          "0.99": 3.2569000535949126e-05,
+          "0.999": 1.9542354472983573e-08,
+          "0.9999": 1.5695739379383283e-10
+        },
+        "index": 1806,
+        "time_seconds": 54830.36244760371,
+        "separation_over_Rstar": 3.256436903994869,
+        "endpoint_order_1_max": 0.1881574046855249,
+        "every_other_grid_point_max": 0.18812996173788638
+      }
+    }
+  },
+  "stellar_grid": {
+    "radial_points": 383,
+    "first_positive_radius_over_Rstar": 0.002982199812679395,
+    "last_radius_over_Rstar": 0.9999980020101795,
+    "excluded_central_mass_fraction_trapezoid_estimate": 2.3440360352733336e-07
+  }
+}

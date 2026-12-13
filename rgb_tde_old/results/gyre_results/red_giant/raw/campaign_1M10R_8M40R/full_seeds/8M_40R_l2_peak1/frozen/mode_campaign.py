@@ -1,0 +1,1 @@
+../../1M_10R_l2_peak1/frozen/mode_campaign.py

@@ -1,0 +1,66 @@
+[     3s] model ready: 31 fields, N=32000, F0 max 2.91e-03
+[     3s] t_TDE = 18.56 min
+[     4s] run A (linear -> nonlinear at t_TDE)
+[     8s] t=+0.7904  mindet=0.246  fold=0.0e+00
+[    13s] t=+0.9221  mindet=0.142  fold=0.0e+00
+[    19s] t=+1.0538  mindet=-0.765  fold=7.1e-05
+[    25s] t=+1.1855  mindet=-3.674  fold=8.1e-05
+[    31s] t=+1.3173  mindet=-6.181  fold=1.5e-04
+[    36s] t=+1.4490  mindet=-4.498  fold=4.0e-05
+[    42s] t=+1.5807  mindet=-2.455  fold=9.1e-06
+[    47s] t=+1.7125  mindet=-4.477  fold=2.7e-05
+[    53s] t=+1.8442  mindet=2.192  fold=0.0e+00
+[    59s] t=+1.9759  mindet=3.024  fold=0.0e+00
+[    65s] t=+2.1076  mindet=1.409  fold=0.0e+00
+[    71s] t=+2.2394  mindet=3.724  fold=0.0e+00
+[    76s] t=+2.3711  mindet=6.879  fold=0.0e+00
+[    82s] t=+2.5028  mindet=-5.066  fold=1.0e-06
+[    88s] t=+2.6346  mindet=-15.772  fold=4.1e-06
+[    89s] A2 switch at -8.52 min, E/|U| = 0.0809
+[   103s] t=+0.0000  mindet=0.459  fold=0.0e+00
+[   109s] t=+0.1317  mindet=0.448  fold=0.0e+00
+[   115s] t=+0.2635  mindet=0.514  fold=0.0e+00
+[   120s] t=+0.3952  mindet=0.501  fold=0.0e+00
+[   126s] t=+0.5269  mindet=0.409  fold=0.0e+00
+[   132s] t=+0.6586  mindet=0.393  fold=0.0e+00
+[   134s] t=+0.6984  mindet=0.439  fold=0.0e+00
+[   138s] t=+0.7904  mindet=0.626  fold=0.0e+00
+[   144s] t=+0.9221  mindet=0.907  fold=0.0e+00
+[   150s] t=+1.0538  mindet=1.097  fold=0.0e+00
+[   155s] t=+1.1855  mindet=1.096  fold=0.0e+00
+[   161s] t=+1.3173  mindet=0.937  fold=0.0e+00
+[   166s] t=+1.4490  mindet=0.745  fold=0.0e+00
+[   171s] t=+1.5807  mindet=0.665  fold=0.0e+00
+[   177s] t=+1.7125  mindet=0.756  fold=0.0e+00
+[   183s] t=+1.8442  mindet=0.643  fold=0.0e+00
+[   188s] t=+1.9759  mindet=0.323  fold=0.0e+00
+[   194s] t=+2.1076  mindet=-0.085  fold=4.8e-09
+[   199s] t=+2.2394  mindet=-0.547  fold=1.4e-07
+[   205s] t=+2.3711  mindet=-0.768  fold=1.4e-07
+[   210s] t=+2.5028  mindet=-0.734  fold=1.4e-07
+[   216s] t=+2.6346  mindet=-0.452  fold=2.4e-08
+[   216s] run B (nonlinear from -90 min)
+[   356s] t=+0.0000  mindet=0.622  fold=0.0e+00
+[   356s] t=+0.0000  mindet=0.622  fold=0.0e+00
+[   362s] t=+0.1317  mindet=0.540  fold=0.0e+00
+[   368s] t=+0.2635  mindet=0.521  fold=0.0e+00
+[   373s] t=+0.3952  mindet=0.482  fold=0.0e+00
+[   379s] t=+0.5269  mindet=0.477  fold=0.0e+00
+[   385s] t=+0.6586  mindet=0.443  fold=0.0e+00
+[   387s] t=+0.6984  mindet=0.427  fold=0.0e+00
+[   391s] t=+0.7904  mindet=0.415  fold=0.0e+00
+[   396s] t=+0.9221  mindet=0.404  fold=0.0e+00
+[   402s] t=+1.0538  mindet=0.326  fold=0.0e+00
+[   408s] t=+1.1855  mindet=0.275  fold=0.0e+00
+[   414s] t=+1.3173  mindet=0.114  fold=0.0e+00
+[   419s] t=+1.4490  mindet=-0.166  fold=1.3e-08
+[   425s] t=+1.5807  mindet=-0.529  fold=5.4e-07
+[   431s] t=+1.7125  mindet=-0.908  fold=1.6e-06
+[   437s] t=+1.8442  mindet=-1.320  fold=1.8e-06
+[   443s] t=+1.9759  mindet=-1.520  fold=1.7e-06
+[   449s] t=+2.1076  mindet=-1.492  fold=1.2e-06
+[   454s] t=+2.2394  mindet=-1.208  fold=1.2e-06
+[   460s] t=+2.3711  mindet=-1.033  fold=5.6e-07
+[   465s] t=+2.5028  mindet=-1.184  fold=5.3e-07
+[   471s] t=+2.6346  mindet=-1.303  fold=6.2e-07
+[   471s] done

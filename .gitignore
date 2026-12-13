@@ -27,6 +27,4 @@ tutorial/partial_table_*.err
 
 # Legacy single-directory scheduler launcher
 tutorial/mesarun.sh
-
-# Isolated pipeline outputs
-results/
+/

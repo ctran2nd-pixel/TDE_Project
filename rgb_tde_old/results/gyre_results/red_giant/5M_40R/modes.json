@@ -1,0 +1,25 @@
+{
+  "star": "5M_40R",
+  "n_modes": 9831,
+  "omega_min": 1.000054377612511,
+  "omega_max": 79.50699229745526,
+  "model": "mesa/red_giant/models/5M_40R/5M_40R.mesa",
+  "model_sha256": "5e05794178818a30599d1fef06651895fd936234b3d72fd3bd619ce9c9e226a5",
+  "M_star_g": 9.942049353490252e+33,
+  "R_star_cm": 2782805497259.3286,
+  "U_bind_GM2_over_R": 7.861388055682502,
+  "columns": {
+    "omega": "dimensionless angular frequency sigma/sqrt(G M/R^3)",
+    "D2_over_N": "perTDE overlap ratio D_n^2/N_n = |Q_normalized|^2/4 (unit-Y_lm normalization)",
+    "strength_fraction": "|Q_normalized|^2 / C_2 (source-grid forcing norm); not tidal energy",
+    "n_pg": "GYRE radial order (can repeat in giants)",
+    "gyre_id": "GYRE mode id within source_run",
+    "source_run": "GYRE run directory, relative to this red_giant/ folder"
+  },
+  "D2_over_N_method": "native_strength/4",
+  "modes_sha256": "095b77c9eacb375d0eb0a43b5ba30899777bd66565a9ed6af761be6e5bae5b79",
+  "created_utc": "2026-11-23T07:39:31.143479+00:00",
+  "exporter": "scripts/giant_pertde/pipeline/giant_pertde.py export-modes",
+  "accepted": false,
+  "caveat": "Finite frequency band; not a complete or converged mode catalogue."
+}

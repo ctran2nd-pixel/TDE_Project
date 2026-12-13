@@ -1,0 +1,53 @@
+"""Public API for the collaborator-facing MESA-to-GYRE pipeline."""
+
+from .gyre_pipeline import (
+    RunConfig,
+    RunResult,
+    export_modes_csv,
+    load_gyre_hdf5,
+    load_summary,
+    render_gyre_input,
+    resolve_gyre_executable,
+    run_pipeline,
+    validate_model_file,
+)
+from .tde_bridge import (
+    GyreRunInspection,
+    ModeRecord,
+    PreparedTDERun,
+    SpectrumPlotReport,
+    TDEProject,
+    inspect_gyre_run,
+    legacy_detail_filename,
+    load_manifest,
+    load_tde_calculator,
+    plot_quadrupole_spectrum,
+    prepare_tde_directory,
+    preflight_tde_project,
+    run_tde_calculator,
+)
+
+__all__ = [
+    "RunConfig",
+    "RunResult",
+    "export_modes_csv",
+    "load_gyre_hdf5",
+    "load_summary",
+    "render_gyre_input",
+    "resolve_gyre_executable",
+    "run_pipeline",
+    "validate_model_file",
+    "GyreRunInspection",
+    "ModeRecord",
+    "PreparedTDERun",
+    "SpectrumPlotReport",
+    "TDEProject",
+    "inspect_gyre_run",
+    "legacy_detail_filename",
+    "load_manifest",
+    "load_tde_calculator",
+    "plot_quadrupole_spectrum",
+    "prepare_tde_directory",
+    "preflight_tde_project",
+    "run_tde_calculator",
+]

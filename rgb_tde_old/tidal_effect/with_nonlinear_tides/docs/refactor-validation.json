@@ -1,0 +1,20 @@
+{
+  "regression_tests": 24,
+  "test_result": "passed",
+  "test_runtime_seconds": 8.255,
+  "full_trajectory_comparison": "Four full trajectories, all numerical arrays bitwise identical in this environment.",
+  "frame_comparison": "Six frames from the two density movies, all pixels identical.",
+  "encoder_smoke_check": "Two frames successfully encoded using the new modular entry point.",
+  "python": "3.12.14",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "pillow": "12.3.0"
+  },
+  "physics_changes": false,
+  "comparison_details": [
+    "trajectory-comparison.json",
+    "render-comparison.json"
+  ]
+}

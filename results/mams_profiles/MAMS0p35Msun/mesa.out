@@ -1,0 +1,1057 @@
+ reading user weak rate file /Users/mchau/mesa/data/rates_data/rate_tables/S13_r_be7_wk_li7.h5
+ version_number r24.08.1
+ read inlist_project
+
+
+ The terminal output contains the following information
+
+      'step' is the number of steps since the start of the run,
+      'lg_dt' is log10 timestep in years,
+      'age_yr' is the simulated years since the start run,
+      'lg_Tcntr' is log10 center temperature (K),
+      'lg_Dcntr' is log10 center density (g/cm^3),
+      'lg_Tmax' is log10 max temperature (K),
+      'Teff' is the surface temperature (K),
+      'lg_R' is log10 surface radius (Rsun),
+      'lg_L' is log10 surface luminosity (Lsun),
+      'lg_LH' is log10 total PP and CNO hydrogen burning power (Lsun),
+      'lg_L3a' is log10 total triple-alpha helium burning power (Lsun),
+      'lg_gsurf' is log10 surface gravity,
+      'lg_LNuc' is log10 nuclear power (Lsun),
+      'lg_LNeu' is log10 total neutrino power (Lsun),
+      'lg_Lphoto' is log10 total photodisintegration (Lsun),
+      'Mass' is the total stellar baryonic mass (Msun),
+      'lg_Mdot' is log10 magnitude of rate of change of mass (Msun/year),
+      'lg_Dsurf' is log10 surface density (g/cm^3),
+      'H_env' is the amount of mass where H is dominant,
+      'He_core' is the largest mass where He is dominant.
+      'CO_core' is the largest mass where CO is dominant.
+      'H_cntr' is the center H1 mass fraction,
+      'He_cntr' is the center He4 mass fraction,
+      'C_cntr' is the center C12 mass fraction,
+      'N_cntr' is the center N14 mass fraction,
+      'O_cntr' is the center O16 mass fraction,
+      'Ne_cntr' is the center Ne20 mass fraction,
+      'gam_cntr' is the center plasma interaction parameter,
+      'eta_cntr' is the center electron degeneracy parameter,
+      'zones' is the number of zones in the current model,
+      'iters' is the number of solver iterations for the current step,
+      'retry' is the number of step retries required during the run,
+      'dt_limit' is an indication of what limited the timestep.
+
+ All this and more are saved in the LOGS directory during the run.
+ create pre-main-sequence model
+                                          species  mass          49    3.4999999999999992D-01
+
+                                        relax_num_steps         300
+
+         10   5.477448   4289.581 -21.138377 -21.138377   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915058    597      0
+-5.0000E+00   5.477295   1.018501 -99.000000 -21.782382 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142321      3
+ 1.0000E-04  -2.377109   1.521354 -99.000000 -99.000000  -7.847599   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+                            solver rejected trial model
+                                        s% model_number          14
+                                  s% solver_call_number          14
+                                                     nz         590
+                                         s% num_retries           0
+                                                     dt    3.1557600000000002D+02
+                                          log dt/secyer   -4.9999999999999991D+00
+
+ retry: max residual jumped -- give up in solver      14
+                            solver rejected trial model
+                                        s% model_number          14
+                                  s% solver_call_number          15
+                                                     nz         590
+                                         s% num_retries           1
+                                                     dt    1.5778800000000001D+02
+                                          log dt/secyer   -5.3010299956639804D+00
+
+ retry: max residual jumped -- give up in solver      14
+                            solver rejected trial model
+                                        s% model_number          14
+                                  s% solver_call_number          16
+                                                     nz         590
+                                         s% num_retries           2
+                                                     dt    7.8894000000000005D+01
+                                          log dt/secyer   -5.6020599913279616D+00
+
+ retry: max residual jumped -- give up in solver      14
+                            solver rejected trial model
+                                        s% model_number          14
+                                  s% solver_call_number          17
+                                                     nz         590
+                                         s% num_retries           3
+                                                     dt    3.9447000000000003D+01
+                                          log dt/secyer   -5.9030899869919429D+00
+
+ retry: max residual jumped -- give up in solver      14
+         20   5.477454   4175.256 -21.138389 -21.138389   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915044    589      4
+-5.0000E+00   5.477294   1.018172 -99.000000 -21.782394 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.6000E-04  -2.377105   1.473771 -99.000000 -99.000000  -7.816898   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         30   5.477454   4075.439 -21.138402 -21.138402   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915040    589      4
+-5.0000E+00   5.477294   1.017808 -99.000000 -21.782407 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.6000E-04  -2.377104   1.431008 -99.000000 -99.000000  -7.783165   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         40   5.477455   4017.212 -21.138408 -21.138408   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    587      4
+-5.0000E+00   5.477294   1.017547 -99.000000 -21.782413 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 3.6000E-04  -2.377103   1.405486 -99.000000 -99.000000  -7.758562   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         50   5.477455   3977.827 -21.138411 -21.138411   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    588      4
+-5.0000E+00   5.477294   1.017342 -99.000000 -21.782417 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 4.6000E-04  -2.377103   1.387961 -99.000000 -99.000000  -7.739196   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         60   5.477455   3948.908 -21.138413 -21.138413   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    587      4
+-5.0000E+00   5.477294   1.017175 -99.000000 -21.782419 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 5.6000E-04  -2.377103   1.374952 -99.000000 -99.000000  -7.723411   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         70   5.477455   3926.355 -21.138414 -21.138414   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    585      4
+-5.0000E+00   5.477294   1.017035 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 6.6000E-04  -2.377103   1.364722 -99.000000 -99.000000  -7.710239   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         80   5.477455   3908.350 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    585      4
+-5.0000E+00   5.477294   1.016916 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 7.6000E-04  -2.377102   1.356498 -99.000000 -99.000000  -7.699228   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+         90   5.477455   3893.526 -21.138416 -21.138416   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    585      4
+-5.0000E+00   5.477294   1.016812 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 8.6000E-04  -2.377102   1.349690 -99.000000 -99.000000  -7.689860   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        100   5.477455   3881.031 -21.138416 -21.138416   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    585      4
+-5.0000E+00   5.477294   1.016721 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 9.6000E-04  -2.377102   1.343924 -99.000000 -99.000000  -7.681765   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        110   5.477455   3870.314 -21.138416 -21.138416   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    585      4
+-5.0000E+00   5.477294   1.016640 -99.000000 -21.782422 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.0600E-03  -2.377102   1.338958 -99.000000 -99.000000  -7.674689   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        120   5.477455   3860.999 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915039    584      4
+-5.0000E+00   5.477294   1.016567 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.1600E-03  -2.377102   1.334626 -99.000000 -99.000000  -7.668444   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        130   5.477455   3852.792 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477294   1.016501 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.2600E-03  -2.377102   1.330798 -99.000000 -99.000000  -7.662874   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        140   5.477455   3845.506 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477294   1.016441 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.3600E-03  -2.377102   1.327389 -99.000000 -99.000000  -7.657878   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        150   5.477455   3838.982 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477294   1.016386 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.4600E-03  -2.377102   1.324329 -99.000000 -99.000000  -7.653367   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        160   5.477455   3833.097 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477294   1.016335 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.5600E-03  -2.377102   1.321563 -99.000000 -99.000000  -7.649268   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        170   5.477455   3827.757 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477294   1.016288 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.6600E-03  -2.377102   1.319046 -99.000000 -99.000000  -7.645525   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        180   5.477455   3822.883 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477294   1.016244 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.7600E-03  -2.377102   1.316745 -99.000000 -99.000000  -7.642091   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        190   5.477455   3818.414 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.016203 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.8600E-03  -2.377102   1.314631 -99.000000 -99.000000  -7.638927   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        200   5.477455   3814.298 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.016164 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.9600E-03  -2.377102   1.312681 -99.000000 -99.000000  -7.636001   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        210   5.477455   3810.492 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.016128 -99.000000 -21.782421 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.0600E-03  -2.377102   1.310874 -99.000000 -99.000000  -7.633286   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        220   5.477455   3806.961 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.016094 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.1600E-03  -2.377102   1.309196 -99.000000 -99.000000  -7.630759   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        230   5.477455   3803.674 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.016062 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.2600E-03  -2.377102   1.307631 -99.000000 -99.000000  -7.628399   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        240   5.477455   3800.605 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.016032 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.3600E-03  -2.377102   1.306168 -99.000000 -99.000000  -7.626191   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        250   5.477455   3797.733 -21.138415 -21.138415   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.016003 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.4600E-03  -2.377102   1.304797 -99.000000 -99.000000  -7.624119   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        260   5.477455   3795.038 -21.138414 -21.138414   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.015975 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.5600E-03  -2.377102   1.303509 -99.000000 -99.000000  -7.622171   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        270   5.477455   3792.503 -21.138414 -21.138414   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.015949 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.6600E-03  -2.377102   1.302296 -99.000000 -99.000000  -7.620335   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        280   5.477455   3790.115 -21.138414 -21.138414   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.015924 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.7600E-03  -2.377102   1.301152 -99.000000 -99.000000  -7.618603   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+        290   5.477455   3787.859 -21.138414 -21.138414   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.015901 -99.000000 -21.782420 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.8600E-03  -2.377102   1.300070 -99.000000 -99.000000  -7.616964   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+        300   5.477455   3785.726 -21.138414 -21.138414   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    584      4
+-5.0000E+00   5.477295   1.015878 -99.000000 -21.782419 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 2.9600E-03  -2.377102   1.299046 -99.000000 -99.000000  -7.615411   0.000000   0.002418   0.001366   0.000575  0.000E+00        max_dt
+
+
+ finished doing relax num steps
+
+
+                                relax_to_radiative_core
+
+         10   5.477456   3731.919 -21.138398 -21.138398   0.350000   0.350000   0.715500   0.000715   0.270300  -5.915038    580      0
+-2.2907E+00   5.477296   1.015168 -99.000000 -21.782404 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142322      3
+ 1.0230E-02  -2.377100   1.272759 -99.000000 -99.000000  -7.575688   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+           waiting for fully convective core to develop          10    9.6494093173413370D-02
+         20   5.478152   3713.668 -21.128911 -21.128911   0.350000   0.350000   0.715500   0.000715   0.270300  -5.914976    580      0
+ 7.1957E-01   5.477991   1.014222 -99.000000 -21.772917 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142210      3
+ 1.0486E+01  -2.376036   1.262350 -99.000000 -99.000000  -7.561305   0.000000   0.002418   0.001366   0.000575  0.000E+00  max increase
+
+           waiting for fully convective core to develop          20    1.7089124037031106D-03
+         30   5.569120   3762.285 -19.422587 -19.422587   0.350000   0.350000   0.715500   0.000715   0.270300  -5.621005    584      0
+ 2.8697E+00   5.569120   0.914134 -99.000000 -20.066592 -99.000000   0.000000   0.270300   0.006643   0.014200   0.141173      3
+ 3.0055E+03  -2.112189   1.084768 -99.000000 -99.000000  -7.470308   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          30    7.8127405739314426D-08
+         40   5.744059   3811.810 -16.375477 -16.375477   0.350000   0.350000   0.715500   0.000715   0.270300  -5.026990    610      0
+ 3.4134E+00   5.744059   0.722978 -99.000000 -17.019477 -99.000000   0.000000   0.270300   0.006643   0.014200   0.140598      3
+ 1.8777E+04  -1.592689   0.725176 -99.000000 -99.000000  -7.264532   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          40    7.8127406849537451D-08
+         50   5.916080   3787.637 -13.692527 -13.692527   0.350000   0.350000   0.715500   0.000715   0.270300  -4.433518    635      0
+ 3.9597E+00   5.916080   0.538848 -99.000000 -14.336516 -99.000000   0.000000   0.270300   0.006643   0.014200   0.140442      3
+ 7.3851E+04  -1.078068   0.345863 -99.000000 -99.000000  -7.016510   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          50    7.8127405739314426D-08
+         60   6.084842   3709.054 -11.326628 -11.326628   0.350000   0.350000   0.715500   0.000715   0.270300  -3.845754    648      0
+ 4.5152E+00   6.084842   0.361319 -99.000000 -11.970590 -99.000000   0.000000   0.270300   0.006643   0.014200   0.140483      3
+ 2.7058E+05  -0.571406  -0.045615 -99.000000 -99.000000  -6.752638   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          60    7.8127405295225216D-08
+         70   6.251968   3634.520  -9.210911  -9.210911   0.350000   0.350000   0.715500   0.000715   0.270300  -3.258287    665      0
+ 5.0636E+00   6.251968   0.187914 -99.000000  -9.855649 -99.000000   0.000000   0.270300   0.006643   0.014200   0.140659      3
+ 9.7254E+05  -0.068390  -0.427690 -99.000000 -99.000000  -6.516699   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          70    7.8127405295225216D-08
+         80   6.418431   3607.896  -7.186508  -7.186508   0.350000   0.350000   0.715500   0.000715   0.270300  -2.665241    680      0
+ 5.5907E+00   6.418431   0.016699 -99.000000  -7.947640 -99.000000   0.000000   0.270300   0.006643   0.014200   0.141027      3
+ 3.3809E+06   0.434397  -0.782892 -22.878280 -99.000000  -6.295342   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          80    7.8127405295225216D-08
+         90   6.585089   3676.885  -4.121275  -4.121275   0.350000   0.350000   0.715500   0.000715   0.270300  -2.055164    694      0
+ 6.0646E+00   6.585089  -0.154646 -99.000000  -6.209668 -99.000000   0.000000   0.270300   0.006643   0.014200   0.141704      3
+ 1.0859E+07   0.940617  -1.092679 -99.000000 -99.000000  -5.992797   0.000000   0.002418   0.001366   0.000575  0.000E+00    varcontrol
+
+             relative mass of radiative core still tiny          90    7.8127405295225216D-08
+ reached pre_ms_check_radiative_core_Lnuc_div_L_limit in relax to begin radiative core
+
+ finished doing relax_to_radiative_core
+
+                             set_initial_number_retries           0
+ net name mesa_49.net
+ kap_option gs98
+ kap_CO_option gs98_co
+ kap_lowT_option lowT_fa05_gs98
+                                        OMP_NUM_THREADS          10
+
+
+__________________________________________________________________________________________________________________________________________________
+
+       step    lg_Tmax     Teff     lg_LH      lg_Lnuc     Mass       H_rich     H_cntr     N_cntr     Y_surf   eta_cntr   zones  retry
+  lg_dt_yrs    lg_Tcntr    lg_R     lg_L3a     lg_Lneu     lg_Mdot    He_core    He_cntr    O_cntr     Z_surf   gam_cntr   iters  
+    age_yrs    lg_Dcntr    lg_L     lg_LZ      lg_Lphoto   lg_Dsurf   CO_core    C_cntr     Ne_cntr    Si_cntr  v_div_cs       dt_limit
+__________________________________________________________________________________________________________________________________________________
+
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         402
+                                                     nz         745
+                                         s% num_retries           0
+                                                     dt    3.7869120000000004D+02
+                                          log dt/secyer   -4.9208187539523749D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         403
+                                                     nz         745
+                                         s% num_retries           1
+                                                     dt    1.8934560000000002D+02
+                                          log dt/secyer   -5.2218487496163561D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         404
+                                                     nz         745
+                                         s% num_retries           2
+                                                     dt    9.4672800000000009D+01
+                                          log dt/secyer   -5.5228787452803374D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         405
+                                                     nz         745
+                                         s% num_retries           3
+                                                     dt    4.7336400000000005D+01
+                                          log dt/secyer   -5.8239087409443187D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         406
+                                                     nz         745
+                                         s% num_retries           4
+                                                     dt    2.3668200000000002D+01
+                                          log dt/secyer   -6.1249387366082990D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         407
+                                                     nz         745
+                                         s% num_retries           5
+                                                     dt    1.1834100000000001D+01
+                                          log dt/secyer   -6.4259687322722803D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         408
+                                                     nz         745
+                                         s% num_retries           6
+                                                     dt    5.9170500000000006D+00
+                                          log dt/secyer   -6.7269987279362615D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         409
+                                                     nz         745
+                                         s% num_retries           7
+                                                     dt    2.9585250000000003D+00
+                                          log dt/secyer   -7.0280287236002428D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         410
+                                                     nz         745
+                                         s% num_retries           8
+                                                     dt    1.4792625000000001D+00
+                                          log dt/secyer   -7.3290587192642240D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         411
+                                                     nz         745
+                                         s% num_retries           9
+                                                     dt    7.3963125000000007D-01
+                                          log dt/secyer   -7.6300887149282053D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         412
+                                                     nz         745
+                                         s% num_retries          10
+                                                     dt    3.6981562500000004D-01
+                                          log dt/secyer   -7.9311187105921865D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         413
+                                                     nz         745
+                                         s% num_retries          11
+                                                     dt    1.8490781250000002D-01
+                                          log dt/secyer   -8.2321487062561669D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         414
+                                                     nz         745
+                                         s% num_retries          12
+                                                     dt    9.2453906250000009D-02
+                                          log dt/secyer   -8.5331787019201482D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         415
+                                                     nz         745
+                                         s% num_retries          13
+                                                     dt    4.6226953125000005D-02
+                                          log dt/secyer   -8.8342086975841294D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         416
+                                                     nz         745
+                                         s% num_retries          14
+                                                     dt    2.3113476562500002D-02
+                                          log dt/secyer   -9.1352386932481107D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         417
+                                                     nz         745
+                                         s% num_retries          15
+                                                     dt    1.1556738281250001D-02
+                                          log dt/secyer   -9.4362686889120919D+00
+
+ retry: max residual jumped -- give up in solver       2
+                            solver rejected trial model
+                                        s% model_number           2
+                                  s% solver_call_number         418
+                                                     nz         745
+                                         s% num_retries          16
+                                                     dt    5.7783691406250006D-03
+                                          log dt/secyer   -9.7372986845760732D+00
+
+ retry: max residual jumped -- give up in solver       2
+                        max_residual > tol_max_residual           3    7.9899857972850694D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           3
+                                  s% solver_call_number         420
+                                                     nz         745
+                                         s% num_retries          17
+                                                     dt    2.8891845703125003D-03
+                                          log dt/secyer   -1.0038328680240054D+01
+
+ retry: max resid -- give up in solver       3
+                        max_residual > tol_max_residual           3    3.9233255371816898D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           3
+                                  s% solver_call_number         421
+                                                     nz         745
+                                         s% num_retries          18
+                                                     dt    1.4445922851562501D-03
+                                          log dt/secyer   -1.0339358675904036D+01
+
+ retry: max resid -- give up in solver       3
+                        max_residual > tol_max_residual           4    4.7427839310499806D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           4
+                                  s% solver_call_number         423
+                                                     nz         745
+                                         s% num_retries          19
+                                                     dt    7.2229614257812507D-04
+                                          log dt/secyer   -1.0640388671568017D+01
+
+ retry: max resid -- give up in solver       4
+                        max_residual > tol_max_residual           5    2.8238436674293474D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           5
+                                  s% solver_call_number         425
+                                                     nz         745
+                                         s% num_retries          20
+                                                     dt    3.6114807128906254D-04
+                                          log dt/secyer   -1.0941418667231998D+01
+
+ retry: max resid -- give up in solver       5
+                        max_residual > tol_max_residual           5    1.3554810137062553D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           5
+                                  s% solver_call_number         426
+                                                     nz         745
+                                         s% num_retries          21
+                                                     dt    1.8057403564453127D-04
+                                          log dt/secyer   -1.1242448662895979D+01
+
+ retry: max resid -- give up in solver       5
+                        max_residual > tol_max_residual           6    5.0602900730970998D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           6
+                                  s% solver_call_number         428
+                                                     nz         745
+                                         s% num_retries          22
+                                                     dt    9.0287017822265634D-05
+                                          log dt/secyer   -1.1543478658559961D+01
+
+ retry: max resid -- give up in solver       6
+                        max_residual > tol_max_residual           6    1.7850202272432295D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           6
+                                  s% solver_call_number         429
+                                                     nz         745
+                                         s% num_retries          23
+                                                     dt    4.5143508911132817D-05
+                                          log dt/secyer   -1.1844508654223942D+01
+
+ retry: max resid -- give up in solver       6
+                        max_residual > tol_max_residual           6    1.8046873312808215D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           6
+                                  s% solver_call_number         430
+                                                     nz         745
+                                         s% num_retries          24
+                                                     dt    2.2571754455566408D-05
+                                          log dt/secyer   -1.2145538649887923D+01
+
+ retry: max resid -- give up in solver       6
+                        max_residual > tol_max_residual           9    2.6152565375633929D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           9
+                                  s% solver_call_number         434
+                                                     nz         745
+                                         s% num_retries          25
+                                                     dt    1.0834442138671878D-05
+                                          log dt/secyer   -1.2464297412512336D+01
+
+ retry: max resid -- give up in solver       9
+                        max_residual > tol_max_residual           9    3.0687610171312510D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           9
+                                  s% solver_call_number         435
+                                                     nz         745
+                                         s% num_retries          26
+                                                     dt    5.4172210693359389D-06
+                                          log dt/secyer   -1.2765327408176317D+01
+
+ retry: max resid -- give up in solver       9
+                        max_residual > tol_max_residual           9    1.3725389532219957D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number           9
+                                  s% solver_call_number         436
+                                                     nz         745
+                                         s% num_retries          27
+                                                     dt    2.7086105346679694D-06
+                                          log dt/secyer   -1.3066357403840298D+01
+
+ retry: max resid -- give up in solver       9
+                        max_residual > tol_max_residual          10    5.4411959918516418D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          10
+                                  s% solver_call_number         438
+                                                     nz         745
+                                         s% num_retries          28
+                                                     dt    1.3543052673339847D-06
+                                          log dt/secyer   -1.3367387399504279D+01
+
+ retry: max resid -- give up in solver      10
+                        max_residual > tol_max_residual          10    1.8338611520275078D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          10
+                                  s% solver_call_number         439
+                                                     nz         745
+                                         s% num_retries          29
+                                                     dt    6.7715263366699236D-07
+                                          log dt/secyer   -1.3668417395168261D+01
+
+ retry: max resid -- give up in solver      10
+                        max_residual > tol_max_residual          10    3.9033453984098701D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          10
+                                  s% solver_call_number         440
+                                                     nz         745
+                                         s% num_retries          30
+                                                     dt    3.3857631683349618D-07
+                                          log dt/secyer   -1.3969447390832242D+01
+
+ retry: max resid -- give up in solver      10
+         10   6.680283   3708.042  -2.206781  -2.206781   0.350000   0.350000   0.715500   0.000715   0.270300  -1.695691    745     31
+-1.4270E+01   6.680283  -0.253095 -99.000000  -5.283504 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142333     13
+ 1.0000E-05   1.231966  -1.274918 -99.000000 -99.000000  -5.812299   0.000000   0.002418   0.001366   0.000575  0.000E+00         retry
+
+                        max_residual > tol_max_residual          13    4.7427310323854520D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          13
+                                  s% solver_call_number         444
+                                                     nz         745
+                                         s% num_retries          31
+                                                     dt    2.4377494812011723D-07
+                                          log dt/secyer   -1.4112114894400973D+01
+
+ retry: max resid -- give up in solver      13
+                        max_residual > tol_max_residual          14    2.0852962682888811D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          14
+                                  s% solver_call_number         446
+                                                     nz         745
+                                         s% num_retries          32
+                                                     dt    1.2188747406005862D-07
+                                          log dt/secyer   -1.4413144890064954D+01
+
+ retry: max resid -- give up in solver      14
+                        max_residual > tol_max_residual          15    2.1176704280115137D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          15
+                                  s% solver_call_number         448
+                                                     nz         745
+                                         s% num_retries          33
+                                                     dt    6.0943737030029308D-08
+                                          log dt/secyer   -1.4714174885728935D+01
+
+ retry: max resid -- give up in solver      15
+                        max_residual > tol_max_residual          16    5.8464282948077553D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          16
+                                  s% solver_call_number         450
+                                                     nz         745
+                                         s% num_retries          34
+                                                     dt    2.9947349785260018D-08
+                                          log dt/secyer   -1.5022745571897930D+01
+
+ retry: max resid -- give up in solver      16
+                        max_residual > tol_max_residual          16    2.6189027387590706D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          16
+                                  s% solver_call_number         451
+                                                     nz         745
+                                         s% num_retries          35
+                                                     dt    1.4973674892630009D-08
+                                          log dt/secyer   -1.5323775567561912D+01
+
+ retry: max resid -- give up in solver      16
+                        max_residual > tol_max_residual          16    1.8528906361344258D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          16
+                                  s% solver_call_number         452
+                                                     nz         745
+                                         s% num_retries          36
+                                                     dt    7.4868374463150044D-09
+                                          log dt/secyer   -1.5624805563225893D+01
+
+ retry: max resid -- give up in solver      16
+                        max_residual > tol_max_residual          16    5.0135049941595067D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          16
+                                  s% solver_call_number         453
+                                                     nz         745
+                                         s% num_retries          37
+                                                     dt    3.7434187231575022D-09
+                                          log dt/secyer   -1.5925835558889874D+01
+
+ retry: max resid -- give up in solver      16
+                        max_residual > tol_max_residual          16    3.6399187346632458D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          16
+                                  s% solver_call_number         454
+                                                     nz         745
+                                         s% num_retries          38
+                                                     dt    1.8717093615787511D-09
+                                          log dt/secyer   -1.6226865554553854D+01
+
+ retry: avg+max resid -- give up in solver      16
+                        max_residual > tol_max_residual          16    5.4381146158554751D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          16
+                                  s% solver_call_number         455
+                                                     nz         745
+                                         s% num_retries          39
+                                                     dt    9.3585468078937556D-10
+                                          log dt/secyer   -1.6527895550217835D+01
+
+ retry: max resid -- give up in solver      16
+                        max_residual > tol_max_residual          19    2.5813270837890361D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          19
+                                  s% solver_call_number         459
+                                                     nz         745
+                                         s% num_retries          40
+                                                     dt    4.4921024677890030D-10
+                                          log dt/secyer   -1.6846654312842247D+01
+
+ retry: max resid -- give up in solver      19
+                        max_residual > tol_max_residual          19    2.2895432667104088D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          19
+                                  s% solver_call_number         460
+                                                     nz         745
+                                         s% num_retries          41
+                                                     dt    2.2460512338945015D-10
+                                          log dt/secyer   -1.7147684308506228D+01
+
+ retry: max resid -- give up in solver      19
+                        max_residual > tol_max_residual          20    1.9305443943573412D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          20
+                                  s% solver_call_number         462
+                                                     nz         745
+                                         s% num_retries          42
+                                                     dt    1.1230256169472507D-10
+                                          log dt/secyer   -1.7448714304170210D+01
+
+ retry: max resid -- give up in solver      20
+                        max_residual > tol_max_residual          20    2.0734274625099167D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          20
+                                  s% solver_call_number         463
+                                                     nz         745
+                                         s% num_retries          43
+                                                     dt    5.6151280847362537D-11
+                                          log dt/secyer   -1.7749744299834191D+01
+
+ retry: max resid -- give up in solver      20
+         20   6.680283   3708.042  -2.206781  -2.206781   0.350000   0.350000   0.715500   0.000715   0.270300  -1.695691    745     44
+-1.8051E+01   6.680283  -0.253095 -99.000000  -5.283504 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142333     19
+ 1.0000E-05   1.231966  -1.274917 -99.000000 -99.000000  -5.812299   0.000000   0.002418   0.001366   0.000575  0.000E+00         retry
+
+                        max_residual > tol_max_residual          22    3.5158290691502184D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          22
+                                  s% solver_call_number         466
+                                                     nz         745
+                                         s% num_retries          44
+                                                     dt    2.6118821239001780D-11
+                                          log dt/secyer   -1.8082150394059092D+01
+
+ retry: max resid -- give up in solver      22
+                        max_residual > tol_max_residual          22    3.2161763862350104D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          22
+                                  s% solver_call_number         467
+                                                     nz         745
+                                         s% num_retries          45
+                                                     dt    1.3059410619500890D-11
+                                          log dt/secyer   -1.8383180389723073D+01
+
+ retry: max resid -- give up in solver      22
+                        max_residual > tol_max_residual          22    3.5835888073601063D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          22
+                                  s% solver_call_number         468
+                                                     nz         745
+                                         s% num_retries          46
+                                                     dt    6.5297053097504450D-12
+                                          log dt/secyer   -1.8684210385387054D+01
+
+ retry: max resid -- give up in solver      22
+                        max_residual > tol_max_residual          22    2.7633139294965404D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          22
+                                  s% solver_call_number         469
+                                                     nz         745
+                                         s% num_retries          47
+                                                     dt    3.2648526548752225D-12
+                                          log dt/secyer   -1.8985240381051035D+01
+
+ retry: max resid -- give up in solver      22
+                        max_residual > tol_max_residual          22    4.8570336952204023D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          22
+                                  s% solver_call_number         470
+                                                     nz         745
+                                         s% num_retries          48
+                                                     dt    1.6324263274376112D-12
+                                          log dt/secyer   -1.9286270376715017D+01
+
+ retry: avg+max resid -- give up in solver      22
+                        max_residual > tol_max_residual          23    4.3338999385665426D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          23
+                                  s% solver_call_number         472
+                                                     nz         745
+                                         s% num_retries          49
+                                                     dt    8.1621316371880562D-13
+                                          log dt/secyer   -1.9587300372378998D+01
+
+ retry: max resid -- give up in solver      23
+                        max_residual > tol_max_residual          23    2.3012057242131900D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          23
+                                  s% solver_call_number         473
+                                                     nz         745
+                                         s% num_retries          50
+                                                     dt    4.0810658185940281D-13
+                                          log dt/secyer   -1.9888330368042979D+01
+
+ retry: max resid -- give up in solver      23
+                        max_residual > tol_max_residual          23    2.8189294802729529D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          23
+                                  s% solver_call_number         474
+                                                     nz         745
+                                         s% num_retries          51
+                                                     dt    2.0405329092970140D-13
+                                          log dt/secyer   -2.0189360363706960D+01
+
+ retry: max resid -- give up in solver      23
+                        max_residual > tol_max_residual          23    2.0393754304338582D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          23
+                                  s% solver_call_number         475
+                                                     nz         745
+                                         s% num_retries          52
+                                                     dt    1.0202664546485070D-13
+                                          log dt/secyer   -2.0490390359370942D+01
+
+ retry: max resid -- give up in solver      23
+                        max_residual > tol_max_residual          24    1.9285293988881465D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          24
+                                  s% solver_call_number         477
+                                                     nz         745
+                                         s% num_retries          53
+                                                     dt    5.1013322732425351D-14
+                                          log dt/secyer   -2.0791420355034923D+01
+
+ retry: max resid -- give up in solver      24
+                        max_residual > tol_max_residual          24    2.3824889952259176D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          24
+                                  s% solver_call_number         478
+                                                     nz         745
+                                         s% num_retries          54
+                                                     dt    2.5506661366212676D-14
+                                          log dt/secyer   -2.1092450350698904D+01
+
+ retry: max resid -- give up in solver      24
+                        max_residual > tol_max_residual          24    4.4564009184044732D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          24
+                                  s% solver_call_number         479
+                                                     nz         745
+                                         s% num_retries          55
+                                                     dt    1.2753330683106338D-14
+                                          log dt/secyer   -2.1393480346362885D+01
+
+ retry: max resid -- give up in solver      24
+                        max_residual > tol_max_residual          26    4.9978729420106262D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          26
+                                  s% solver_call_number         482
+                                                     nz         745
+                                         s% num_retries          56
+                                                     dt    7.6519984098638024D-15
+                                          log dt/secyer   -2.1615329095979241D+01
+
+ retry: max resid -- give up in solver      26
+                        max_residual > tol_max_residual          26    5.7830476629389289D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          26
+                                  s% solver_call_number         483
+                                                     nz         745
+                                         s% num_retries          57
+                                                     dt    3.8259992049319012D-15
+                                          log dt/secyer   -2.1916359091643223D+01
+
+ retry: max resid -- give up in solver      26
+                        max_residual > tol_max_residual          27    3.8023895182721923D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          27
+                                  s% solver_call_number         485
+                                                     nz         745
+                                         s% num_retries          58
+                                                     dt    1.9129996024659506D-15
+                                          log dt/secyer   -2.2217389087307204D+01
+
+ retry: max resid -- give up in solver      27
+                        max_residual > tol_max_residual          27    1.5537690915252630D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          27
+                                  s% solver_call_number         486
+                                                     nz         745
+                                         s% num_retries          59
+                                                     dt    9.5649980123297530D-16
+                                          log dt/secyer   -2.2518419082971185D+01
+
+ retry: max resid -- give up in solver      27
+                        max_residual > tol_max_residual          28    5.1986731298572092D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          28
+                                  s% solver_call_number         488
+                                                     nz         745
+                                         s% num_retries          60
+                                                     dt    4.7824990061648765D-16
+                                          log dt/secyer   -2.2819449078635166D+01
+
+ retry: max resid -- give up in solver      28
+                        max_residual > tol_max_residual          28    2.7019750664605824D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          28
+                                  s% solver_call_number         489
+                                                     nz         745
+                                         s% num_retries          61
+                                                     dt    2.3912495030824382D-16
+                                          log dt/secyer   -2.3120479074299148D+01
+
+ retry: max resid -- give up in solver      28
+                        max_residual > tol_max_residual          28    6.4014059021925626D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          28
+                                  s% solver_call_number         490
+                                                     nz         745
+                                         s% num_retries          62
+                                                     dt    1.1956247515412191D-16
+                                          log dt/secyer   -2.3421509069963129D+01
+
+ retry: avg+max resid -- give up in solver      28
+         30   6.680283   3708.042  -2.206781  -2.206781   0.350000   0.350000   0.715500   0.000715   0.270300  -1.695691    745     63
+-2.3791E+01   6.680283  -0.253095 -99.000000  -5.283504 -99.000000   0.000000   0.270300   0.006643   0.014200   0.142333     16
+ 1.0000E-05   1.231966  -1.274917 -17.760770 -99.000000  -5.812299   0.000000   0.002418   0.001366   0.000575  0.000E+00        solver
+
+                        max_residual > tol_max_residual          31    3.5445274480396145D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          31
+                                  s% solver_call_number         494
+                                                     nz         745
+                                         s% num_retries          63
+                                                     dt    4.9267897585869525D-17
+                                          log dt/secyer   -2.3806539937108610D+01
+
+ retry: max resid -- give up in solver      31
+                        max_residual > tol_max_residual          33    5.0492160516244292D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          33
+                                  s% solver_call_number         497
+                                                     nz         745
+                                         s% num_retries          64
+                                                     dt    2.1851705746190425D-17
+                                          log dt/secyer   -2.4159618623387757D+01
+
+ retry: max resid -- give up in solver      33
+                        max_residual > tol_max_residual          34    6.7357805892272367D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          34
+                                  s% solver_call_number         499
+                                                     nz         745
+                                         s% num_retries          65
+                                                     dt    1.0925852873095212D-17
+                                          log dt/secyer   -2.4460648619051739D+01
+
+ retry: max resid -- give up in solver      34
+                        max_residual > tol_max_residual          34    6.2819157861232142D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          34
+                                  s% solver_call_number         500
+                                                     nz         745
+                                         s% num_retries          66
+                                                     dt    5.4629264365476062D-18
+                                          log dt/secyer   -2.4761678614715720D+01
+
+ retry: max resid -- give up in solver      34
+                        max_residual > tol_max_residual          34    6.9711887355940715D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          34
+                                  s% solver_call_number         501
+                                                     nz         745
+                                         s% num_retries          67
+                                                     dt    2.7314632182738031D-18
+                                          log dt/secyer   -2.5062708610379701D+01
+
+ retry: avg+max resid -- give up in solver      34
+                        max_residual > tol_max_residual          37    1.5164469667142133D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          37
+                                  s% solver_call_number         505
+                                                     nz         745
+                                         s% num_retries          68
+                                                     dt    1.9666535171571381D-18
+                                          log dt/secyer   -2.5205376113948432D+01
+
+ retry: max resid -- give up in solver      37
+                        max_residual > tol_max_residual          38    5.0201783011629038D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          38
+                                  s% solver_call_number         507
+                                                     nz         745
+                                         s% num_retries          69
+                                                     dt    9.8332675857856906D-19
+                                          log dt/secyer   -2.5506406109612414D+01
+
+ retry: max resid -- give up in solver      38
+                        max_residual > tol_max_residual          39    3.6453577015723923D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          39
+                                  s% solver_call_number         509
+                                                     nz         745
+                                         s% num_retries          70
+                                                     dt    4.9166337928928453D-19
+                                          log dt/secyer   -2.5807436105276395D+01
+
+ retry: max resid -- give up in solver      39
+                        max_residual > tol_max_residual          39    6.4699064089583126D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          39
+                                  s% solver_call_number         510
+                                                     nz         745
+                                         s% num_retries          71
+                                                     dt    2.4583168964464227D-19
+                                          log dt/secyer   -2.6108466100940376D+01
+
+ retry: max resid -- give up in solver      39
+                        max_residual > tol_max_residual          39    2.7535342594407763D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          39
+                                  s% solver_call_number         511
+                                                     nz         745
+                                         s% num_retries          72
+                                                     dt    1.2291584482232113D-19
+                                          log dt/secyer   -2.6409496096604357D+01
+
+ retry: max resid -- give up in solver      39
+                        max_residual > tol_max_residual          39    1.8725711641709789D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          39
+                                  s% solver_call_number         512
+                                                     nz         745
+                                         s% num_retries          73
+                                                     dt    6.1457922411160566D-20
+                                          log dt/secyer   -2.6710526092268339D+01
+
+ retry: max resid -- give up in solver      39
+                        max_residual > tol_max_residual          39    4.4798151171322395D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          39
+                                  s% solver_call_number         513
+                                                     nz         745
+                                         s% num_retries          74
+                                                     dt    3.0728961205580283D-20
+                                          log dt/secyer   -2.7011556087932320D+01
+
+ retry: max resid -- give up in solver      39
+                        max_residual > tol_max_residual          39    1.0325337729236335D-04    1.0000000000000000D-04
+                            solver rejected trial model
+                                        s% model_number          39
+                                  s% solver_call_number         514
+                                                     nz         745
+                                         s% num_retries          75
+                                                     dt    1.5364480602790142D-20
+                                          log dt/secyer   -2.7312586083596301D+01
+
+ retry: max resid -- give up in solver      39
+                                                     dt    7.6822403013950708D-21
+                                     min_timestep_limit    9.9999999999999995D-21
+ stopping because of problems dt < min_timestep_limit
+terminated evolution: cannot find acceptable model
+termination code: min_timestep_limit

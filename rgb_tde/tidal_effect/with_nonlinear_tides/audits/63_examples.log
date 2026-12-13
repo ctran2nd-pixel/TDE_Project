@@ -1,0 +1,237 @@
+binary {
+  "label": "bound_binary",
+  "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+  "star_names": [
+    "MAMS0p15Msun",
+    "MAMS0p15Msun"
+  ],
+  "masses_msun": [
+    0.14999999999999997,
+    0.14999999999999997
+  ],
+  "radii_rsun": [
+    0.18512622710448365,
+    0.18512622710448365
+  ],
+  "mode_orders": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  ],
+  "rtol": 1e-10,
+  "atol": 2e-13,
+  "max_step": 0.02467956734713579,
+  "nfev": 65312,
+  "accepted_steps": 4354,
+  "integration_seconds": 2.5661127300045337,
+  "termination": "time_limit",
+  "time_unit_seconds": 1592.858465636675,
+  "energy_unit_joule": 3.79311090499386e+41,
+  "angular_momentum_unit_si": 6.041888816118261e+44,
+  "duration_seconds": 171125.69184850398,
+  "minimum_sampled_separation_rsun": 0.6655783247800869,
+  "max_abs_energy_error": 9.71445146547012e-17,
+  "energy_reference_scale": 0.01012822455967714,
+  "energy_exchange_scale": 4.881118288017581e-05,
+  "energy_error_over_reference_scale": 9.591465323691233e-15,
+  "energy_error_over_exchange_scale": 1.9902102125485573e-12,
+  "relative_angular_momentum_error": 3.672301909784855e-15,
+  "E_orb_initial": -0.01012822455967714,
+  "E_orb_final": -0.010134198394354128,
+  "E_modes_final": [
+    2.650818313776849e-06,
+    2.650818313776849e-06
+  ],
+  "E_interaction_final": 5.712768900298707e-07,
+  "max_mode_binding_fraction": [
+    0.00023590561316398306,
+    0.00023590561316398306
+  ],
+  "max_rms_displacement_fraction": [
+    0.01230775361006887,
+    0.01230775361006887
+  ],
+  "max_sampled_surface_displacement": [
+    0.04244278347682518,
+    0.04244278347682518
+  ],
+  "max_surface_displacement_bound": [
+    0.05136836447233813,
+    0.05136836447233813
+  ],
+  "minimum_surface_enclosure_gap_rsun": 0.2768396772859789,
+  "pericenter_times": [
+    6.718088557372275,
+    20.153990319681004,
+    33.58909199905209,
+    47.02294172959207,
+    60.45519397932369,
+    73.88562557672797,
+    87.31413511331431,
+    100.74072998550248
+  ],
+  "pericenter_radii_rsun": [
+    0.665576653248721,
+    0.665588784090936,
+    0.6656117944697404,
+    0.6656434525218955,
+    0.6656809843913489,
+    0.6657215330373142,
+    0.6657625169905267,
+    0.6658018353988007
+  ],
+  "pericenter_angles": [
+    -3.1354331258067676,
+    -3.1230961625065934,
+    -3.110708425317395,
+    -3.098244947647984,
+    -3.0856912489104293,
+    -3.073043248129479,
+    -3.0603052063037635,
+    -3.0474868215157325
+  ],
+  "initial_a_over_Rstar1": 6.0,
+  "initial_osculating_e": 0.4,
+  "Kepler_period_seconds": 21390.711481062997,
+  "mode_initialization": "instantaneous adiabatic q and qdot",
+  "requested_Kepler_periods": 8.0,
+  "mean_apsidal_advance_degrees": 0.7198502942356563,
+  "orbital_energy_always_negative": true
+}
+capture {
+  "label": "tidal_capture",
+  "model": "Newtonian conservative monopole-quadrupole dynamical tides",
+  "star_names": [
+    "MAMS0p15Msun",
+    "MAMS0p15Msun"
+  ],
+  "masses_msun": [
+    0.14999999999999997,
+    0.14999999999999997
+  ],
+  "radii_rsun": [
+    0.18512622710448365,
+    0.18512622710448365
+  ],
+  "mode_orders": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  ],
+  "rtol": 1e-10,
+  "atol": 2e-13,
+  "max_step": 0.02467956734713579,
+  "nfev": 41717,
+  "accepted_steps": 2781,
+  "integration_seconds": 1.5868384929999593,
+  "termination": "outbound_radius",
+  "time_unit_seconds": 1592.858465636675,
+  "energy_unit_joule": 3.79311090499386e+41,
+  "angular_momentum_unit_si": 6.041888816118261e+44,
+  "duration_seconds": 109296.40355004062,
+  "minimum_sampled_separation_rsun": 0.5546391795132731,
+  "max_abs_energy_error": 3.136732410272125e-16,
+  "energy_reference_scale": 0.00017142065332025186,
+  "energy_exchange_scale": 0.00017142065332025186,
+  "energy_error_over_reference_scale": 1.829845091309979e-12,
+  "energy_error_over_exchange_scale": 1.829845091309979e-12,
+  "relative_angular_momentum_error": 6.890679925661519e-15,
+  "E_orb_initial": 1.2153869471612753e-05,
+  "E_orb_final": -6.476418381787252e-05,
+  "E_modes_final": [
+    3.8454488075778085e-05,
+    3.8454488075778085e-05
+  ],
+  "E_interaction_final": 9.077137783306172e-09,
+  "max_mode_binding_fraction": [
+    0.0008267608041953463,
+    0.0008267608041953463
+  ],
+  "max_rms_displacement_fraction": [
+    0.02175858077387313,
+    0.02175858077387313
+  ],
+  "max_sampled_surface_displacement": [
+    0.07630836458254817,
+    0.07630836458254817
+  ],
+  "max_surface_displacement_bound": [
+    0.0914835216096872,
+    0.0914835216096872
+  ],
+  "minimum_surface_enclosure_gap_rsun": 0.1552438338973431,
+  "pericenter_times": [
+    34.097483622813414
+  ],
+  "pericenter_radii_rsun": [
+    0.5546385788429795
+  ],
+  "pericenter_angles": [
+    2.6948887411142413
+  ],
+  "nominal_rp_over_Rstar1": 3.0,
+  "v_infinity_kms": 7.862967224748544,
+  "start_and_outbound_radius_over_Rstar1": 60.0,
+  "mode_initialization": "zero modes and velocities at finite incoming separation",
+  "first_pass_capture": true,
+  "capture_energy_margin_with_interaction_and_error": 6.475510667695248e-05,
+  "permanent_capture_established": false,
+  "outgoing_interaction_phase_bound": 1.531166599049897e-08,
+  "endpoint_orbital_energy_upper_bound": -6.473979501096199e-05,
+  "endpoint_phase_robust_binding": true,
+  "endpoint_phase_bound_note": "Upper bound at fixed per-star outgoing mode energies and separation, not necessarily attainable by phases and not a bound on future energy exchange.",
+  "E_orb_initial_in_stellar_units": 0.00010000000000000154,
+  "E_orb_final_in_stellar_units": -0.0005328688445201778,
+  "energy_transferred_to_modes_joule": 2.917242761323804e+37,
+  "outgoing_osculating_a_over_Rstar1": 938.3171959513329,
+  "outgoing_osculating_e": 0.9967999201834986,
+  "inferred_Kepler_return_period_days": 484.18254077112647,
+  "inferred_apocenter_over_Rstar1": 1873.6317019824255,
+  "return_period_note": "Point-mass inference from outgoing elements, not a simulated return."
+}

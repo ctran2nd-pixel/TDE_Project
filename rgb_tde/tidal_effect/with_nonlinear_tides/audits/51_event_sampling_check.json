@@ -1,0 +1,76 @@
+{
+  "settings": {
+    "samples": [
+      301,
+      3601
+    ],
+    "modes_per_star": 11,
+    "rtol": 1e-10,
+    "atol": 2e-13,
+    "max_step_over_tdyn": 0.12
+  },
+  "common_time_max_abs_difference": 1.4210854715202004e-14,
+  "common_state_max_abs_difference": 6.855627177060342e-15,
+  "final_state_bitwise_identical": true,
+  "pericenter_time_bitwise_identical": true,
+  "pericenter_radius_bitwise_identical": true,
+  "outgoing_energy_bitwise_identical": true,
+  "runs": [
+    {
+      "samples": 301,
+      "nfev": 41717,
+      "accepted_steps": 2781,
+      "termination": "outbound_radius",
+      "duration_seconds": 109296.40355004062,
+      "pericenter_times": [
+        34.097483622813414
+      ],
+      "event_pericenter_over_Rstar": 2.99600217385701,
+      "minimum_sampled_separation_over_Rstar": 2.9968435071357016,
+      "sampled_max_surface_displacement": [
+        0.07357658297618991,
+        0.07357658297618991
+      ],
+      "sampled_max_surface_upper_bound": [
+        0.09063327718836993,
+        0.09063327718836993
+      ],
+      "sampled_energy_error": 3.0727644820954803e-16,
+      "sampled_angular_momentum_error": 5.608692962747749e-15,
+      "outgoing_orbital_energy": -6.476418381787252e-05
+    },
+    {
+      "samples": 3601,
+      "nfev": 41717,
+      "accepted_steps": 2781,
+      "termination": "outbound_radius",
+      "duration_seconds": 109296.40355004062,
+      "pericenter_times": [
+        34.097483622813414
+      ],
+      "event_pericenter_over_Rstar": 2.99600217385701,
+      "minimum_sampled_separation_over_Rstar": 2.996005418509607,
+      "sampled_max_surface_displacement": [
+        0.07630836458254817,
+        0.07630836458254817
+      ],
+      "sampled_max_surface_upper_bound": [
+        0.0914835216096872,
+        0.0914835216096872
+      ],
+      "sampled_energy_error": 3.136732410272125e-16,
+      "sampled_angular_momentum_error": 6.890679925661519e-15,
+      "outgoing_orbital_energy": -6.476418381787252e-05
+    }
+  ],
+  "saved_cases": {
+    "binary": {
+      "minimum_event_separation_over_Rstar": 3.595258563083421,
+      "minimum_sampled_separation_over_Rstar": 3.595267592227439
+    },
+    "capture": {
+      "minimum_event_separation_over_Rstar": 2.99600217385701,
+      "minimum_sampled_separation_over_Rstar": 2.996005418509607
+    }
+  }
+}

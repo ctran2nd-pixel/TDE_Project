@@ -1,0 +1,127 @@
+{
+  "MAMS0p7Msun": {
+    "source": "PerTDE-main/star-files/MAMS0p7Msun/MAMS0p7Msun.mesa",
+    "sha256": "55c5ad34f3bcf134fa1118f71b624d578ba1450fa1a8c91fca71b88473ea46d4",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS0p5Msun": {
+    "source": "PerTDE-main/star-files/MAMS0p5Msun/MAMS0p5Msun.mesa",
+    "sha256": "8c5ac20179278a5749babb956ce6f3e4b3b1aa7b2ad031d70eb5f4d3c59620b1",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS0p15Msun": {
+    "source": "PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa",
+    "sha256": "32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS6p5Msun": {
+    "source": "PerTDE-main/star-files/MAMS6p5Msun/MAMS6p5Msun.mesa",
+    "sha256": "333869c13437ab9a77222d0771131827ce42c06d8e66bc8dd3dd7194f52b18e3",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS1p4Msun": {
+    "source": "PerTDE-main/star-files/MAMS1p4Msun/MAMS1p4Msun.mesa",
+    "sha256": "9c98abc95df88418fdef42ef6b737722a7233c13d0a6738ba04b76170e628572",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS8Msun": {
+    "source": "PerTDE-main/star-files/MAMS8Msun/MAMS8Msun.mesa",
+    "sha256": "5ccd35dcdec98359bbaa26ca832ddcacc802d6d536053fa5224ef2e3da901c50",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS0p85Msun": {
+    "source": "PerTDE-main/star-files/MAMS0p85Msun/MAMS0p85Msun.mesa",
+    "sha256": "694844a658310ee63e3d7fdf57e7d2806de377f3b34d2ad594ceb2a9d25ccf19",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS2Msun": {
+    "source": "PerTDE-main/star-files/MAMS2Msun/MAMS2Msun.mesa",
+    "sha256": "0e1803bb853f0ecc0b28d960d6b6378396f54cba1b10d9c1a952ff388b5996f1",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS1Msun": {
+    "source": "PerTDE-main/star-files/MAMS1Msun/MAMS1Msun.mesa",
+    "sha256": "1e16bd435951682f9234d86e863fde4e9fb42d5bb472e8d203c7800da83c7014",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS7Msun": {
+    "source": "PerTDE-main/star-files/MAMS7Msun/MAMS7Msun.mesa",
+    "sha256": "4f399485cf6e9ea2310777befdfa903f3a813041510ce343ec4d049de5374943",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS1p6Msun": {
+    "source": "PerTDE-main/star-files/MAMS1p6Msun/MAMS1p6Msun.mesa",
+    "sha256": "e212d67609a188da4b28dcf83bfdf555b97dbf17bb21bf1e112a9f06f9f3d306",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS1p2Msun": {
+    "source": "PerTDE-main/star-files/MAMS1p2Msun/MAMS1p2Msun.mesa",
+    "sha256": "dc76764a45a94ce43d47924aad86713e5bc6f454937d82fba01b04771a5d0063",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS4Msun": {
+    "source": "PerTDE-main/star-files/MAMS4Msun/MAMS4Msun.mesa",
+    "sha256": "f89d911d0b3dc12172963fd285daf933d9e8577108876552718aa777708aaacd",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS5Msun": {
+    "source": "PerTDE-main/star-files/MAMS5Msun/MAMS5Msun.mesa",
+    "sha256": "f763f74cb4db99f6c3b5f8a92c2d2480a27e166fe80677d259ef6351596e93c7",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS4p5Msun": {
+    "source": "PerTDE-main/star-files/MAMS4p5Msun/MAMS4p5Msun.mesa",
+    "sha256": "e67c3745b8096e48cc5c8441e455b2be4e0554dffce24810d3d9ab51f4690ce7",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS6Msun": {
+    "source": "PerTDE-main/star-files/MAMS6Msun/MAMS6Msun.mesa",
+    "sha256": "6cba20be2c2d14bae72cbe9c50e4ffff39649d17fc3cc5d150bd8fe1386dac06",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS5p5Msun": {
+    "source": "PerTDE-main/star-files/MAMS5p5Msun/MAMS5p5Msun.mesa",
+    "sha256": "8f40342ad1f71dbe7f5373c55d98220131422fc3c3907c72a6eb3d2b233906b2",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS0p4Msun": {
+    "source": "PerTDE-main/star-files/MAMS0p4Msun/MAMS0p4Msun.mesa",
+    "sha256": "10e899bdf7775e2b84f232cd14c4cef44ce457884db8d123925b31ef3db73d77",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS3Msun": {
+    "source": "PerTDE-main/star-files/MAMS3Msun/MAMS3Msun.mesa",
+    "sha256": "2ec29addc098b0eee39fc4115b8a213201445306f42841846c441f58f99af84a",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS7p5Msun": {
+    "source": "PerTDE-main/star-files/MAMS7p5Msun/MAMS7p5Msun.mesa",
+    "sha256": "8d9f89795a3e6bb857dc227cdf76f4fe0ee4218c44fddeef048d58ca96fae986",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS2p5Msun": {
+    "source": "PerTDE-main/star-files/MAMS2p5Msun/MAMS2p5Msun.mesa",
+    "sha256": "6d8fbcc49de43785c40c552dee1a03195e2ee996be1ea16382a14e1df785a74d",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS0p3Msun": {
+    "source": "PerTDE-main/star-files/MAMS0p3Msun/MAMS0p3Msun.mesa",
+    "sha256": "e4a591a65d86fb5f7b13bdb21c72f60de3bea021940df3900f5a6337cb9c40a1",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS3p5Msun": {
+    "source": "PerTDE-main/star-files/MAMS3p5Msun/MAMS3p5Msun.mesa",
+    "sha256": "21f41411d4ad17cc31055efb6b6326e1d45d44cda930a41ec49fc30c3e07aec9",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS1p8Msun": {
+    "source": "PerTDE-main/star-files/MAMS1p8Msun/MAMS1p8Msun.mesa",
+    "sha256": "7fc7ac1345495a476b176f47fc34c123605985a06fb8c8841f2d6ccf9cf4235d",
+    "dgamma1_dlnrho_ad_available": false
+  },
+  "MAMS1p1Msun": {
+    "source": "PerTDE-main/star-files/MAMS1p1Msun/MAMS1p1Msun.mesa",
+    "sha256": "822b4b2ccd3191d2e4c5573b3ef22d3f94ec2029f8ea786e77cb1dd931741892",
+    "dgamma1_dlnrho_ad_available": false
+  }
+}

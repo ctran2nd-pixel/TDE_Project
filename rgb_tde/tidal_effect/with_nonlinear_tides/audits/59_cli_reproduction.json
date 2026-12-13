@@ -1,0 +1,276 @@
+[
+  {
+    "label": "binary_f",
+    "args": [
+      "--case",
+      "binary",
+      "--modes",
+      "f",
+      "--periods",
+      "0.03",
+      "--output",
+      "binary_f"
+    ],
+    "exit_code": 0,
+    "expected_success": true,
+    "passed": true,
+    "seconds": 0.6454982389986981,
+    "final_message": [
+      "}"
+    ],
+    "summary_keys": [
+      "binary"
+    ],
+    "files": [
+      "binary.json",
+      "binary.npz",
+      "binary_point_mass.json",
+      "binary_point_mass.npz",
+      "summary.json"
+    ],
+    "termination": "time_limit",
+    "first_pass_capture": null,
+    "E_orb_initial": -0.01012822455967714,
+    "E_orb_final": -0.010128222984569155,
+    "n_modes_per_star": [
+      1,
+      1
+    ]
+  },
+  {
+    "label": "binary_g_empty",
+    "args": [
+      "--case",
+      "binary",
+      "--modes",
+      "g",
+      "--periods",
+      "0.01",
+      "--output",
+      "binary_g_empty"
+    ],
+    "exit_code": 0,
+    "expected_success": true,
+    "passed": true,
+    "seconds": 0.556216286997369,
+    "final_message": [
+      "}"
+    ],
+    "summary_keys": [
+      "binary"
+    ],
+    "files": [
+      "binary.json",
+      "binary.npz",
+      "binary_point_mass.json",
+      "binary_point_mass.npz",
+      "summary.json"
+    ],
+    "termination": "time_limit",
+    "first_pass_capture": null,
+    "E_orb_initial": -0.01012822455967714,
+    "E_orb_final": -0.010128224559677141,
+    "n_modes_per_star": [
+      0,
+      0
+    ]
+  },
+  {
+    "label": "capture_none",
+    "args": [
+      "--case",
+      "capture",
+      "--modes",
+      "none",
+      "--start-rstar",
+      "10",
+      "--vinf-kms",
+      "20",
+      "--output",
+      "/workspace/scratch/d34dd9e54b1b/binary_tides_work/audit_tmp_59/capture_none"
+    ],
+    "exit_code": 0,
+    "expected_success": true,
+    "passed": true,
+    "seconds": 0.7479499739929452,
+    "final_message": [
+      "}"
+    ],
+    "summary_keys": [
+      "capture"
+    ],
+    "files": [
+      "capture.json",
+      "capture.npz",
+      "capture_point_mass.json",
+      "capture_point_mass.npz",
+      "summary.json"
+    ],
+    "termination": "outbound_radius",
+    "first_pass_capture": false,
+    "E_orb_initial": 7.86324175789388e-05,
+    "E_orb_final": 7.863241757889022e-05,
+    "n_modes_per_star": [
+      0,
+      0
+    ]
+  },
+  {
+    "label": "capture_f",
+    "args": [
+      "--case",
+      "capture",
+      "--modes",
+      "f",
+      "--start-rstar",
+      "10",
+      "--vinf-kms",
+      "20",
+      "--output",
+      "capture_f"
+    ],
+    "exit_code": 0,
+    "expected_success": true,
+    "passed": true,
+    "seconds": 0.8095082979998551,
+    "final_message": [
+      "}"
+    ],
+    "summary_keys": [
+      "capture"
+    ],
+    "files": [
+      "capture.json",
+      "capture.npz",
+      "capture_point_mass.json",
+      "capture_point_mass.npz",
+      "summary.json"
+    ],
+    "termination": "outbound_radius",
+    "first_pass_capture": false,
+    "E_orb_initial": 7.86324175789388e-05,
+    "E_orb_final": 2.269944375951627e-06,
+    "n_modes_per_star": [
+      1,
+      1
+    ]
+  },
+  {
+    "label": "bad_case",
+    "args": [
+      "--case",
+      "bogus",
+      "--output",
+      "/workspace/scratch/d34dd9e54b1b/binary_tides_work/audit_tmp_59/invalid"
+    ],
+    "exit_code": 2,
+    "expected_success": false,
+    "passed": true,
+    "seconds": 0.4034894889991847,
+    "final_message": [
+      "run_examples.py: error: argument --case: invalid choice: 'bogus' (choose from binary, capture, all)"
+    ]
+  },
+  {
+    "label": "bad_modes",
+    "args": [
+      "--modes",
+      "bogus",
+      "--output",
+      "/workspace/scratch/d34dd9e54b1b/binary_tides_work/audit_tmp_59/invalid"
+    ],
+    "exit_code": 2,
+    "expected_success": false,
+    "passed": true,
+    "seconds": 0.4062711329970625,
+    "final_message": [
+      "run_examples.py: error: argument --modes: invalid choice: 'bogus' (choose from all, f, g, p, none)"
+    ]
+  },
+  {
+    "label": "bad_e",
+    "args": [
+      "--case",
+      "binary",
+      "--eccentricity",
+      "1.1",
+      "--output",
+      "/workspace/scratch/d34dd9e54b1b/binary_tides_work/audit_tmp_59/invalid"
+    ],
+    "exit_code": 1,
+    "expected_success": false,
+    "passed": true,
+    "seconds": 0.40970598100102507,
+    "final_message": [
+      "ValueError: Require a>0 and 0<=e<1"
+    ]
+  },
+  {
+    "label": "bad_period",
+    "args": [
+      "--case",
+      "binary",
+      "--periods",
+      "-1",
+      "--output",
+      "/workspace/scratch/d34dd9e54b1b/binary_tides_work/audit_tmp_59/invalid"
+    ],
+    "exit_code": 1,
+    "expected_success": false,
+    "passed": true,
+    "seconds": 0.4077585229970282,
+    "final_message": [
+      "ValueError: Invalid time span, sample count, or initial state shape"
+    ]
+  },
+  {
+    "label": "bad_star",
+    "args": [
+      "--star1",
+      "not-a-model",
+      "--output",
+      "/workspace/scratch/d34dd9e54b1b/binary_tides_work/audit_tmp_59/invalid"
+    ],
+    "exit_code": 1,
+    "expected_success": false,
+    "passed": true,
+    "seconds": 0.38770940500398865,
+    "final_message": [
+      "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d34dd9e54b1b/binary_tides_work/PerTDE-binary/data/not-a-model.npz'"
+    ]
+  },
+  {
+    "label": "bad_maxstep",
+    "args": [
+      "--case",
+      "binary",
+      "--max-step-dyn",
+      "0",
+      "--output",
+      "/workspace/scratch/d34dd9e54b1b/binary_tides_work/audit_tmp_59/invalid"
+    ],
+    "exit_code": 1,
+    "expected_success": false,
+    "passed": true,
+    "seconds": 0.4153990319973673,
+    "final_message": [
+      "ValueError: Require positive tolerances below one and positive max_step"
+    ]
+  },
+  {
+    "label": "converter_help",
+    "exit_code": 0,
+    "passed": true,
+    "final_message": [
+      "  --output OUTPUT"
+    ]
+  },
+  {
+    "label": "converter_required_source",
+    "exit_code": 2,
+    "passed": true,
+    "final_message": [
+      "build_stellar_models.py: error: the following arguments are required: --source"
+    ]
+  }
+]

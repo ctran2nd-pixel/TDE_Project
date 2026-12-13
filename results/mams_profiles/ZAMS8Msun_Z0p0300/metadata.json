@@ -1,0 +1,17 @@
+{
+  "config": {
+    "central_h1_limit": 0.695,
+    "cpus_per_task": 1,
+    "initial_y": 0.2703,
+    "initial_z": 0.03,
+    "mass_msun": 8,
+    "partition": "typhon",
+    "rgb_radius_limit": 1.0,
+    "stage": "ZAMS",
+    "walltime": "7-00:00:00"
+  },
+  "gyre_filename": "ZAMS8Msun_Z0p0300.mesa",
+  "label": "ZAMS8Msun_Z0p0300",
+  "profile_filename": "ZAMS8Msun_Z0p0300.profile",
+  "template_dir": "/Users/mchau/mesa_tutorial/tutorial"
+}

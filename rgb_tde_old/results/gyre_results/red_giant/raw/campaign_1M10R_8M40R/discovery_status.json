@@ -1,0 +1,116 @@
+{
+  "created_utc": "2026-11-17T11:07:30.246626+00:00",
+  "analysis_provenance": {
+    "created_utc": "2026-11-17T08:50:33.795323+00:00",
+    "python": "3.9.13 (main, Aug 25 2022, 23:26:10) \n[GCC 11.2.0]",
+    "numpy": "1.24.4",
+    "scipy": "1.9.1",
+    "files": {
+      "mode_campaign.py": "66cee4d7c835680abf4fb735c0f1df8017b3c7bdad099503773e46c1754961ce",
+      "gyre_pipeline.py": "33edc1a5feb296ca97afcb984d201bed206e56d82cae0dfe500fd57f459202dc",
+      "postprocess.py": "df4a138ecf4da10abd9fcb92e349ecf9a39df2ee46a0797269d622ed84fb33b4"
+    },
+    "postprocess_sha256": "df4a138ecf4da10abd9fcb92e349ecf9a39df2ee46a0797269d622ed84fb33b4"
+  },
+  "scheduler_snapshot": {
+    "returncode": 0,
+    "stdout": "17696201|COMPLETED|0:0|00:09:36|\n17696201.batch|COMPLETED|0:0|00:09:36|290556K\n17696201.extern|COMPLETED|0:0|00:09:36|\n17696203|COMPLETED|0:0|00:05:25|\n17696203.batch|COMPLETED|0:0|00:05:25|196080K\n17696203.extern|COMPLETED|0:0|00:05:25|\n17696205|COMPLETED|0:0|00:02:32|\n17696205.batch|COMPLETED|0:0|00:02:32|159032K\n17696205.extern|COMPLETED|0:0|00:02:32|\n17696337|COMPLETED|0:0|00:16:51|\n17696337.batch|COMPLETED|0:0|00:16:51|316324K\n17696337.extern|COMPLETED|0:0|00:16:51|\n17696338|COMPLETED|0:0|00:32:28|\n17696338.batch|COMPLETED|0:0|00:32:28|517976K\n17696338.extern|COMPLETED|0:0|00:32:28|\n17696378|COMPLETED|0:0|02:26:32|\n17696378.batch|COMPLETED|0:0|02:26:32|286992K\n17696378.extern|COMPLETED|0:0|02:26:32|\n17696379|COMPLETED|0:0|00:48:06|\n17696379.batch|COMPLETED|0:0|00:48:06|244960K\n17696379.extern|COMPLETED|0:0|00:48:06|\n17696380|COMPLETED|0:0|00:30:26|\n17696380.batch|COMPLETED|0:0|00:30:26|188352K\n17696380.extern|COMPLETED|0:0|00:30:26|\n17696381|COMPLETED|0:0|00:18:58|\n17696381.batch|COMPLETED|0:0|00:18:58|153424K\n17696381.extern|COMPLETED|0:0|00:18:59|\n17696382|COMPLETED|0:0|00:10:06|\n17696382.batch|COMPLETED|0:0|00:10:06|117300K\n17696382.extern|COMPLETED|0:0|00:10:06|\n17696383|COMPLETED|0:0|00:03:30|\n17696383.batch|COMPLETED|0:0|00:03:30|93260K\n17696383.extern|COMPLETED|0:0|00:03:30|\n17696384|COMPLETED|0:0|00:01:18|\n17696384.batch|COMPLETED|0:0|00:01:18|77856K\n17696384.extern|COMPLETED|0:0|00:01:18|\n17696385|COMPLETED|0:0|00:00:48|\n17696385.batch|COMPLETED|0:0|00:00:48|70880K\n17696385.extern|COMPLETED|0:0|00:00:48|\n",
+    "stderr": ""
+  },
+  "windows": [
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 99,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 100,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 69,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_00",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_00/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 1651,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_01",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_01/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 761,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_02",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_02/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 694,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_03",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_03/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 587,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_04",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_04/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 488,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_05",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_05/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 297,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_06",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_06/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 180,
+      "accepted": false
+    },
+    {
+      "campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_07",
+      "task": "l2_baseline",
+      "report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_07/baseline_report.json",
+      "state": "baseline_discovery_only",
+      "mode_count": 140,
+      "accepted": false
+    }
+  ],
+  "accepted": false,
+  "warning": "Finite unrefined windows. Do not add overlapping window sums. Missing roots, other frequencies and physical model convergence remain unresolved. This is not a TDE-energy certificate.",
+  "cleanup_utc": "2026-11-17T18:08:07.562620+00:00",
+  "retained_degrees": [
+    2
+  ]
+}

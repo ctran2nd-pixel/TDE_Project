@@ -1,0 +1,53 @@
+{
+  "mass_factor": 3.7,
+  "length_factor": 1.6,
+  "time_factor": 1.0521535187542868,
+  "mode_counts": [
+    11,
+    31
+  ],
+  "state_dimension": 426,
+  "rhs_relative_errors": {
+    "position": 0.0,
+    "velocity": 1.6664002209462647e-16,
+    "u": 0.0,
+    "p": 1.54666160219459e-16
+  },
+  "trajectory_relative_errors": {
+    "position": 1.0509141061970253e-14,
+    "velocity": 8.984058012861069e-15,
+    "u": 4.241185793063532e-14,
+    "p": 1.1416524850760128e-13
+  },
+  "diagnostic_relative_errors": {
+    "E_orb": 1.621474344065178e-14,
+    "E_modes": 5.778918200957518e-14,
+    "E_interaction": 6.590283287590971e-14,
+    "E_total": 1.6367900711193542e-14,
+    "J_orb": 9.779643018423307e-15,
+    "J_modes": 8.851477919744486e-14,
+    "J_total": 9.779643792049126e-15,
+    "rms_displacement_fraction": 2.4687258302639773e-14,
+    "surface_displacement_sampled": 4.807982678228211e-14,
+    "surface_displacement_upper_bound": 5.646531998701116e-14,
+    "mode_binding_fraction": 2.282031246723664e-14,
+    "eccentricity": 2.0737530150260706e-14,
+    "quadrupoles": 4.210224243920924e-14,
+    "surface_enclosure_gap": 1.0194615743248306e-14
+  },
+  "star_property_relative_errors": {
+    "rho": 0.0,
+    "coupling": 1.970096968708861e-16,
+    "lambda_static": 5.551115123125783e-16,
+    "k2": 2.220446049250313e-16,
+    "binding_energy": 2.220446049250313e-16
+  },
+  "base_energy_error_over_reference_scale": 8.5074823385595e-15,
+  "scaled_energy_error_over_reference_scale": 8.719249191174085e-15,
+  "duration_code": 11.275615826390373,
+  "accepted_steps": [
+    3736,
+    3736
+  ],
+  "interpretation": "Mathematical homology check with fixed dimensionless eigenfunctions, not a physical stellar mass-radius relation."
+}

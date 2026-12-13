@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-17T18:10:41.582517+00:00",
+  "degree": 2,
+  "individual_strength_fraction_floor": 1e-06,
+  "models": [
+    {
+      "case": "1M_10R",
+      "distinct_roots": 99,
+      "provisional_candidates": 82,
+      "selection": "high-order overlap reconstruction on finest completed grid"
+    },
+    {
+      "case": "8M_40R",
+      "distinct_roots": 4939,
+      "provisional_candidates": 3470,
+      "selection": "native normalized Q/E proxy, frequency-ownership deduplication"
+    }
+  ],
+  "distinct_roots": 5038,
+  "provisional_candidates": 3552,
+  "models_with_full_equation_windows": 2,
+  "other_models": 7,
+  "accepted": false,
+  "warning": "Approximate scouts and repeated refinements are excluded. No complete or perTDE-energy-converged catalogue yet."
+}

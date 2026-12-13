@@ -1,0 +1,17 @@
+{
+  "config": {
+    "central_h1_limit": 0.01,
+    "cpus_per_task": 1,
+    "initial_y": 0.2703,
+    "initial_z": 0.0001,
+    "mass_msun": 5,
+    "partition": "typhon",
+    "rgb_radius_limit": 1.0,
+    "stage": "RGB",
+    "walltime": "7-00:00:00"
+  },
+  "gyre_filename": "RGB5Msun_Z0p0001.mesa",
+  "label": "RGB5Msun_Z0p0001",
+  "profile_filename": "RGB5Msun_Z0p0001.profile",
+  "template_dir": "/Users/mchau/mesa_tutorial/tutorial"
+}

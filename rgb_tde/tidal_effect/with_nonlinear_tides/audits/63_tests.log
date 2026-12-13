@@ -1,0 +1,27 @@
+test_genuine_absence_of_circular_roots_is_rejected (test_initialization.InitializationRegressionTests.test_genuine_absence_of_circular_roots_is_rejected) ... ok
+test_near_pole_circular_root_is_not_excluded_by_fixed_frequency_margin (test_initialization.InitializationRegressionTests.test_near_pole_circular_root_is_not_excluded_by_fixed_frequency_margin) ... ok
+test_position_and_velocity_require_explicit_three_vectors (test_initialization.InitializationRegressionTests.test_position_and_velocity_require_explicit_three_vectors) ... ok
+test_singleton_mode_data_cannot_broadcast_over_all_modes (test_initialization.InitializationRegressionTests.test_singleton_mode_data_cannot_broadcast_over_all_modes) ... ok
+test_two_interior_circular_roots_select_the_kepler_connected_root (test_initialization.InitializationRegressionTests.test_two_interior_circular_roots_select_the_kepler_connected_root) ... ok
+test_uncoupled_lowest_frequency_does_not_block_circular_solution (test_initialization.InitializationRegressionTests.test_uncoupled_lowest_frequency_does_not_block_circular_solution) ... ok
+test_zero_binding_normalizer_is_rejected_before_diagnostics (test_initialization.InitializationRegressionTests.test_zero_binding_normalizer_is_rejected_before_diagnostics) ... ok
+test_bundled_models_reconstruct_diagnostics_and_mode_order (test_io.SerializationTests.test_bundled_models_reconstruct_diagnostics_and_mode_order) ... ok
+test_invalid_json_metadata_rejected_before_any_write (test_io.SerializationTests.test_invalid_json_metadata_rejected_before_any_write) ... ok
+test_paths_and_exact_array_roundtrip (test_io.SerializationTests.test_paths_and_exact_array_roundtrip) ... ok
+test_adiabatic_mode_velocity_follows_moving_equilibrium (test_physics.PhysicsTests.test_adiabatic_mode_velocity_follows_moving_equilibrium) ... ok
+test_contact_event_matches_radial_kepler_fall (test_physics.PhysicsTests.test_contact_event_matches_radial_kepler_fall) ... ok
+test_eigenfunction_sign_change_leaves_physics_invariant (test_physics.PhysicsTests.test_eigenfunction_sign_change_leaves_physics_invariant) ... ok
+test_encounter_initial_data_and_outbound_event (test_physics.PhysicsTests.test_encounter_initial_data_and_outbound_event) ... ok
+test_exact_circular_solution_rotates_periodically (test_physics.PhysicsTests.test_exact_circular_solution_rotates_periodically) ... ok
+test_instantaneous_energy_and_angular_momentum_balance (test_physics.PhysicsTests.test_instantaneous_energy_and_angular_momentum_balance) ... ok
+test_orbital_force_is_hamiltonian_gradient (test_physics.PhysicsTests.test_orbital_force_is_hamiltonian_gradient) ... ok
+test_stf_basis_normalization_and_completeness (test_physics.PhysicsTests.test_stf_basis_normalization_and_completeness) ... ok
+test_tidal_field_is_external_potential_hessian (test_physics.PhysicsTests.test_tidal_field_is_external_potential_hessian) ... ok
+test_wide_circular_orbit_accepts_endpoint_root (test_physics.PhysicsTests.test_wide_circular_orbit_accepts_endpoint_root) ... ok
+test_zero_overlap_retains_an_unforced_free_mode (test_physics.PhysicsTests.test_zero_overlap_retains_an_unforced_free_mode) ... ok
+test_zero_tides_return_to_kepler_ellipse (test_physics.PhysicsTests.test_zero_tides_return_to_kepler_ellipse) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.224s
+
+OK

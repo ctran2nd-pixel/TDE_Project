@@ -1,0 +1,18 @@
+{
+  "state": "submitted",
+  "time_utc": "2026-11-17T08:32:35.400855+00:00",
+  "sbatch_output": "17696338",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=gyre_l2_dense_grid",
+    "--partition=typhon",
+    "--ntasks=1",
+    "--cpus-per-task=8",
+    "--mem=24G",
+    "--time=02:00:00",
+    "--output=/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/tasks/l2_dense_grid/slurm-%j.out",
+    "--error=/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/tasks/l2_dense_grid/slurm-%j.err",
+    "--wrap=/home/zihanz/anaconda3/bin/python3.9 /home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/frozen/mode_campaign.py run-task /home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1 l2_dense_grid"
+  ]
+}

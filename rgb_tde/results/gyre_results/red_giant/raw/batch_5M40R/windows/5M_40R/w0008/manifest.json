@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-11-18T02:39:22.128400+00:00",
+  "purpose": "exploratory finite-band convergence pilot; not a complete tidal catalogue",
+  "model_source": "/home/zihanz/mesa_project/mesa/red_giant/models/5M_40R/5M_40R.mesa",
+  "model_sha256": "5e05794178818a30599d1fef06651895fd936234b3d72fd3bd619ce9c9e226a5",
+  "eos_source": "/home/zihanz/mesa_project/mesa/red_giant/models/5M_40R/pulse_extras.dat",
+  "eos_sha256": "9610f4d52b31dae3382bb49bf989cc2b59db262941872b34364fa1be6161452c",
+  "paired_points": 1431,
+  "output": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0008",
+  "gyre_executable_source": "/home/zihanz/mesa/gyre/gyre/bin/gyre",
+  "gyre_directory": "/home/zihanz/mesa/gyre/gyre",
+  "sdk_root": "/home/zihanz/mesasdk",
+  "python": "/home/zihanz/anaconda3/bin/python3.9",
+  "python_version": "3.9.13 (main, Aug 25 2022, 23:26:10) \n[GCC 11.2.0]",
+  "expected_gyre_version": "7.2.1",
+  "frequency": {
+    "minimum": 1.4354197962523143,
+    "maximum": 1.6137209033639266,
+    "units": "NONE",
+    "grids": [
+      "LINEAR",
+      "INVERSE"
+    ]
+  },
+  "degrees": [
+    2
+  ],
+  "m": 0,
+  "diff_scheme": "COLLOC_GL6",
+  "matrix_type": "BAND",
+  "scout_p_isolated": false,
+  "summary_only": true,
+  "baseline_only": true,
+  "acceptance": {
+    "frequency_relative": 1e-05,
+    "frequency_local_gap_fraction": 0.01,
+    "eigenfunction_L2": 0.001,
+    "root_chi_provisional": 1e-08,
+    "root_n_iter_max": 20
+  },
+  "slurm": {
+    "partition": "typhon",
+    "cpus": 8,
+    "memory": "4G",
+    "walltime": "24:00:00"
+  },
+  "frozen_sha256": {
+    "frozen/input_model.mesa": "5e05794178818a30599d1fef06651895fd936234b3d72fd3bd619ce9c9e226a5",
+    "frozen/pulse_extras.dat": "9610f4d52b31dae3382bb49bf989cc2b59db262941872b34364fa1be6161452c",
+    "frozen/gyre": "e8ef10480d45931036eb7d70a45dcbec58050384a1a5e0c4db01ed89017d3d1c",
+    "frozen/mode_campaign.py": "686261ba73a721cf876551f99d04af0f0e7768ef8fc1bbb95ecf5b3f07cfc00a",
+    "frozen/gyre_pipeline.py": "33edc1a5feb296ca97afcb984d201bed206e56d82cae0dfe500fd57f459202dc",
+    "frozen/lib/libgyre.so": "56780a5209309781f0f748d98d3b35e486236d9aeb06cc1a810c885d71ccd584",
+    "frozen/lib/libforum.so": "4ceb44a76203f19183946b5854fe240a94de8dad51c402c26232d0a5bd2f2e18"
+  },
+  "tasks": {
+    "l2_baseline": {
+      "degree": 2,
+      "pass": "baseline",
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/windows/5M_40R/w0008/tasks/l2_baseline",
+      "n_freq": 7600,
+      "weights": [
+        20.0,
+        4.0,
+        20.0
+      ],
+      "inlist_sha256": "75e07b0905f9e482f945a695002f7fe81db7ab522115b6d5a83de9f40a5f4491"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "config": {
+    "central_h1_limit": 0.01,
+    "cpus_per_task": 1,
+    "initial_y": 0.2703,
+    "initial_z": 0.03,
+    "mass_msun": 1.5,
+    "partition": "typhon",
+    "rgb_radius_limit": 1.0,
+    "stage": "TAMS",
+    "walltime": "7-00:00:00"
+  },
+  "gyre_filename": "TAMS1p5Msun_Z0p0300.mesa",
+  "label": "TAMS1p5Msun_Z0p0300",
+  "profile_filename": "TAMS1p5Msun_Z0p0300.profile",
+  "template_dir": "/Users/mchau/mesa_tutorial/tutorial"
+}

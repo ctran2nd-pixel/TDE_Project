@@ -1,0 +1,19 @@
+[
+  {
+    "utc": "2026-11-17T08:21:10.115980+00:00",
+    "job_id": "17696205",
+    "reason": "Measured first full seed peak RSS 284636KiB; largest of these six low-order calibration grids is about twice that size. 4GiB leaves >6x headroom and permits smaller memory allocations.",
+    "original_manifest_memory": "24G",
+    "requested_memory_mib": 4096,
+    "command": [
+      "scontrol",
+      "update",
+      "JobId=17696205",
+      "MinMemoryNode=4096"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "scheduler_after": "JobId=17696205 JobName=gyre_l2_baseline UserId=zihanz(148853) GroupId=zihanz(148853) MCS_label=N/A Priority=4106 Nice=0 Account=astro QOS=short JobState=RUNNING Reason=None Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:01 TimeLimit=02:00:00 TimeMin=N/A SubmitTime=2026-11-17T03:17:08 EligibleTime=2026-11-17T03:17:08 AccrueTime=2026-11-17T03:17:08 StartTime=2026-11-17T03:21:09 EndTime=2026-11-17T05:21:09 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-17T03:21:09 Scheduler=Main Partition=typhon AllocNode:Sid=192.168.148.98:3177738 ReqNodeList=(null) ExcNodeList=(null) NodeList=typhon-node5 BatchHost=typhon-node5 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=4G,node=1,billing=8 AllocTRES=cpu=8,mem=4G,node=1,billing=8 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=4G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=(null) WorkDir=/home/zihanz StdErr=/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh/tasks/l2_baseline/slurm-17696205.err StdIn=/dev/null StdOut=/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1_rayleigh/tasks/l2_baseline/slurm-17696205.out TresPerTask=cpu=8 \n"
+  }
+]

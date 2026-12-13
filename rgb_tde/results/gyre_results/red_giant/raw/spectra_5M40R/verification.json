@@ -1,0 +1,19 @@
+{
+  "accepted": false,
+  "cases": {
+    "5M_40R": {
+      "owned_roots": 9831,
+      "plotted": 9831,
+      "nonfinite_or_nonpositive_log_exclusions": 0,
+      "above_reference": 4805,
+      "root_quality_flags": 0,
+      "reported_windows": 13,
+      "raw_roots_in_padded_reports": 9950,
+      "x_display_bounds": [
+        1.0,
+        80.0
+      ]
+    }
+  },
+  "warning": "Local-state snapshot; raw order warnings and convergence remain unresolved."
+}

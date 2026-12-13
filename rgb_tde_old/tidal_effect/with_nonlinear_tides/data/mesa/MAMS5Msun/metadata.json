@@ -1,0 +1,16 @@
+{
+  "config": {
+    "central_h1_limit": 0.35,
+    "cpus_per_task": 8,
+    "initial_y": 0.2703,
+    "initial_z": 0.0142,
+    "mass_msun": 5.0,
+    "mesh_delta_coeff": 1.0,
+    "partition": "typhon",
+    "walltime": "24:00:00"
+  },
+  "gyre_filename": "MAMS5Msun.mesa",
+  "label": "MAMS5Msun",
+  "profile_filename": "MAMS5Msun.profile",
+  "template_dir": "/home/zihanz/mesa_project/mesa/mams"
+}

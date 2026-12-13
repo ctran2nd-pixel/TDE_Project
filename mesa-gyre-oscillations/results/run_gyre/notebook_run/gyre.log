@@ -1,0 +1,57 @@
+gyre [9.1.1]
+------------
+
+OpenMP Threads   : 1
+Input filename   : gyre.in
+
+Model Init
+----------
+
+Reading from MESA file
+   File name input_model.mesa
+   File version 1.01
+   Read 1563 points
+   No need to add central point
+
+Mode Search
+-----------
+
+Mode parameters
+   l : 2
+   m : 0
+
+Building frequency grid (REAL axis)
+   added scan interval :  0.8955E+00 ->  0.2687E+03 (500 points, INVERSE)
+
+Building spatial grid
+   Scaffold grid from model
+   Split 1394 subinterval(s) in iteration 1
+   Split 2244 subinterval(s) in iteration 2
+   Split 3819 subinterval(s) in iteration 3
+   Split 7512 subinterval(s) in iteration 4
+   Split 12734 subinterval(s) in iteration 5
+   Split 21927 subinterval(s) in iteration 6
+   Split 31788 subinterval(s) in iteration 7
+   Split 39424 subinterval(s) in iteration 8
+   Split 34560 subinterval(s) in iteration 9
+   Split 16384 subinterval(s) in iteration 10
+   Split 6144 subinterval(s) in iteration 11
+   Split 2048 subinterval(s) in iteration 12
+   Split 0 subinterval(s) in iteration 13
+   Final grid has 1 segment(s) and 181541 point(s):
+      Segment 1 : x range 0.0000 -> 1.0000 (1 -> 181541)
+
+Starting search (adiabatic)
+
+Scanning frequencies
+  Time elapsed :    15.312 s
+
+Finding roots
+  Time elapsed :     43.652 s
+
+Processing modes
+   id    l     m    n_pg    n_p    n_g       Re(omega)       Im(omega)        chi n_iter
+  117    2     0    -461     40    501  0.60433626E+02  0.00000000E+00 0.6820E-12     15
+  118    2     0     -68    112    180  0.16675273E+03  0.00000000E+00 0.4217E-13     15
+  Time elapsed :      8.911 s
+

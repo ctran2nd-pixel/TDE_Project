@@ -1,0 +1,39 @@
+{
+  "config": {
+    "freq_max": 500,
+    "freq_min": 250.0,
+    "freq_units": "UHZ",
+    "grid_type": "INVERSE",
+    "harmonic_degrees": [
+      1,
+      2
+    ],
+    "n_freq": 20000,
+    "n_pg_max": 150,
+    "n_pg_min": -4000,
+    "output_freq_units": "UHZ",
+    "threads": 1,
+    "w_ctr": 100.0,
+    "w_exp": 2.0,
+    "w_osc": 10.0
+  },
+  "copied_model": "/Users/mchau/mesa_tutorial/mesa-gyre-oscillations/results/run_gyre/rgb_clean/rgb_1m_z0p0142_10r/nonradial/input_model.mesa",
+  "created_at": "2026-11-22T19:13:43.080747+00:00",
+  "dry_run": false,
+  "gyre_executable": null,
+  "gyre_input": "/Users/mchau/mesa_tutorial/mesa-gyre-oscillations/results/run_gyre/rgb_clean/rgb_1m_z0p0142_10r/nonradial/gyre.in",
+  "source_model": {
+    "header_numeric_fields": [
+      1.9884098706980504e+33,
+      695958306133.2941,
+      1.5023459828894594e+35,
+      101.0
+    ],
+    "mesh_points_header": 1486,
+    "nonempty_lines": 1487,
+    "path": "/Users/mchau/mesa_tutorial/mesa-gyre-oscillations/models/RGB1Msun_Z0p0142_logR1p0.mesa",
+    "sha256": "def68f8578d74bf173e711129c4369f2366515892b3ef25c68a905bb740f8b43",
+    "size_bytes": 732693
+  },
+  "status": "running"
+}

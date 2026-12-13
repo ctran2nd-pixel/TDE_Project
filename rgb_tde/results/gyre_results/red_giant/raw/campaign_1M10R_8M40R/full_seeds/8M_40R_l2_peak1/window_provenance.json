@@ -1,0 +1,43 @@
+{
+  "plan": {
+    "case": "8M_40R",
+    "degree": 2,
+    "scout_peak": {
+      "scout_id": 1,
+      "n_pg": -33,
+      "omega": 1.9869030746974445,
+      "approximate_scout_strength_fraction": 0.23005283552243042,
+      "neighbor_scout_spacing": 1.2557439606957277,
+      "wkb_g_spacing_estimate": 0.0008005151967013795,
+      "window": [
+        1.9829004987139376,
+        1.9909056506809515
+      ],
+      "window_clipped_by_neighbor": false,
+      "wkb_g_count_estimate": 10.000040581451325,
+      "heuristic_points_per_scan": 400,
+      "root_quality_flag": false
+    },
+    "stage": "full_physics_seed_baseline_first",
+    "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1",
+    "grid_weights": [
+      20,
+      4,
+      20
+    ],
+    "diff_scheme": "COLLOC_GL6",
+    "matrix_type": "BAND",
+    "scan_points_each": 1000,
+    "cpus": 8,
+    "memory": "24G",
+    "walltime": "02:00:00",
+    "window": [
+      1.9471650132034957,
+      2.0266411361913934
+    ],
+    "window_fraction_each_side": 0.02,
+    "wkb_g_count_estimate": 99.3209454186296
+  },
+  "scout_report_sha256": "e0e1d5f3b98a95ee8524d998f1a7c218d6c02c8680136ee2d634e4df2badab66",
+  "meaning": "Full physics calibration window; only baseline will initially be submitted. No accepted physical catalog yet."
+}

@@ -1,0 +1,8 @@
+{
+  "parent_campaign": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1",
+  "reference_task": "l2_dense_grid",
+  "reason": "99-root scan and shape/frequency tests passed, but mode n_pg=-4879 changes normalized strength by1.15528e-4 between w20 andw40, above1e-4 criterion. Run w80 with same validated scan and fixed MESA model/EOS.",
+  "reference_report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1/convergence_report.json",
+  "compare_after_completion": "Frequency/eigenfunction-aware comparison against parent l2_dense_grid, preserving native labels.",
+  "accepted": false
+}

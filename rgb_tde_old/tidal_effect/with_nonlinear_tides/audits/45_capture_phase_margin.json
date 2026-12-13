@@ -1,0 +1,18 @@
+{
+  "radius_over_Rstar1": 60.0,
+  "E_orb": -6.476418381787252e-05,
+  "E_interaction": 9.077137783306172e-09,
+  "E_modes": 7.69089761515562e-05,
+  "phase_bound_total_energy_only": 1.5311665990498975e-08,
+  "phase_bound_each_star_energy": 1.5311665990498975e-08,
+  "phase_bound_each_radial_mode_energy": 1.5290384436813746e-08,
+  "phase_bound_each_STF_component_energy": 1.1479995013198657e-08,
+  "binding_over_total_phase_bound": 4229.728094778144,
+  "actual_interaction_over_total_phase_bound": 0.5928249603236262,
+  "numerical_buffer": 3.136732410272125e-15,
+  "maximum_E_orb_over_all_endpoint_phases_at_fixed_H_and_mode_energy": -6.473979501096199e-05,
+  "endpoint_label_robust_to_all_free_mode_phases": true,
+  "interaction_reconstruction_abs_error": 1.6543612251060553e-24,
+  "analytic_tensor_norm_bound_abs_error": 0.0,
+  "scope": "Fixed outgoing radius and free-oscillator energy. Does not bound future mode-energy exchange or arbitrary incoming phases."
+}

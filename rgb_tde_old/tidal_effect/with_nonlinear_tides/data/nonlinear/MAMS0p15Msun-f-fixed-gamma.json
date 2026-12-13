@@ -1,0 +1,34 @@
+{
+  "star": "MAMS0p15Msun",
+  "mode_orders": [
+    0
+  ],
+  "stellar_fingerprint": "2cb11ff9aeb9d9a389bcb3b139f3346d9cc924003dcc4e8c81ed2559dc36898f",
+  "provenance": "{\"calibration_status\": \"assumed nonlinear EOS completion of MESA linear data\", \"eos_adiabatic_derivative_in_source\": false, \"eos_closure\": \"fixed Gamma1 for each material element: dGamma1/dlnrho|s,X = 0\", \"interpolation\": \"shape-preserving cubic on normalized radius\", \"maximum_scaled_density_mismatch\": 6.558181918505972e-16, \"thermodynamics_sha256\": \"32c7b95474f1cd9cfc04c9748d0d4ada43c39132e9df07ef4034827e1468ed06\", \"thermodynamics_source\": \"PerTDE-main/star-files/MAMS0p15Msun/MAMS0p15Msun.mesa\"}",
+  "beta": [
+    [
+      0.9961138331688193
+    ]
+  ],
+  "kappa": [
+    [
+      [
+        -6208.936498366108
+      ]
+    ]
+  ],
+  "kappa_pressure": [
+    [
+      [
+        -5986.790687515542
+      ]
+    ]
+  ],
+  "kappa_gravity": [
+    [
+      [
+        -222.14581085056608
+      ]
+    ]
+  ]
+}

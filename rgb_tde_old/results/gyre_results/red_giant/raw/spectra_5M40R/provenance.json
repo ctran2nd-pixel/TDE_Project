@@ -1,0 +1,309 @@
+{
+  "created_utc": "2026-11-19T08:11:21.181474+00:00",
+  "batch": "/home/zihanz/mesa_project/results/run_gyre/giant_l2_5M40R",
+  "source_sha256": {
+    "batch.json": "4245f87402dff639dbaa4866599013108810a5169ff69892ebb2612e525a6012",
+    "batch.sha256": "eefd088251ed37f0834874c57c54864268b01425479090039a14b507893fa40a",
+    "plan.json": "457b8bfa57d96715be0aca9dd916412360d489b52f532a198637b09a99003705",
+    "runner/full_l2_batch.py": "f0bd41aa7e0b5c5ed39535756b28ea99401bf49b425c46fbe1b6e9d542f46d29",
+    "runner/mode_campaign.py": "686261ba73a721cf876551f99d04af0f0e7768ef8fc1bbb95ecf5b3f07cfc00a",
+    "runner/gyre_pipeline.py": "33edc1a5feb296ca97afcb984d201bed206e56d82cae0dfe500fd57f459202dc",
+    "windows/5M_40R/w0006/tasks/l2_baseline/gyre.log": "c1fdbd87e83529e24a11c7c136b6a082571a108d5529667bbd54105453833212",
+    "windows/5M_40R/w0006/tasks/l2_baseline/summary.h5": "9dc27c91d19407c330e5c3874ad4f99c5c62ad59791a37f5f1943ba377d470eb",
+    "windows/5M_40R/w0006/tasks/l2_baseline/window_report.json": "0a52e20d2d7dc8186ad4faafc2899b7854ce4dfbedf85c6318142a9c119baa02",
+    "windows/5M_40R/w0006/tasks/l2_baseline/window_report.sha256": "1482ee1f44606f2ac5b6096c0b1ce1a418caa5a142200e5454655c23c4e46504",
+    "windows/5M_40R/w0006/tasks/l2_baseline/status.json": "d0d51e1830a8a4c393bbfcdf18a440ed4c7a4e265900c09e18b3fbd6bca96437",
+    "windows/5M_40R/w0006/manifest.json": "2879879ac05522125e19e6da669ccae6123325288093177f6d9e38b8f39d528e",
+    "windows/5M_40R/w0007/tasks/l2_baseline/gyre.log": "cb76d246dc5b4ec5c9ecfcb642b903dc9983e543a9bf007e571030bff127fae3",
+    "windows/5M_40R/w0007/tasks/l2_baseline/summary.h5": "7465b40440c44a941f76953ac17aa116438caa9dfe37b8a545549984fd36a633",
+    "windows/5M_40R/w0007/tasks/l2_baseline/window_report.json": "e8b9bbb953d68da49f4934e0faa17dfbea743612c1bfeed8d7ca5f9576a0df53",
+    "windows/5M_40R/w0007/tasks/l2_baseline/window_report.sha256": "cb2fe37675283b7bbf5694bf436bb756af3687732e0db627e4ed7ac6cd8f5892",
+    "windows/5M_40R/w0007/tasks/l2_baseline/status.json": "bf877eb40d7b1eaf3e7d42936e19a0d216c222dfa95ec86b4755a761f09e696a",
+    "windows/5M_40R/w0007/manifest.json": "50832e0f9e1c9df8d2bd423813c32309a568a9f11af565ee5f54e3abde9f512f",
+    "windows/5M_40R/w0005/tasks/l2_baseline/gyre.log": "d1af52d6b8afbb3e2b29f93029280b7d14d1f382eea577f8e5c93e3e2d6ab74e",
+    "windows/5M_40R/w0005/tasks/l2_baseline/summary.h5": "736c95554cc9049b0fdee4350bc667194e04997c732aa388e94b9b715a447a7c",
+    "windows/5M_40R/w0005/tasks/l2_baseline/window_report.json": "47250ed8f26d045f420367be369a118154f55a40111b3e3feb85cc2ced03d176",
+    "windows/5M_40R/w0005/tasks/l2_baseline/window_report.sha256": "28d02940c5d488466856f0cfe29e75d9494bc76f9c9ddd3e5d12924b2cfb7633",
+    "windows/5M_40R/w0005/tasks/l2_baseline/status.json": "a80bea53b54fd852e4ac901379c72018ef86223bf18a2f96a4bc18153fa167b5",
+    "windows/5M_40R/w0005/manifest.json": "2ae0aded54fdd32ed97704b8fca02e560a4649bde8d0983dbc16839bab99322e",
+    "windows/5M_40R/w0008/tasks/l2_baseline/gyre.log": "89ee9df3594e88d8e96f34e24d836b7e210bc4e13c1fee28a66455c39ddee37d",
+    "windows/5M_40R/w0008/tasks/l2_baseline/summary.h5": "637dc2b3b75a35167e9c3c0f13feb82188fe238d30ecc40db4800e572098c95c",
+    "windows/5M_40R/w0008/tasks/l2_baseline/window_report.json": "eac374b5c2f15037815c935718fb247037e29f4b1925174acebeb158b13da18f",
+    "windows/5M_40R/w0008/tasks/l2_baseline/window_report.sha256": "0bf3883e0d35217ac91762a463ae0965ffdfa75af7776f258dc256aa9d414bed",
+    "windows/5M_40R/w0008/tasks/l2_baseline/status.json": "1ff20c637b60104bd1e2fd4cdbffbbf7b2b5dd3e82e2cab8479657a9702f5158",
+    "windows/5M_40R/w0008/manifest.json": "b3ecb677abda9fd0367bb5fa2f62e3d3a457eeb2d4e9654c81b1cc1aaa5b4832",
+    "windows/5M_40R/w0009/tasks/l2_baseline/gyre.log": "4b14fad3f74f5e5200a3347e280e44ea6fa8bffc6689a23851adda8ad86ccc9c",
+    "windows/5M_40R/w0009/tasks/l2_baseline/summary.h5": "00fcbbb6717560f9dc3fb84b6df908ad307c30e02fb811677acc92da12fff77f",
+    "windows/5M_40R/w0009/tasks/l2_baseline/window_report.json": "7be4983a4a7246b378c124808c7c8812afcb8f68fb82260538f1db5ff038785b",
+    "windows/5M_40R/w0009/tasks/l2_baseline/window_report.sha256": "cd0039d8a97613c05f5390999ada073b05ff3b4f054c54af74c03451c8b237d7",
+    "windows/5M_40R/w0009/tasks/l2_baseline/status.json": "6f2df185637c870bd6cb5d3cba626d19180d16ac7883fe4dbce152dc89d3801c",
+    "windows/5M_40R/w0009/manifest.json": "b8e68495dd8a7fbb085d2129dd4c3e6ebb917e783d09bb93c6faa58cae2a39da",
+    "windows/5M_40R/w0004/tasks/l2_baseline/gyre.log": "998f4e70423da5b93ff0a5901370a05586ae19b8190c2a2a3f761a6609b4f2eb",
+    "windows/5M_40R/w0004/tasks/l2_baseline/summary.h5": "b16b513b6e836c7c28adfa80f5144f924e48122f5ef05ba0b460fb90f370ad2c",
+    "windows/5M_40R/w0004/tasks/l2_baseline/window_report.json": "8f291b941fd2f9f23d3a52f6a2ae385529f9294952af79c3a420734399b37407",
+    "windows/5M_40R/w0004/tasks/l2_baseline/window_report.sha256": "dd78fb1ea9e1b7fd264b7429636c941cbd5b1349e5efc93e78e708f3430d1b05",
+    "windows/5M_40R/w0004/tasks/l2_baseline/status.json": "21e2365fc1bea6e418fe195b3853e4a1cf20cf8e910b8181006e153a36e4d519",
+    "windows/5M_40R/w0004/manifest.json": "8afbe47dda2a066cf2bfc4cff3eb7ecc488942653a07aca5d6ffd6fe4243e656",
+    "windows/5M_40R/w0010/tasks/l2_baseline/gyre.log": "bd6ee8208a556068a6554d88b1077b9ad4208895be350593413bbc5dd01d2633",
+    "windows/5M_40R/w0010/tasks/l2_baseline/summary.h5": "d78374fc8dc68517f74ab9cb0cc9a4fa01c2dbc0dfb34f7d3010489f8fee979e",
+    "windows/5M_40R/w0010/tasks/l2_baseline/window_report.json": "f7e85457d95df894b7bc89f8c589b95d99518a7d64489a0ff0ddacf4ea4d6d66",
+    "windows/5M_40R/w0010/tasks/l2_baseline/window_report.sha256": "a67d1914454c804901430b6ab457c2f7782c5ffa8e41e5ab00ac84ad6462d6c1",
+    "windows/5M_40R/w0010/tasks/l2_baseline/status.json": "270c8829572dfccf8eaf27bb65d944f608c537dbe11014e6e7654c1017c4534b",
+    "windows/5M_40R/w0010/manifest.json": "ee49e91a3d2233e0a043ff38cb0a9dd2636c94536ba723cc17933926e8f9867e",
+    "windows/5M_40R/w0011/tasks/l2_baseline/gyre.log": "2cb722996c8eebd6ed605cd35f85b5bfdc38ddb46ba9de8b1f3c1a16a6d33c40",
+    "windows/5M_40R/w0011/tasks/l2_baseline/summary.h5": "0e18eda3d8ca1aaa45cf95268d96add65a8f53d98783af23849e09ccd75c953b",
+    "windows/5M_40R/w0011/tasks/l2_baseline/window_report.json": "17586649ddbb538cab148954f811d74cef70d4c025162c23558bc17ad5c0a5c9",
+    "windows/5M_40R/w0011/tasks/l2_baseline/window_report.sha256": "982db79da8804fe1e735c27c5e72132405bf1c78cbb1c63a11a4e8f5ea3d9f20",
+    "windows/5M_40R/w0011/tasks/l2_baseline/status.json": "feab6491e5b03efdd5460feb672fcb225bd833795dd0cc7408b46c9e5193bb2f",
+    "windows/5M_40R/w0011/manifest.json": "2c78f164333d3fcc18033ac943041493438fb18e2e47573ce4b6a4a9af49187f",
+    "windows/5M_40R/w0012/tasks/l2_baseline/gyre.log": "c7de107333fbdd824dc3b2396c7e8b155a4d59d14c3835626a4076cdd1e202ef",
+    "windows/5M_40R/w0012/tasks/l2_baseline/summary.h5": "e7011076ea91f5bae66a553a6255613c65a7afc148f6f95c84ded36eb8046b19",
+    "windows/5M_40R/w0012/tasks/l2_baseline/window_report.json": "8b1391004d17551f3f21f76d976d772b51e6b1d141b1640abc864600b2c09e45",
+    "windows/5M_40R/w0012/tasks/l2_baseline/window_report.sha256": "ce39505f01d6a85c630ee13fd2bb3cf840607e04a6d8f8041fc9975bda2a76a2",
+    "windows/5M_40R/w0012/tasks/l2_baseline/status.json": "85f19e09bf97966afe3de7b17fa298d4ad418f78e2a196fdec385772492afaa2",
+    "windows/5M_40R/w0012/manifest.json": "c520e685c33164335d9696d43b0ad9f26cdc2bdf78dc7ce77f79633124f79308",
+    "windows/5M_40R/w0003/tasks/l2_baseline/gyre.log": "3d94404bcc6c16d43c2d56304da725a5cf8103ed117353478d5e0f36c8c03047",
+    "windows/5M_40R/w0003/tasks/l2_baseline/summary.h5": "1f8a90a4b74b64889a4cc3d799d909de80b02579a47a0fd38cf4381573cb372d",
+    "windows/5M_40R/w0003/tasks/l2_baseline/window_report.json": "71b95d20fb993acc7ac89df9216e7f438c27afc8dd65257540f28f8b34008c9e",
+    "windows/5M_40R/w0003/tasks/l2_baseline/window_report.sha256": "ac8fdc8ae5488d96f4baed2a3ca540b17a1ba91cc3ea2b93b90e63738b294c17",
+    "windows/5M_40R/w0003/tasks/l2_baseline/status.json": "7e0caf227483ecdd34b839d8be00d36f38ab9b47f7a964318cbaa243065926db",
+    "windows/5M_40R/w0003/manifest.json": "588b00939c18f70a6787738e08b2f8148e5ae0f164e7b25511509db6e49c970f",
+    "windows/5M_40R/w0002/tasks/l2_baseline/gyre.log": "fafda6cc114860c941c1b17a109216a239a94fa6f60e14c4f8122a39d5a305e8",
+    "windows/5M_40R/w0002/tasks/l2_baseline/summary.h5": "c8e3f9ce442d83b7c23d01687ea31df3ff7d36f90e4b5d6344f7b093dc9f437e",
+    "windows/5M_40R/w0002/tasks/l2_baseline/window_report.json": "bb57e9d85e4eaec878c3cf8a0539c184ab02efb614e1e79926a992bde818c58a",
+    "windows/5M_40R/w0002/tasks/l2_baseline/window_report.sha256": "64a924250d252a17e276e2e887029161d68f4580e77523a5343e2dbbd4aa97a3",
+    "windows/5M_40R/w0002/tasks/l2_baseline/status.json": "7f2b36772e72828bc89a652cf648f09d3a1563ea5a634c366bf6a90a0e4ff8f7",
+    "windows/5M_40R/w0002/manifest.json": "5d0e2cf287ca676fa02dc922548900da250a557c55a4319fe1461742621e1896",
+    "windows/5M_40R/w0001/tasks/l2_baseline/gyre.log": "8694d7f38fa95159a9d998ade0694607f8db065bf9ed8f9254678a8225c6255d",
+    "windows/5M_40R/w0001/tasks/l2_baseline/summary.h5": "7a319fabb85ea9136c969f9342857776a161c14f8a620dd146ae48c9bff7cbca",
+    "windows/5M_40R/w0001/tasks/l2_baseline/window_report.json": "dfc91e4e0f9c797c10710fd902931cfee791d2cfb68782180c7434c8636fb474",
+    "windows/5M_40R/w0001/tasks/l2_baseline/window_report.sha256": "d6837d48e09e7561b9885ec4bd9eb2beb2d640346760cb9043616ffd9a432d28",
+    "windows/5M_40R/w0001/tasks/l2_baseline/status.json": "a72b5a5c0b27c2a90702b39f8fc3e1b2a81511e501a19323d5ef47c83b673782",
+    "windows/5M_40R/w0001/manifest.json": "9fedea6a0578c16b21f0cf6dc635a30042de14e262dbbdf5db73649135cec2a3",
+    "windows/5M_40R/w0000/tasks/l2_baseline/gyre.log": "c565e3a3919f38a37ae5abb8ba8665c93e6784803039e95f72f375b62dca4c44",
+    "windows/5M_40R/w0000/tasks/l2_baseline/summary.h5": "a1123a0414bdc48f75d47d32628f65b7d5bb7448723c2cb6c096923903fbe72a",
+    "windows/5M_40R/w0000/tasks/l2_baseline/window_report.json": "9064ad4a290a5704d3c1a41f04d51e0b283e726fb6790f4446860452440da994",
+    "windows/5M_40R/w0000/tasks/l2_baseline/window_report.sha256": "2dba8c772e78c78ded9955b36d5c87a475d4aed89b54c80833e14307bacd6b5a",
+    "windows/5M_40R/w0000/tasks/l2_baseline/status.json": "2ca728dd5599e5a88cd4b4a2565daa3e7a2e5e1c9f9351e4726172164a9f335c",
+    "windows/5M_40R/w0000/manifest.json": "b4a4b95e6cc356639fc4f27aa617dba286ab7ae6b0ee7b76ffe916d4f1c28d33"
+  },
+  "status_snapshot": {
+    "band": [
+      1.0,
+      80.0
+    ],
+    "groups": {
+      "5M_40R": {
+        "submission": {
+          "state": "submitted",
+          "time_utc": "2026-11-18T02:39:40.416373+00:00",
+          "sbatch_output": "17707661",
+          "command": [
+            "sbatch",
+            "--parsable",
+            "--job-name=full_l2_5M_40R",
+            "--partition=typhon",
+            "--ntasks=1",
+            "--cpus-per-task=8",
+            "--mem=4G",
+            "--time=24:00:00",
+            "--array=0-12%3",
+            "--output=/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/logs/5M_40R-%A_%a.out",
+            "--error=/home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/logs/5M_40R-%A_%a.err",
+            "--wrap=/home/zihanz/anaconda3/bin/python3.9 /home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full/runner/full_l2_batch.py run-item /home/zihanz/mesa_project/results/run_gyre/red_giant_l2/20261118T024200Z_3M5M_full 5M_40R"
+          ]
+        },
+        "states": {
+          "finished_unvalidated": 13
+        },
+        "planned_windows": 13,
+        "owned_roots_reported": 9831,
+        "windows": [
+          {
+            "window_id": "w0006",
+            "ownership": [
+              1.8374558303886928,
+              2.1355236139630387
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 752,
+            "report_error": null
+          },
+          {
+            "window_id": "w0007",
+            "ownership": [
+              1.6124031007751938,
+              1.8374558303886928
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 753,
+            "report_error": null
+          },
+          {
+            "window_id": "w0005",
+            "ownership": [
+              2.1355236139630387,
+              2.549019607843137
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 753,
+            "report_error": null
+          },
+          {
+            "window_id": "w0008",
+            "ownership": [
+              1.43646408839779,
+              1.6124031007751938
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 752,
+            "report_error": null
+          },
+          {
+            "window_id": "w0009",
+            "ownership": [
+              1.2951432129514322,
+              1.43646408839779
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 753,
+            "report_error": null
+          },
+          {
+            "window_id": "w0004",
+            "ownership": [
+              2.549019607843137,
+              3.1610942249240117
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 751,
+            "report_error": null
+          },
+          {
+            "window_id": "w0010",
+            "ownership": [
+              1.179138321995465,
+              1.2951432129514322
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 752,
+            "report_error": null
+          },
+          {
+            "window_id": "w0011",
+            "ownership": [
+              1.0822060353798126,
+              1.179138321995465
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 752,
+            "report_error": null
+          },
+          {
+            "window_id": "w0012",
+            "ownership": [
+              1.0,
+              1.0822060353798126
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 752,
+            "report_error": null
+          },
+          {
+            "window_id": "w0003",
+            "ownership": [
+              3.1610942249240117,
+              4.159999999999999
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 754,
+            "report_error": null
+          },
+          {
+            "window_id": "w0002",
+            "ownership": [
+              4.159999999999999,
+              6.0818713450292385
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 753,
+            "report_error": null
+          },
+          {
+            "window_id": "w0001",
+            "ownership": [
+              6.0818713450292385,
+              11.304347826086955
+            ],
+            "upper_inclusive": false,
+            "state": "finished_unvalidated",
+            "owned_root_count": 756,
+            "report_error": null
+          },
+          {
+            "window_id": "w0000",
+            "ownership": [
+              11.304347826086955,
+              80.0
+            ],
+            "upper_inclusive": true,
+            "state": "finished_unvalidated",
+            "owned_root_count": 798,
+            "report_error": null
+          }
+        ]
+      }
+    },
+    "accepted": false,
+    "warning": "Completed windows remain unvalidated; local states can lag scheduler failures. Missing or overlapping roots and convergence require further analysis."
+  },
+  "cutoff": 1e-06,
+  "accepted": false,
+  "frequency": "dimensionless angular sigma / sqrt(G M_star / R_star^3)",
+  "ordinate": "native 4*pi*|Q|^2/(E*C2); source-grid C2 proxy, not tidal energy",
+  "ownership": "half-open disjoint frequency windows, last upper endpoint inclusive; no radial-order deduplication",
+  "limitation": "Incomplete finite-band baseline, unresolved root/order warnings and numerical convergence; local states can lag Slurm failures.",
+  "figures": [
+    "/home/zihanz/mesa_project/figures/giant_l2_spectra/l2_spectra_5M40R.png",
+    "/home/zihanz/mesa_project/figures/giant_l2_spectra/l2_spectra_5M40R.pdf"
+  ],
+  "script_sha256": "b6fd6fcb0b709394744a24a3ab0b73096874b75f2657d4d6d48c24334bb17fb7",
+  "source_snapshot_sha256": {
+    "plot_l2_spectra.py": "b6fd6fcb0b709394744a24a3ab0b73096874b75f2657d4d6d48c24334bb17fb7",
+    "full_l2_batch.py": "8b7e0bfb50f8ebe7f67779fd969e1016ae2e3466a4546a7afdd3e437ea91b77f",
+    "mode_campaign.py": "845c2f8fc79afecfb2a741e3889d55daf08fb3afb38734fc1c39cf911cac3220",
+    "gyre_pipeline.py": "33edc1a5feb296ca97afcb984d201bed206e56d82cae0dfe500fd57f459202dc"
+  },
+  "numpy_version": "1.24.4",
+  "matplotlib_version": "3.8.4",
+  "verification": {
+    "accepted": false,
+    "cases": {
+      "5M_40R": {
+        "owned_roots": 9831,
+        "plotted": 9831,
+        "nonfinite_or_nonpositive_log_exclusions": 0,
+        "above_reference": 4805,
+        "root_quality_flags": 0,
+        "reported_windows": 13,
+        "raw_roots_in_padded_reports": 9950,
+        "x_display_bounds": [
+          1.0,
+          80.0
+        ]
+      }
+    },
+    "warning": "Local-state snapshot; raw order warnings and convergence remain unresolved."
+  }
+}

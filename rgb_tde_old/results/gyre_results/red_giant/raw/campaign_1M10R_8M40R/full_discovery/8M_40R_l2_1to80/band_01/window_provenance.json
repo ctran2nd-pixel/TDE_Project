@@ -1,0 +1,22 @@
+{
+  "plan": {
+    "band_index": 1,
+    "window": [
+      1.49908750870314,
+      1.9487026427933196
+    ],
+    "wkb_g_count_estimate": 759.0181210713031,
+    "acoustic_count_margin_estimate": 2.335373759902622,
+    "n_freq_each": 7700,
+    "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_discovery/8M_40R_l2_1to80/band_01",
+    "cpus": 8,
+    "memory": "4G",
+    "walltime": "06:00:00",
+    "nominal_window": [
+      1.5,
+      1.9471650132034957
+    ]
+  },
+  "purpose": "Full-physics summary-only discovery to map distributed mixed-mode tidal coupling; not an accepted mode catalog",
+  "edge_policy": "Each new window overlaps neighbors by two local WKB g-mode spacings. Nominal ownership windows prevent double counting; cross-window (model_sha256,l,n_pg) matches require frequency consistency. No aggregate completeness claim."
+}

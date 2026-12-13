@@ -1,0 +1,91 @@
+{
+  "created_utc": "2026-11-17T08:11:05.922680+00:00",
+  "source_report": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/scout_report.json",
+  "purpose": "Measure full-mode peak displacement and runtime on manageable models before expanding all degrees/cases; no physical mode acceptance yet",
+  "warning": "An empty seed is not evidence of negligible full-mode coupling. Refine only after locating the physical peak.",
+  "tasks": [
+    {
+      "case": "1M_10R",
+      "degree": 2,
+      "scout_peak": {
+        "scout_id": 1,
+        "n_pg": -33,
+        "omega": 1.853709348655665,
+        "approximate_scout_strength_fraction": 0.907282177870024,
+        "neighbor_scout_spacing": 1.7290908889573395,
+        "wkb_g_spacing_estimate": 0.00038016762835509766,
+        "window": [
+          1.8518085105138895,
+          1.8556101867974406
+        ],
+        "window_clipped_by_neighbor": false,
+        "wkb_g_count_estimate": 10.00001051495648,
+        "heuristic_points_per_scan": 400,
+        "root_quality_flag": false
+      },
+      "stage": "full_physics_seed_baseline_first",
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/1M_10R_l2_peak1",
+      "grid_weights": [
+        20,
+        4,
+        20
+      ],
+      "diff_scheme": "COLLOC_GL6",
+      "matrix_type": "BAND",
+      "scan_points_each": 1000,
+      "cpus": 8,
+      "memory": "24G",
+      "walltime": "02:00:00",
+      "window": [
+        1.8351722551691083,
+        1.8722464421422218
+      ],
+      "window_fraction_each_side": 0.01,
+      "wkb_g_count_estimate": 97.53038395988011
+    },
+    {
+      "case": "8M_40R",
+      "degree": 2,
+      "scout_peak": {
+        "scout_id": 1,
+        "n_pg": -33,
+        "omega": 1.9869030746974445,
+        "approximate_scout_strength_fraction": 0.23005283552243042,
+        "neighbor_scout_spacing": 1.2557439606957277,
+        "wkb_g_spacing_estimate": 0.0008005151967013795,
+        "window": [
+          1.9829004987139376,
+          1.9909056506809515
+        ],
+        "window_clipped_by_neighbor": false,
+        "wkb_g_count_estimate": 10.000040581451325,
+        "heuristic_points_per_scan": 400,
+        "root_quality_flag": false
+      },
+      "stage": "full_physics_seed_baseline_first",
+      "directory": "/home/zihanz/mesa_project/results/run_gyre/red_giant_l8/20261117T073939Z/full_seeds/8M_40R_l2_peak1",
+      "grid_weights": [
+        20,
+        4,
+        20
+      ],
+      "diff_scheme": "COLLOC_GL6",
+      "matrix_type": "BAND",
+      "scan_points_each": 1000,
+      "cpus": 8,
+      "memory": "24G",
+      "walltime": "02:00:00",
+      "window": [
+        1.9471650132034957,
+        2.0266411361913934
+      ],
+      "window_fraction_each_side": 0.02,
+      "wkb_g_count_estimate": 99.3209454186296
+    }
+  ],
+  "revised_utc": "2026-11-17T08:13:04.420375+00:00",
+  "retained_degrees": [
+    2
+  ],
+  "cleanup_utc": "2026-11-17T18:08:07.562620+00:00"
+}

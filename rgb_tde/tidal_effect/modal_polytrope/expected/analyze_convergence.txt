@@ -1,0 +1,16 @@
+run                                     mis@ 0.0  mis@17.5  mis@35.0  h@ 0.0  h@17.5  h@35.0
+SPH                                                                   1.107   0.747   0.618 
+B, 31 fields, grid 64^3 (reference)      0.017     0.032     0.035    1.085   0.754   0.630 
+B, grid 48^3                             0.017     0.032     0.035    1.089   0.755   0.629 
+B, 47 fields                             0.017     0.029     0.032    1.081   0.754   0.628 
+switch at det J=0.9 (-43 min)            0.020     0.031     0.034    1.104   0.762   0.636 
+switch at det J=0.8 (-26 min)            0.018     0.030     0.033    1.107   0.764   0.637 
+switch at det J=0.7 (-18 min)            0.033     0.033     0.037    1.096   0.764   0.636 
+switch at det J=0.5 (-8.5 min)           0.066     0.045     0.048    1.068   0.772   0.650 
+difference from reference B (mass moved):
+B, grid 48^3                             0.005     0.005     0.010  
+B, 47 fields                             0.004     0.005     0.007  
+switch at det J=0.9 (-43 min)            0.014     0.012     0.011  
+switch at det J=0.8 (-26 min)            0.014     0.011     0.011  
+switch at det J=0.7 (-18 min)            0.031     0.026     0.026  
+switch at det J=0.5 (-8.5 min)           0.067     0.044     0.042  

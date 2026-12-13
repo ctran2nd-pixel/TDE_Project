@@ -1,0 +1,67 @@
+gyre [9.1.1]
+------------
+
+OpenMP Threads   : 1
+Input filename   : gyre.in
+
+Model Init
+----------
+
+Reading from MESA file
+   File name input_model.mesa
+   File version 1.01
+   Read 582 points
+   No need to add central point
+
+Mode Search
+-----------
+
+Mode parameters
+   l : 2
+   m : 0
+
+Building frequency grid (REAL axis)
+   added scan interval :  0.1000E-01 ->  0.3000E+02 (5000 points, INVERSE)
+
+Building spatial grid
+   Scaffold grid from model
+   Split 16 subinterval(s) in iteration 1
+   Split 24 subinterval(s) in iteration 2
+   Split 29 subinterval(s) in iteration 3
+   Split 17 subinterval(s) in iteration 4
+   Split 0 subinterval(s) in iteration 5
+   Final grid has 1 segment(s) and 668 point(s):
+      Segment 1 : x range 0.0000 -> 1.0000 (1 -> 668)
+
+Starting search (adiabatic)
+
+Scanning frequencies
+  Time elapsed :     0.596 s
+
+Finding roots
+  Time elapsed :      0.010 s
+
+Processing modes
+   id    l     m    n_pg    n_p    n_g       Re(omega)       Im(omega)        chi n_iter
+    1    2     0      -7      0      7  0.10319708E-01  0.00000000E+00 0.1150E-11      5
+    2    2     0     -14      0     14  0.10495313E-01  0.00000000E+00 0.1604E-12      4
+    3    2     0     -13      0     13  0.11264285E-01  0.00000000E+00 0.1867E-12      5
+    4    2     0     -12      0     12  0.12154557E-01  0.00000000E+00 0.1527E-11      5
+    5    2     0     -11      0     11  0.13196803E-01  0.00000000E+00 0.6133E-12      5
+    6    2     0     -10      0     10  0.14429710E-01  0.00000000E+00 0.3454E-12      5
+    7    2     0      -9      0      9  0.15921590E-01  0.00000000E+00 0.6609E-13      5
+    8    2     0      -8      0      8  0.17761630E-01  0.00000000E+00 0.7168E-12      5
+    9    2     0      -7      0      7  0.20079262E-01  0.00000000E+00 0.5391E-12      5
+   10    2     0      -6      0      6  0.23086007E-01  0.00000000E+00 0.6812E-12      5
+   11    2     0      -5      0      5  0.27196575E-01  0.00000000E+00 0.1635E-13      5
+   12    2     0      -4      0      4  0.33096485E-01  0.00000000E+00 0.6942E-12      5
+   13    2     0      -3      0      3  0.42108894E-01  0.00000000E+00 0.1523E-12      5
+   14    2     0      -2      0      2  0.57613100E-01  0.00000000E+00 0.2470E-12      5
+   15    2     0      -1      0      1  0.90862483E-01  0.00000000E+00 0.5588E-13      6
+   16    2     0       0      0      0  0.15151018E+01  0.00000000E+00 0.1572E-13      7
+   17    2     0       1      1      0  0.32751492E+01  0.00000000E+00 0.3729E-14      7
+   18    2     0       2      2      0  0.48406963E+01  0.00000000E+00 0.1232E-14      8
+   19    2     0       3      3      0  0.62877814E+01  0.00000000E+00 0.2412E-14      7
+   20    2     0       4      4      0  0.77038338E+01  0.00000000E+00 0.1001E-13      9
+  Time elapsed :      0.014 s
+

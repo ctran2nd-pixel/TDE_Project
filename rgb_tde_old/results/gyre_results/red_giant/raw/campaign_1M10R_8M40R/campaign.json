@@ -1,0 +1,188 @@
+{
+  "updated_utc": "2026-11-17T18:13:46.386831+00:00",
+  "objective": "Accurate nonrotating l=2 modes for subsequent perTDE energy convergence on the nine canonical giant models",
+  "accepted_mode_catalog": false,
+  "source_catalog": "mesa/red_giant/models/catalog.json",
+  "source_catalog_sha256": "c48c93174460336ab4e59c15a2059834b46bbc4ffef218cc8082ceaa8348418b",
+  "models": [
+    "1M_10R",
+    "1M_40R",
+    "1M_logR1p6",
+    "3M_40R",
+    "3M_logR1p6",
+    "5M_40R",
+    "5M_logR1p6",
+    "8M_40R",
+    "8M_logR1p6"
+  ],
+  "gyre_version": "7.2.1",
+  "frequency_unit": "dimensionless angular frequency omega = sigma / sqrt(G M / R^3)",
+  "tidal_degrees": [
+    2
+  ],
+  "m": 0,
+  "physics": "full nonrotating adiabatic with alpha_pi=alpha_gam=alpha_grv=1; approximate alpha_pi=0 scouts are never accepted",
+  "overlap": "Q_normalized = Q_native * sqrt(4*pi/E); high-order reconstructed I/Q/C values used for numerical convergence",
+  "selection_fraction": "s=|Q_normalized|^2/C_l; provisional individual floor1e-6, target unweighted residual1e-3, not yet certified",
+  "scouts": {
+    "array_job": "17695739",
+    "completed": 9,
+    "total": 9,
+    "accepted": false,
+    "report": "scout_report.json",
+    "retained_degrees": [
+      2
+    ]
+  },
+  "current_full_jobs": {
+    "full_seeds": [
+      {
+        "task": "full_seeds/1M_10R_l2_peak1/tasks/l2_baseline",
+        "job_id": "17696201",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 99,
+        "exit_code": 0
+      },
+      {
+        "task": "full_seeds/1M_10R_l2_peak1/tasks/l2_dense_grid",
+        "job_id": "17696338",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 99,
+        "exit_code": 0
+      },
+      {
+        "task": "full_seeds/1M_10R_l2_peak1/tasks/l2_dense_scan",
+        "job_id": "17696337",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 99,
+        "exit_code": 0
+      },
+      {
+        "task": "full_seeds/8M_40R_l2_peak1/tasks/l2_baseline",
+        "job_id": "17696203",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 100,
+        "exit_code": 0
+      },
+      {
+        "task": "full_seeds/8M_40R_l2_peak1_rayleigh/tasks/l2_baseline",
+        "job_id": "17696205",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 69,
+        "exit_code": 0
+      }
+    ],
+    "full_discovery": [
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_00/tasks/l2_baseline",
+        "job_id": "17696378",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 1651,
+        "exit_code": 0
+      },
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_01/tasks/l2_baseline",
+        "job_id": "17696379",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 761,
+        "exit_code": 0
+      },
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_02/tasks/l2_baseline",
+        "job_id": "17696380",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 694,
+        "exit_code": 0
+      },
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_03/tasks/l2_baseline",
+        "job_id": "17696381",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 587,
+        "exit_code": 0
+      },
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_04/tasks/l2_baseline",
+        "job_id": "17696382",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 488,
+        "exit_code": 0
+      },
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_05/tasks/l2_baseline",
+        "job_id": "17696383",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 297,
+        "exit_code": 0
+      },
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_06/tasks/l2_baseline",
+        "job_id": "17696384",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 180,
+        "exit_code": 0
+      },
+      {
+        "task": "full_discovery/8M_40R_l2_1to80/band_07/tasks/l2_baseline",
+        "job_id": "17696385",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 140,
+        "exit_code": 0
+      }
+    ],
+    "full_refinement": [
+      {
+        "task": "full_refinement/1M_10R_l2_peak1_w80/tasks/l2_baseline",
+        "job_id": "17696636",
+        "runner_state": "finished_unvalidated",
+        "mode_count": 99,
+        "exit_code": 0
+      }
+    ]
+  },
+  "planned_report_jobs": {
+    "l2_convergence": "17696433",
+    "discovery_overview": "17696435",
+    "l2_w40_w80_comparison": "17696704"
+  },
+  "next_required": [
+    "Complete l=2 frequency coverage for all nine models; existing candidates are not an accepted catalogue.",
+    "Check search/grid convergence and reconstruct significant overlaps from eigenfunctions with consistent normalization.",
+    "Check perTDE tidal-energy convergence over the intended encounter parameters.",
+    "Degrees3..8 were deleted at the user request and are excluded until a separately requested fresh search."
+  ],
+  "notebook": "scripts/run_gyre/notebook/GYRE_mode_campaign.ipynb",
+  "status_caveat": "This is a timestamped runner snapshot, not a live scheduler query. Slurm can kill a process before it updates status.json; use scheduler evidence in post-run reports.",
+  "order_label_caveat": "Preserve native IDs and labels; compare distinct physical roots using frequency and eigenfunction overlap, never n_pg alone.",
+  "verification": {
+    "run_gyre_tests_passed": 32,
+    "notebook": "Fresh-kernel l=2-only execution: 7 code cells, no errors",
+    "independent_review": "Passed intermediate-degree scientific settings, resources, canonical provenance and scheduler reports",
+    "accepted_catalog": false,
+    "cleanup_record": "degree_cleanup.json",
+    "higher_degree_jobs_active": 0
+  },
+  "diagnostic_reports": {
+    "l2_initial_convergence": "full_seeds/1M_10R_l2_peak1/convergence_report.json",
+    "l2_further_refinement": "full_refinement/1M_10R_l2_peak1_w80/w40_w80_comparison.json"
+  },
+  "higher_degree_policy": {
+    "degrees": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "state": "deleted_at_user_request",
+    "future_search": "fresh search required; no archive retained",
+    "cancelled_array_jobs": [
+      "17704346",
+      "17704347"
+    ],
+    "cancelled_report_job": "17704358",
+    "utc": "2026-11-17T18:08:07.562620+00:00"
+  },
+  "l2_counts": "l2_mode_count.json"
+}

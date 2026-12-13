@@ -1,0 +1,28 @@
+{
+  "model": "Instantaneous static equilibrium tide with internal kinetic energy omitted",
+  "initial_orbit": "Exactly the position and velocity of results/capture.npz",
+  "lambda_static": [
+    2.1204073619209625e-05,
+    2.1204073619209625e-05
+  ],
+  "C_in_minus_C_over_R6": 1.431274969296649e-06,
+  "initial_total_static_energy": 1.215386870951993e-05,
+  "initial_static_potential": -7.620928243232733e-13,
+  "initial_and_outgoing_radius_over_Rstar": 60.0,
+  "static_minimum_radius_over_Rstar": 2.996372921085631,
+  "dynamic_minimum_radius_over_Rstar": 2.99600217385701,
+  "static_duration_seconds": 108623.0375150065,
+  "dynamic_duration_seconds": 109296.40355004062,
+  "static_Eorb_initial": 1.2153869471612753e-05,
+  "static_Eorb_outgoing": 1.215386947155117e-05,
+  "static_Eorb_change_at_same_radius": -6.158268339717665e-17,
+  "static_Eorb_initial_in_stellar_units": 0.00010000000000000154,
+  "static_Eorb_outgoing_in_stellar_units": 9.999999999949483e-05,
+  "dynamic_Eorb_initial_in_stellar_units": 0.00010000000000000154,
+  "dynamic_Eorb_outgoing_in_stellar_units": -0.0005328688445201778,
+  "static_maximum_absolute_H_error": 2.924857282911829e-15,
+  "static_relative_J_error": 3.589563496158559e-14,
+  "static_first_pass_capture": false,
+  "dynamic_first_pass_capture": true,
+  "dynamic_permanent_capture_established": false
+}

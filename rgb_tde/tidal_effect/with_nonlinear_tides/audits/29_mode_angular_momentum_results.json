@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "n_random_states": 60,
+  "n_modes": 44,
+  "max_relative_diagnostic_J_error": 7.735634192560119e-16,
+  "max_relative_noether_J_error": 7.72982989237222e-16,
+  "max_relative_torque_balance_error": 6.343731471207422e-13,
+  "prograde_Jz_over_E": 0.28411085635217354,
+  "expected_2_over_omega": 0.2841108563521736,
+  "retrograde_Jz_over_E": -0.28411085635217354,
+  "axisymmetric_J": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

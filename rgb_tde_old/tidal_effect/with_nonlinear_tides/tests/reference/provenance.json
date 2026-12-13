@@ -1,0 +1,22 @@
+{
+  "source": "Original pre-refactor saved trajectories",
+  "original_solver_sha256": "053a5a19ed9acf5f1a64da7231da34c57d31dbe9f66d6bfcf37be41e2dea3745",
+  "cases": {
+    "binary": {
+      "source_sha256": "00e49f03c0e3647e457be9c6cabe0f246b1c9d50a1699e1a64e4e2c2e07bfe83",
+      "reference_samples": 65
+    },
+    "binary_point_mass": {
+      "source_sha256": "506480bfcda84506bfcf98d39802db2d399d3472b15b06800ff08835007ee0c3",
+      "reference_samples": 65
+    },
+    "capture": {
+      "source_sha256": "eeae9d8a161039d81bc775f37dc38629cea511d23de42fcadb5fe8685dfd825a",
+      "reference_samples": 65
+    },
+    "capture_point_mass": {
+      "source_sha256": "204180d2e9f52329168156503cbbededa50cb9e24addb625abf8a00d1d324c2c",
+      "reference_samples": 65
+    }
+  }
+}

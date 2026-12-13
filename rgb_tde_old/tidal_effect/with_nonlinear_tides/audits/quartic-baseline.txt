@@ -1,0 +1,10 @@
+Baseline observed before quartic test additions
+Command: python -m unittest discover -s tests -v
+Directory: PerTDE-binary-readable
+
+----------------------------------------------------------------------
+Ran 58 tests in 68.855s
+
+OK
+
+The complete final suite output is recorded in quartic-test-log.txt.

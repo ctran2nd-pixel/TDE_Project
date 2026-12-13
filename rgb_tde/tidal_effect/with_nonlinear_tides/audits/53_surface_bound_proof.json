@@ -1,0 +1,13 @@
+{
+  "cases": 133,
+  "dense_directions_per_case": 65536,
+  "directional_evaluations": 8716288,
+  "maximum_relative_code_bound_error": 6.807350123602201e-16,
+  "maximum_relative_rotation_bound_error": 1.1456670132316934e-15,
+  "maximum_dense_sample_to_bound_ratio": 0.9999981056785642,
+  "minimum_bound_minus_14_direction_sample": -2.220446049250313e-16,
+  "sharp_example_actual": 4.12310562561766,
+  "sharp_example_bound": 4.123105625617661,
+  "proof_status": "proved for every direction at each evaluated time",
+  "time_limitation": "maximum over stored samples does not certify every intermediate time"
+}
